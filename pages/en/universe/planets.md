@@ -49,6 +49,10 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 11. In a system without 15 positions, the position is read on the 15-position scale **without rounding**, and the bonus is **interpolated** between the two positions around it. The peak (+40% crystal, +35% metal) stays the same, and no position is doubled or skipped.
 12. The bonus applies to the mine's output, rounded down.
 
+### Ordering your planets
+13. The **"Planet order"** button chooses, universe by universe, how your planets are listed in the planet switcher and in the Empire view: **Arrival** (default: your mother planet first, then the others in the order they joined your dynasty, a planet taken over counting from the day you took it), **Galaxy** (by galaxy, then system, then position) or **Custom** (drag and drop or arrows; the mother planet can be moved too).
+14. Each moon stays right after its planet. The order only changes the display: nothing else in the game depends on it.
+
 ## Worked example
 
 **Hydrogen: position 3 versus position 12**

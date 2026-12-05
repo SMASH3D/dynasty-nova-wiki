@@ -26,7 +26,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 ### Sending probes
 
-1. Spying is done on an **Espionage** mission, with **Scouts only**: no other ship may go along. The quick spy button of the [galaxy view](/en/universe/galaxy-view) launches the same mission.
+1. Spying is done on an **Espionage** mission, with **Scouts only**: no other ship may go along. The binoculars of the [galaxy view](/en/universe/galaxy-view) and of bookmarks launch the same mission in one click, with the number of Scouts (1 to 10) and the speed you have set.
 2. You can spy on any **planet or moon** that is not yours: a protected player, a member of your alliance, an uninhabited or abandoned planet. Deep space cannot be spied on.
 3. Espionage **does not count** towards the attack limit and does not end your protection.
 4. The hydrogen charged for a spy mission drops by **5%** per **Espionage Technology** level, down to **half** at level 10 (rounded down). The flight's actual consumption does not change.
@@ -63,7 +63,7 @@ $$C = (2 \times R_d - R_a) \times V \times 0.05$$
 
 - $C$: chance, in percent, that the wave is shot down;
 - $R_d$ and $R_a$: the levels of rule 10;
-- $V$: number of ships stationed on the spied planet or moon.
+- $V$: number of the owner's ships stationed on the spied planet or moon. Allied garrisons standing guard there do not count.
 
 16. The risk is **zero** if your level reaches **twice** the target's, if there is **no ship** in orbit (defenses do not count), or if the target is uninhabited, abandoned or on vacation.
 17. **A single roll for the whole wave**: either every probe is shot down, or none. The number of Scouts does not change the risk. There is no combat. Exceptions: some [Shadow](/en/dynasty/classes/shadow) talents bring part of a caught wave home.
@@ -106,7 +106,7 @@ Hydrogen charged for a spy mission, by Espionage Technology level (share of the 
 |---|---|---|---|---|---|---|
 | Charged | 100% | 95% | 90% | 85% | 80% | 75% |
 
-| Level | 6 | 7 | 8 | 9 | 10 | 11 to 15 |
+| Level | 6 | 7 | 8 | 9 | 10 | 11 and up |
 |---|---|---|---|---|---|---|
 | Charged | 70% | 65% | 60% | 55% | 50% | 50% |
 

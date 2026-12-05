@@ -43,7 +43,8 @@ updated: "2026-10-21T16:00:58.903Z"
 14. Le vol entre une planète et sa lune a une distance de **5** : un trajet très court, mais un vrai vol.
 15. Une lune peut être espionnée, attaquée, détruite par des Colossus stellaires (voir [Destruction de lune](/fr/combat/moon-destruction)), et recevoir des transports. Elle ne se colonise pas, et elle n'occupe pas de place de colonie.
 16. Une **Phalange de capteurs** ne peut jamais scanner une lune : une flotte qui y stationne reste invisible.
-17. Abandonner une planète abandonne aussi sa lune et tout ce qu'elle porte ; recoloniser cette planète la rend avec sa lune.
+17. Sans **Dock orbital** (niveau 1 au moins), une lune ne peut ni accueillir une flotte en Stationnement, ni en laisser partir une : une flotte rappelée n'aurait nulle part où se poser. Le Dock orbital demande la Fabrique d'automates niveau 2.
+18. Abandonner une planète abandonne aussi sa lune et tout ce qu'elle porte ; recoloniser cette planète la rend avec sa lune.
 
 ## Formules
 
@@ -120,8 +121,8 @@ Coût du niveau N : coût du niveau 1 × 2^(N − 1). Les cases ouvertes sont pl
 | Base lunaire | 20 000 / 40 000 / 20 000 | ×2 | aucun | aucun (le diamètre plafonne les cases) |
 | Phalange de capteurs | 20 000 / 40 000 / 20 000 | ×2 | Base lunaire 1 | aucun |
 | Porte de saut | 2 000 000 / 4 000 000 / 2 000 000 | ×2 | Base lunaire 1, Pliage Spatial 7 | aucun |
-| Fabrique d'automates | 400 / 120 / 200 | ×2 | Base lunaire 1 | 10 |
-| Dock orbital | 400 / 200 / 100 | ×2 | Base lunaire 1, Fabrique d'automates 2 | 12 |
+| Fabrique d'automates | 400 / 120 / 200 | ×2 | Base lunaire 1 | aucun |
+| Dock orbital | 400 / 200 / 100 | ×2 | Base lunaire 1, Fabrique d'automates 2 | aucun |
 
 ## Pièges fréquents
 
@@ -129,6 +130,7 @@ Coût du niveau N : coût du niveau 1 × 2^(N − 1). Les cases ouvertes sont pl
 - **Les défenses ne laissent pas de débris** dans un univers réglé par défaut : seuls les vaisseaux détruits nourrissent la chance de lune.
 - **Une petite lune reste petite** : son plafond est fixé à sa naissance, et la Base lunaire ne le dépasse pas.
 - **Une lune n'est pas un abri contre tout** : invisible à la phalange, elle peut quand même être attaquée ou détruite.
+- **Pas de flotte sur la lune sans Dock orbital** : construisez la Fabrique d'automates niveau 2 puis le Dock orbital avant d'y abriter vos vaisseaux.
 
 ## Pages liées
 

@@ -33,43 +33,64 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 ### Balayer
 
 3. La Phalange balaie une **planète** de la **même galaxie**, à portée. Elle ne peut **jamais viser une lune**.
-4. **Portée** = niveau² − 1 systèmes de part et d'autre de la lune, au minimum 1.
-5. La galaxie **boucle** sur ses systèmes : le dernier système est voisin du premier. Une lune proche d'un bord voit donc aussi les systèmes de l'autre bout.
-6. Chaque balayage coûte **5 000 hydrogène**, pris sur la lune, même si aucune flotte n'est trouvée.
-7. Un balayage refusé (hors de portée, autre galaxie, lune visée, hydrogène insuffisant) ne coûte rien.
-8. Vous ne pouvez pas balayer si vous êtes en mode vacances.
+4. **Portée** : un nombre de systèmes de part et d'autre de la lune, qui dépend du niveau **et de la taille de la galaxie** (formule ci-dessous). Plus la galaxie est petite, plus la portée est courte : à niveau égal, la part de la galaxie surveillée est à peu près la même, quelle que soit sa taille.
+5. Sur une galaxie de 99 systèmes, comme sur Redline, chaque niveau ajoute au moins un système : portée 1 au niveau 1, 2 au niveau 2, 3 au niveau 3, 4 au niveau 4. Toute la galaxie est surveillée au niveau **16**.
+6. La galaxie **boucle** sur ses systèmes : le dernier système est voisin du premier. Une lune proche d'un bord voit donc aussi les systèmes de l'autre bout.
+7. La fiche de la Phalange affiche, niveau par niveau, sa portée, le nombre de systèmes surveillés et la part de la galaxie que cela représente.
+8. Chaque balayage coûte **5 000 hydrogène**, pris sur la lune, même si aucune flotte n'est trouvée.
+9. Un balayage refusé (hors de portée, autre galaxie, lune visée, hydrogène insuffisant) ne coûte rien.
+10. Vous ne pouvez pas balayer si vous êtes en mode vacances.
 
 ### Ce que montre le balayage
 
-9. Toutes les flottes **en route** qui ont la planète pour **départ ou destination**, à l'aller comme au retour, y compris les flottes ennemies : leurs **vaisseaux**, leur **mission**, leur départ et leur destination, et leurs **heures de départ et d'arrivée**.
-10. La **cargaison** reste invisible.
-11. Les missions **Espionnage** et **Recyclage** n'apparaissent pas.
-12. Les flottes qui partent de la **lune** de cette planète ou s'y rendent n'apparaissent pas non plus.
-13. Le joueur balayé **n'est pas prévenu**.
-14. Certains talents de dynastie modifient la Phalange (portée, coût, balayage prolongé, mémoire) ou la trompent : voir l'[Oracle](/fr/dynasty/classes/oracle) et l'[Ombre](/fr/dynasty/classes/shadow).
+11. Toutes les flottes **en route** qui ont la planète pour **départ ou destination**, à l'aller comme au retour, y compris les flottes ennemies : leurs **vaisseaux**, leur **mission**, leur départ et leur destination, et leurs **heures de départ et d'arrivée**. C'est le seul moyen de connaître l'heure de départ d'une flotte qui ne vous appartient pas : ailleurs, le jeu ne montre que son heure d'arrivée.
+12. La **cargaison** reste invisible.
+13. Les missions **Espionnage** et **Recyclage** n'apparaissent pas.
+14. Les flottes qui partent de la **lune** de cette planète ou s'y rendent n'apparaissent pas non plus.
+15. Le joueur balayé **n'est pas prévenu**.
+16. Certains talents de dynastie modifient la Phalange (portée, coût, balayage prolongé, mémoire) ou la trompent : voir l'[Oracle](/fr/dynasty/classes/oracle) et l'[Ombre](/fr/dynasty/classes/shadow).
+
+## Formule
+
+$$ P = \max\left(1,\ \operatorname{arrondi}\left(\frac{(N^2 - 1) \times S}{499}\right),\ \min\left(N^2 - 1,\ \operatorname{arrondi}\left(\frac{N \times S}{99}\right)\right)\right) $$
+
+- $P$ : portée, en systèmes de part et d'autre de la lune ;
+- $N$ : niveau de la Phalange de capteurs ;
+- $S$ : nombre de systèmes par galaxie dans l'univers (99 sur Redline) ;
+- arrondi : à l'entier le plus proche, une demie vers le haut.
+
+Systèmes surveillés = 2 × $P$ + 1 (le système de la lune compris), sans dépasser $S$.
 
 ## Exemple chiffré
 
-Votre lune est en [3:50:8] avec une Phalange niveau 4, dans une galaxie de 99 systèmes.
-- Portée : 4² − 1 = **15 systèmes** de part et d'autre, soit les systèmes **35 à 65** de la galaxie 3.
-- Vous pouvez balayer une planète en [3:60:5] pour 5 000 hydrogène.
-- Une planète en [3:70:5] est hors de portée. Une planète en [4:50:5] est dans une autre galaxie : impossible.
-- Près du bord, la portée continue de l'autre côté : depuis [3:5:8], la même Phalange couvre les systèmes **1 à 20** et **89 à 99**.
+Votre lune est en [3:50:8] avec une Phalange niveau 7, dans une galaxie de 99 systèmes.
+- Portée : (7² − 1) × 99 / 499 = 9,52, arrondi à **10 systèmes** de part et d'autre (le second terme, 7 × 99 / 99 = 7, est plus petit). Soit les systèmes **40 à 60** de la galaxie 3 : 21 systèmes, 21 % de la galaxie.
+- Vous pouvez balayer une planète en [3:58:5] pour 5 000 hydrogène.
+- Une planète en [3:65:5] est hors de portée. Une planète en [4:50:5] est dans une autre galaxie : impossible.
+- Près du bord, la portée continue de l'autre côté : depuis [3:5:8], la même Phalange couvre les systèmes **1 à 15** et **94 à 99**.
 
 ## Données détaillées
 
-| Niveau | Portée (systèmes de chaque côté) | Métal | Cristal | Hydrogène |
-|---|---|---|---|---|
-| 1 | 1 | 20 000 | 40 000 | 20 000 |
-| 2 | 3 | 40 000 | 80 000 | 40 000 |
-| 3 | 8 | 80 000 | 160 000 | 80 000 |
-| 4 | 15 | 160 000 | 320 000 | 160 000 |
-| 5 | 24 | 320 000 | 640 000 | 320 000 |
-| 6 | 35 | 640 000 | 1 280 000 | 640 000 |
-| 7 | 48 | 1 280 000 | 2 560 000 | 1 280 000 |
-| 8 | 63 | 2 560 000 | 5 120 000 | 2 560 000 |
-| 9 | 80 | 5 120 000 | 10 240 000 | 5 120 000 |
-| 10 | 99 | 10 240 000 | 20 480 000 | 10 240 000 |
+Portée sur une galaxie de 99 systèmes (Redline), jusqu'au niveau qui surveille toute la galaxie. La Phalange n'a pas de niveau maximum.
+
+| Niveau | Portée (systèmes de chaque côté) | Systèmes surveillés | Part de la galaxie | Métal | Cristal | Hydrogène |
+|---|---|---|---|---|---|---|
+| 1 | 1 | 3 | 3 % | 20 000 | 40 000 | 20 000 |
+| 2 | 2 | 5 | 5 % | 40 000 | 80 000 | 40 000 |
+| 3 | 3 | 7 | 7 % | 80 000 | 160 000 | 80 000 |
+| 4 | 4 | 9 | 9 % | 160 000 | 320 000 | 160 000 |
+| 5 | 5 | 11 | 11 % | 320 000 | 640 000 | 320 000 |
+| 6 | 7 | 15 | 15 % | 640 000 | 1 280 000 | 640 000 |
+| 7 | 10 | 21 | 21 % | 1 280 000 | 2 560 000 | 1 280 000 |
+| 8 | 12 | 25 | 25 % | 2 560 000 | 5 120 000 | 2 560 000 |
+| 9 | 16 | 33 | 33 % | 5 120 000 | 10 240 000 | 5 120 000 |
+| 10 | 20 | 41 | 41 % | 10 240 000 | 20 480 000 | 10 240 000 |
+| 11 | 24 | 49 | 49 % | 20 480 000 | 40 960 000 | 20 480 000 |
+| 12 | 28 | 57 | 58 % | 40 960 000 | 81 920 000 | 40 960 000 |
+| 13 | 33 | 67 | 68 % | 81 920 000 | 163 840 000 | 81 920 000 |
+| 14 | 39 | 79 | 80 % | 163 840 000 | 327 680 000 | 163 840 000 |
+| 15 | 44 | 89 | 90 % | 327 680 000 | 655 360 000 | 327 680 000 |
+| 16 | 51 | 99 | 100 % | 655 360 000 | 1 310 720 000 | 655 360 000 |
 
 ## Pièges fréquents
 
@@ -77,6 +98,7 @@ Votre lune est en [3:50:8] avec une Phalange niveau 4, dans une galaxie de 99 sy
 - **Le balayage est payé même vide** : 5 000 hydrogène à chaque fois.
 - **Prévoir l'hydrogène sur la lune** : le coût est prélevé sur la lune, qui ne produit rien. Apportez-y l'hydrogène par transport.
 - **Pas de balayage d'une autre galaxie**, quel que soit le niveau.
+- **La portée dépend de l'univers** : dans une galaxie plus petite que Redline, le même niveau voit moins de systèmes. Lisez la fiche du bâtiment dans votre univers.
 
 ## Pages liées
 

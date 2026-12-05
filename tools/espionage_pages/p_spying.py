@@ -46,7 +46,7 @@ def body(lang):
 
 ### Envoyer des sondes
 
-1. L'espionnage se fait en mission **Espionnage**, avec des **Éclaireurs seulement** : aucun autre vaisseau ne peut les accompagner. Le bouton d'espionnage rapide de la [vue galaxie](/fr/universe/galaxy-view) lance la même mission.
+1. L'espionnage se fait en mission **Espionnage**, avec des **Éclaireurs seulement** : aucun autre vaisseau ne peut les accompagner. Les jumelles de la [vue galaxie](/fr/universe/galaxy-view) et des favoris lancent la même mission d'un clic, avec le nombre d'Éclaireurs (1 à 10) et la vitesse que vous avez réglés.
 2. Vous pouvez espionner toute **planète ou lune** qui n'est pas à vous : un joueur protégé, un membre de votre alliance, une planète inhabitée ou abandonnée. L'espace lointain ne s'espionne pas.
 3. L'espionnage **ne compte pas** dans la limite d'attaques et ne met pas fin à votre protection.
 4. L'hydrogène facturé pour une mission d'espionnage baisse de **5 %** par niveau de **Renseignement Tactique**, jusqu'à **la moitié** au niveau 10 (arrondi à l'unité inférieure). La consommation du vol, elle, ne change pas.
@@ -83,7 +83,7 @@ $$C = (2 \\times R_d - R_a) \\times V \\times 0{{,}}05$$
 
 - $C$ : chance, en pourcentage, que la vague soit abattue ;
 - $R_d$ et $R_a$ : les niveaux de la règle 10 ;
-- $V$ : nombre de vaisseaux stationnés sur la planète ou la lune espionnée.
+- $V$ : nombre de vaisseaux du propriétaire stationnés sur la planète ou la lune espionnée. Les garnisons d'alliés qui y montent la garde ne comptent pas.
 
 16. Le risque est **nul** si votre niveau atteint le **double** de celui de la cible, s'il n'y a **aucun vaisseau** en orbite (les défenses ne comptent pas), ou si la cible est inhabitée, abandonnée ou en vacances.
 17. **Un seul tirage pour toute la vague** : toutes les sondes sont abattues, ou aucune. Le nombre d'Éclaireurs ne change pas le risque. Il n'y a pas de combat. Exceptions : certains talents de l'[Ombre](/fr/dynasty/classes/shadow) ramènent une partie d'une vague prise.
@@ -118,7 +118,7 @@ Hydrogène facturé pour une mission d'espionnage, selon votre niveau de Renseig
 
 {table(['Niveau'] + [str(r[0]) for r in fuel_rows[:6]], [['Facturé'] + [r[1] for r in fuel_rows[:6]]])}
 
-{table(['Niveau'] + [str(r[0]) for r in fuel_rows[6:]] + ['11 à 15'], [['Facturé'] + [r[1] for r in fuel_rows[6:]] + [P(50)]])}
+{table(['Niveau'] + [str(r[0]) for r in fuel_rows[6:]] + ['11 et plus'], [['Facturé'] + [r[1] for r in fuel_rows[6:]] + [P(50)]])}
 
 ## Pièges fréquents
 
@@ -131,7 +131,7 @@ Hydrogène facturé pour une mission d'espionnage, selon votre niveau de Renseig
 ## Pages liées
 
 - [Lire un rapport d'espionnage](/fr/espionage/spy-report)
-- [Phalange de capteur](/fr/espionage/sensor-phalanx)
+- [Phalange de capteurs](/fr/espionage/sensor-phalanx)
 - [La vue galaxie](/fr/universe/galaxy-view)
 - [Liste des technologies](/fr/research/technologies)
 - [Missions et station d'alliance](/fr/players/alliance-missions)
@@ -150,7 +150,7 @@ Hydrogène facturé pour une mission d'espionnage, selon votre niveau de Renseig
 
 ### Sending probes
 
-1. Spying is done on an **Espionage** mission, with **Scouts only**: no other ship may go along. The quick spy button of the [galaxy view](/en/universe/galaxy-view) launches the same mission.
+1. Spying is done on an **Espionage** mission, with **Scouts only**: no other ship may go along. The binoculars of the [galaxy view](/en/universe/galaxy-view) and of bookmarks launch the same mission in one click, with the number of Scouts (1 to 10) and the speed you have set.
 2. You can spy on any **planet or moon** that is not yours: a protected player, a member of your alliance, an uninhabited or abandoned planet. Deep space cannot be spied on.
 3. Espionage **does not count** towards the attack limit and does not end your protection.
 4. The hydrogen charged for a spy mission drops by **5%** per **Espionage Technology** level, down to **half** at level 10 (rounded down). The flight's actual consumption does not change.
@@ -187,7 +187,7 @@ $$C = (2 \\times R_d - R_a) \\times V \\times 0.05$$
 
 - $C$: chance, in percent, that the wave is shot down;
 - $R_d$ and $R_a$: the levels of rule 10;
-- $V$: number of ships stationed on the spied planet or moon.
+- $V$: number of the owner's ships stationed on the spied planet or moon. Allied garrisons standing guard there do not count.
 
 16. The risk is **zero** if your level reaches **twice** the target's, if there is **no ship** in orbit (defenses do not count), or if the target is uninhabited, abandoned or on vacation.
 17. **A single roll for the whole wave**: either every probe is shot down, or none. The number of Scouts does not change the risk. There is no combat. Exceptions: some [Shadow](/en/dynasty/classes/shadow) talents bring part of a caught wave home.
@@ -222,7 +222,7 @@ Hydrogen charged for a spy mission, by Espionage Technology level (share of the 
 
 {table(['Level'] + [str(r[0]) for r in fuel_rows[:6]], [['Charged'] + [r[1] for r in fuel_rows[:6]]])}
 
-{table(['Level'] + [str(r[0]) for r in fuel_rows[6:]] + ['11 to 15'], [['Charged'] + [r[1] for r in fuel_rows[6:]] + [P(50)]])}
+{table(['Level'] + [str(r[0]) for r in fuel_rows[6:]] + ['11 and up'], [['Charged'] + [r[1] for r in fuel_rows[6:]] + [P(50)]])}
 
 ## Common pitfalls
 

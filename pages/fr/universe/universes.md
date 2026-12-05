@@ -35,10 +35,11 @@ updated: "2026-10-15T18:55:11.117Z"
 8. Le **nombre maximum de joueurs** est affiché sur la fiche de l'univers. Seul un univers privé refuse les inscriptions au-delà.
 9. Le **type** d'univers (andromeda, orion, quantum, vega) et sa variante visuelle sont tirés au hasard à sa création. Ils ne changent que l'apparence de la carte.
 10. Redline est un univers **JcJ** : les Points stellaires n'y achètent que des objets cosmétiques, jamais un avantage de jeu.
-11. Certaines fonctions s'ouvrent univers par univers : les **expéditions** (ouvertes par défaut), les **missions d'alliance** (fermées par défaut, ouvertes sur Redline) et les **événements cosmiques** (météorites, pluies de comètes, impacts géants), fermés par défaut.
+11. Certaines fonctions s'ouvrent univers par univers : les **expéditions** (ouvertes par défaut), les **missions d'alliance** (fermées par défaut, ouvertes sur Redline) et les **événements cosmiques** (météorites, pluies de comètes, impacts géants), fermés par défaut. D'autres fonctions restent fermées tant que l'équipe ne les a pas ouvertes dans l'univers : garnisons et opérations groupées, trophées, hauts faits, combats de boss, notifications web, musique et effets sonores.
+12. Le **Courant porteur**, coupé par défaut, aide les derniers arrivés : un bonus de production des mines et de vitesse de construction et de recherche, d'autant plus fort que vos points d'économie et de recherche sont loin de la médiane des joueurs installés, et qui s'éteint en l'atteignant. Il s'ajoute aux bonus des talents sans compter dans leurs plafonds. Son plus fort bonus est un réglage de l'univers (100 % par défaut). Le jeu affiche votre taux et sa baisse à venir.
 
 ### Univers privés
-12. Vous pouvez créer votre propre **univers privé**, avec ses joueurs, ses vitesses et ses règles : il a une date de fin, et un changement de règles y est annoncé 24 heures à l'avance (voir [Univers privés](/fr/misc/private-universes)). Les univers officiels n'ont pas de date de fin.
+13. Vous pouvez créer votre propre **univers privé**, avec ses joueurs, ses vitesses et ses règles : il a une date de fin, et un changement de règles y est annoncé 24 heures à l'avance (voir [Univers privés](/fr/misc/private-universes)). Les univers officiels n'ont pas de date de fin.
 
 ## Exemple chiffré
 
@@ -60,7 +61,7 @@ Un bâtiment demande 2 heures de construction sur Redline, où toutes les vitess
 | Vitesse de chantier (vaisseaux, défenses, réparations) | ×1 | ×1 |
 | Vitesse des flottes (durée des vols) | ×1 | ×1 |
 | Ressources de départ | fixées à la création | 500 métal, 500 cristal |
-| Limite d'attaques | 6 par 24 h | 6 par 24 h |
+| Limite d'attaques | 6 par 24 h, doublée entre alliances en guerre | 6 par 24 h, doublée entre alliances en guerre |
 | Protection des débutants | 1:3 sous 500 points, 1:5 sous 5 000 points, 1:10 sous 500 000 points | 1:3 sous 500 points, 1:5 sous 5 000 points, 1:10 sous 500 000 points |
 | Inactivité levant la protection | 14 jours | 7 jours |
 | Débris | vaisseaux 30 %, défenses 0 % | vaisseaux 30 %, défenses 0 % |
@@ -69,6 +70,7 @@ Un bâtiment demande 2 heures de construction sur Redline, où toutes les vitess
 | Files de construction | 2 ordres, 5 en Premium | 2 ordres, 5 en Premium |
 | Favoris | 10, 200 en Premium | 10, 200 en Premium |
 | Expéditions | ouvertes | ouvertes |
+| Courant porteur (rattrapage des derniers arrivés) | coupé ; une fois activé, 100 % au plus | non relevé |
 
 « Fixé à la création » : le jeu n'a pas de valeur par défaut, chaque univers reçoit la sienne.
 
