@@ -1,0 +1,38 @@
+{
+ "fr/getting-started/coming-from-ogame": [
+  [
+   "- **Carte circulaire** : les distances ne passent jamais par le bord de la galaxie.\n",
+   ""
+  ],
+  [
+   "- **Température vivante** :",
+   "- **Carte qui boucle** : les galaxies et les systèmes bouclent (de la galaxie 9 à la galaxie 1, l'écart est de 1 ; du système 99 au système 1 aussi). Les positions ne bouclent pas.\n- **Température vivante** :"
+  ]
+ ],
+ "en/getting-started/coming-from-ogame": [
+  [
+   "- **Circular map**: distances never wrap around the galaxy edge.\n",
+   ""
+  ],
+  [
+   "- **Living temperature**:",
+   "- **Wrapping map**: galaxies and systems wrap around (from galaxy 9 to galaxy 1 the gap is 1; from system 99 to system 1 too). Positions do not wrap.\n- **Living temperature**:"
+  ]
+ ],
+ "fr/getting-started/glossary": [
+  [
+   "| Planète mère | Mother planet | Planeta madre | Première planète, ne peut pas être abandonnée |",
+   "| Planète mère | Mother planet | Planeta madre | Première planète, ne peut pas être abandonnée ; son bâtiment de départ est la Base planétaire (Base Coloniale sur une colonie) |"
+  ]
+ ],
+ "en/getting-started/glossary": [
+  [
+   "| Planetary Base | Base planetaire |",
+   "| Planetary Base | Base planétaire |"
+  ],
+  [
+   "| Mother planet | Planète mère | Planeta madre | Your first planet, cannot be abandoned |",
+   "| Mother planet | Planète mère | Planeta madre | Your first planet, cannot be abandoned; its starting building is the Planetary Base (Colonial Base on a colony) |"
+  ]
+ ]
+}

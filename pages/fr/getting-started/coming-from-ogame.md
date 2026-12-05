@@ -13,22 +13,20 @@ updated: "2026-11-05T10:48:13.388Z"
 
 # Vous venez d'OGame ?
 
-> **En bref** : Dynasty Nova reprend les bases d'un jeu de stratégie spatiale que vous connaissez, mais beaucoup de règles changent : pas d'officiers, pas de matière noire, pas d'attaque groupée, un espionnage recalculé, un pillage simplifié, des protections plus nombreuses et des univers réglables. Cette page liste ce qui se démarque.
+> **En bref** : Dynasty Nova reprend les bases d'un jeu de stratégie spatiale que vous connaissez, mais beaucoup de règles changent : pas d'officiers, pas de matière noire, des dynasties et des classes propres au jeu, un espionnage recalculé, un pillage simplifié, des protections plus nombreuses et des univers réglables. Cette page liste ce qui se démarque.
 {.is-info}
 
 ## Règles
 
 ### Ce qui n'existe pas
 - **Pay to win** : dans les univers PvP, aucun achat ne donne de ressources, de production ou d'accélération. C'est un parti pris fort, à l'opposé des officiers et de la matière noire.
-- **Attaques groupées et défense alliée** : aucune mission ne les porte, et on ne peut pas stationner chez un allié.
 - **Officiers** : remplacés par un abonnement Premium unique.
 - **Matière noire** : remplacée par les Points stellaires, qui n'achètent aucun avantage de jeu dans les univers PvP.
-- **Marchand, place de marché, échange de ressources**.
-- **Classes de joueur et d'alliance**.
+- **Marchand payant et place de marché entre joueurs** : la Banque stellaire échange les ressources contre des Crédits, qui ne s'achètent pas (voir [Banque stellaire](/fr/economy/stellar-bank)).
+- **Classes de joueur et d'alliance à la façon d'OGame** : Dynasty Nova a ses propres dynasties, classes et arbres de talents (voir plus bas).
 - **Formes de vie, objets, boosters, relocalisation de planète**.
 - **Éclaireur (pathfinder), Faucheur, Foreuse** : la flotte compte les 14 vaisseaux classiques, Traqueur et Étoile de la mort compris.
 - **Changement de moteur** selon la recherche : chaque vaisseau garde son moteur d'origine.
-- **Carte circulaire** : les distances ne passent jamais par le bord de la galaxie.
 - **Suppression de compte pour inactivité** : un seul seuil, qui ne fait que lever la protection débutant.
 
 ### Ce qui est nouveau
@@ -41,9 +39,11 @@ updated: "2026-11-05T10:48:13.388Z"
 - **Univers réglables** : paliers de protection, anti-bash, taux de débris, formation des lunes, abandon, taille des files, favoris.
 - **Protection des nouveaux arrivants** : 7 jours à l'arrivée, perdue au premier raid lancé, cumulée avec la protection par points.
 - **Station de réparation** : récupère une part des vaisseaux détruits en défense, sans tirage.
+- **Dynasties, classes et talents** : à l'arrivée dans un univers, vous choisissez une dynastie (définitive) et une classe parmi 10 ; votre niveau et votre maîtrise de classe donnent des points de talent (voir [Dynastie et talents](/fr/dynasty)).
+- **Garnisons et opérations groupées**, dans les univers qui les ouvrent (fermées par défaut) : garde chez un membre de votre alliance ou d'une alliance liée par un pacte, appel à l'aide, attaque menée à plusieurs qui se rallie puis part en un seul vol. Ce n'est pas l'ACS : pas de flottes séparées qui se rejoignent en route.
 - **Abandon volontaire de planète** : la planète reste sur la carte et se dégrade pendant 60 jours, puis disparaît.
-- **Alliances enrichies** : niveau et expérience, 14 talents, trésorerie commune, missions d'alliance, pactes, guerres déclarées par vote, succession automatique d'un fondateur absent.
-- **Campagne de 102 quêtes** en 7 grades.
+- **Alliances enrichies** : niveau et expérience, arbre de doctrine, trésorerie commune, missions d'alliance, pactes, guerres déclarées par vote, succession automatique d'un fondateur absent.
+- **Campagne de 90 quêtes** en 7 grades.
 - **Chat intégré** à trois canaux (général, alliance, privé), favoris annotés.
 - **Maintenance = trêve** : attaques, espionnage et missiles suspendus partout.
 - **Combats rejouables** : chaque combat est déterministe et peut être rejoué à l'identique.
@@ -57,10 +57,11 @@ updated: "2026-11-05T10:48:13.388Z"
 - **Files de construction** : quatre files (bâtiments, recherche, vaisseaux, défenses) de 2 ordres, 5 en Premium. Un ordre n'est payé qu'à son lancement, et abandonné sans frais si la planète ne peut pas payer.
 - **Protection débutant** : paliers par points réglables et symétriques (le plus fort est protégé aussi), levés après un délai d'inactivité réglable par univers (7 jours sur Redline).
 - **Espionnage** : niveau de détail = écart de Renseignement Tactique + bonus de sondes plafonné à +5, sans carré. Contre-espionnage en un seul tirage (5 à 25 %) pour toute la vague, quel que soit le nombre de sondes.
-- **Phalange** : 5 000 hydrogène par scan, portée inchangée.
+- **Phalange** : 5 000 hydrogène par scan. La portée est ramenée à la taille de la galaxie : chaque niveau couvre à peu près la même part de galaxie que dans OGame avec 499 systèmes (voir [Phalange de capteurs](/fr/espionage/sensor-phalanx)).
 - **Satellite solaire** (Collecteur solaire) : production liée à la température maximale ; la centrale solaire gagne un bonus lié à la température actuelle.
 - **Taille des galaxies** : le nombre de systèmes par galaxie dépend de l'univers (99 sur Redline, contre 499 fixes dans OGame).
 - **Bonus de position** : uniquement sur les colonies (cristal en positions 1 à 3, métal en positions 6 à 10), jamais sur la planète mère.
+- **Carte qui boucle** : les galaxies et les systèmes bouclent (sur Redline, de la galaxie 9 à la galaxie 1, l'écart est de 1 ; du système 99 au système 1 aussi). Les positions ne bouclent pas.
 - **Température vivante** : elle oscille chaque mois entre le minimum et le maximum de la planète.
 - **Expéditions** : pas de matière noire ni de marchand ; pirates et aliens joués par le vrai moteur de combat ; plafond fixé par le meilleur joueur de l'univers ; zones qui s'usent ; chaque heure sur place au-delà de la première ajoute 15 % à la trouvaille.
 - **Formation de lune** : chance et seuil réglables par univers.
@@ -116,12 +117,13 @@ Tous les noms, en français, anglais et espagnol, sont dans le [glossaire](/fr/g
 - **« Éclaireur » n'est pas le pathfinder** : dans Dynasty Nova, l'Éclaireur est la sonde d'espionnage.
 - **Annuler coûte cher** : vous ne récupérez que 80 % du coût, au prorata du temps restant.
 - **Le plus fort est protégé aussi** : vous ne pouvez pas attaquer un joueur beaucoup plus fort que vous, pas seulement beaucoup plus faible.
-- **Pas d'ACS** : n'organisez pas une attaque groupée, elle n'existe pas.
+- **Pas d'ACS** : une opération groupée se rallie puis part en un seul vol ; on ne joint pas une flotte déjà en route.
 - **Le moteur de vos vaisseaux ne change jamais** : ne comptez pas sur une recherche de propulsion pour accélérer vos petits transporteurs.
 
 ## Pages liées
 
 - [Glossaire et nomenclature](/fr/getting-started/glossary)
+- [Dynastie et talents](/fr/dynasty)
 - [Liste des vaisseaux](/fr/fleet/ships)
 - [Protection des débutants](/fr/players/beginner-protection)
 - [Limite d'attaques](/fr/players/attack-limit)

@@ -1623,3 +1623,52 @@ Backend `origin/main` b7bdc0cd7 (production : `origin/production` 2.62.0), front
 - Opération : `OperationTerms::BASE_SEATS` = 3, Coordination offensive 2 places par niveau au-dessus de 2 ; rassemblement `BASE_MUSTER_MINUTES` 30 à `MAX_MUSTER_MINUTES` 720 ; rendez-vous `GroupedOperation::MAX_WAVES_PER_PLAYER` = 2, `MAX_DELAY_PERCENT` = 30 (Backend#806).
 - Limite : `AllianceBashingQuota` (`OPERATION_WEIGHT` = 2, plafond = limite de l'univers, doublé en guerre), `GroupedOperation::DAILY_LIMIT_PER_DEFENDER` = 2 (`LaunchOperationHandler`, `RendezvousWaves`).
 - Talents de doctrine : migration Version20270203094517 (extended_garrisons 2 × 1, thrifty_watch 2 × 25, alert_network 2 × 10, common_rampart 1 × 10, offensive_coordination 4 × 2, rapid_mobilisation 2 × 10, interstellar_command 1 × 10) ; noms front `pages/alliance.json`.
+## Audit du 5 décembre 2026 : Bien démarrer et Divers
+
+Backend `origin/main` b7bdc0cd7 (production `origin/production` 2.62.0), front `origin/main` ac2b4b08e. Lecture seule du code, sans base de données. Sauf mention, tout est aussi en production.
+
+### Arrivée (P-02)
+- Planète mère : `Base::DEFAULT_MOTHER_BASE_SIZE = 163`. Ressources de départ : `Universe::getBaseResources()`, fixées à la création (`CreateUniverseRequestPayload`), pas de défaut ; Redline 500 métal, 500 cristal (§2).
+- Protection nouvel arrivant : 7 jours fixes (`NewcomerProtection::DURATION_DAYS`) ; seule la mission Attaque la retire (`FleetMission::engagesNewcomerShield()`), y compris lancée dans une opération groupée (`LaunchOperationHandler`, `recordDeparture(... FleetMission::ATTACK)`), plus les salves de missiles (`LaunchMissilesHandler`).
+- Choix de dynastie et de classe à l'arrivée, par univers, dynastie définitive : front `components/characterChoice.json` (`perUniverse`, `confirm.finalBody`).
+
+### Quêtes (P-03)
+- Catalogue : migration `2026/08/Version20260819120000` (102 quêtes, bonus de grade 29, 60, 121, 240, 479, 960, 1 922, aucun Point stellaire) puis `2027/07/Version20270718094517` (Backend #835, 15 novembre 2026) : 12 paires de niveaux consécutifs fusionnées (le niveau haut garde les deux XP et un pack réunissant les deux), 90 quêtes ; grade 5 réordonné (Renseignement Tactique 4 et Cosmologie Appliquée 1 avant le Pionnier spatial).
+- Recalcul par script (scratchpad, hors dépôt) : quêtes par grade 9, 11, 14, 15, 13, 13, 15 ; XP des quêtes 71, 140, 279, 560, 1 121, 2 240, 4 478 ; XP totale par grade 100, 200, 400, 800, 1 600, 3 200, 6 400 (12 700 en tout) ; ressources par grade (métal, cristal, hydrogène) : 2 634 / 859 / 200 ; 10 401 / 4 851 / 3 330 ; 26 833 / 14 840 / 4 320 ; 92 970 / 42 394 / 29 610 ; 93 234 / 88 089 / 24 228 ; 151 911 / 69 344 / 6 679 ; 290 657 / 185 274 / 12 375 ; campagne 668 640 / 405 651 / 80 742.
+- « Ouvrir les packs » de l'inventaire : Backend #909 (`POST /inventory/use-all`, `UseInventoryItemsHandler`), **`main` seulement** ; texte du front `components/inventory.json` `openAll` (ressources au-delà des hangars, pillables).
+
+### Glossaire (P-05)
+- Vaisseaux traduits : Frontend #1366 (24 octobre 2026), `ships.json` EN et ES ; noms EN identiques aux noms provisoires du PLAN §8. Bâtiments, recherches, défenses : noms FR, EN, ES du glossaire identiques aux fichiers `buildings.json`, `researches.json`, `defenses.json` (vérifié par script).
+- Missions : `FleetMission` (`bank_deposit`, `alliance_deposit`, `station`, `operation` en plus) ; libellés `pages/fleet.json` `missions`. Les missions `instance` et `world_boss` (rencontres PvE, flag `encounters`) ne sont pas reprises.
+- Termes : `updraft.json` (`Courant porteur`, `Updraft`, `Corriente favorable`), `pages/alliance.json` (Appels à l'aide, Doctrine), `trophies.json`, `titles.json`, `components/shop.json` (`dailyClaim`, thèmes, titres), `rewardCodes.json`, `promotionCodes.json`, `atelier.json`, `pages/empire.json`, `pages/bookmarks.json`, `pages/bank.json`.
+- Flags d'univers, tous fermés par défaut (`Universe/Domain/ValueObject/Feature.php`) : `grouped-operations`, `trophies`, `achievements`, `encounters`, `web-push`, `music`, `sfx`, `alliance-missions`, `launch`. Valeurs Redline inconnues (`start-04`).
+
+### Vous venez d'OGame ? (P-06)
+- Garnisons, appels à l'aide, opérations groupées : Backend #657 (26 octobre), #793 (alliés liés par un pacte `alliance`, 10 novembre), flag `grouped-operations`.
+- Phalange : portée ramenée à la taille de la galaxie, Backend #889 (round((niveau² − 1) × systèmes / 499), au moins 1) ; plancher des bas niveaux Backend #913 (**`main` seulement**). Formule laissée à la page Phalange (rubrique Espionnage).
+- Banque stellaire (P-106) : contredit l'ancienne ligne « pas d'échange de ressources ».
+
+### Premium, Points stellaires, boutique (P-93, P-118)
+- Premium : `PremiumPlan` (4,99 €, 13,99 €, 25,99 €), `PremiumStellarPointsPlan::ONE_MONTH_PRICE = 350`, sans reconduction (`pages/premium.json` `stellarPoints`) ; lot mensuel `PremiumMonthlyReward` (2 avatars, 1 skin, `STELLAR_POINTS = 30`) ; renouvellement en sursis 3 h (`PremiumSubscription::RENEWAL_GRACE_HOURS`) ; files `ConstructionQueueCapacity` 2 / 5 et favoris `BookmarkCapacity` 10 / 200 (réglages d'univers) ; Premium attaché au compte (`premium.json` `faq.universes`).
+- Avantages Premium non écrits dans P-93 (`patch-05`) : `FleetGroupQuota` 1 / 12 (#826), `ExpeditionSlots::PREMIUM_BONUS = 1`, builds (`TalentBuildsPremiumRequiredException`), onglet Technologies (#821), couronne (`premium.json` `compare.crown`), exports XLSX (`DataExportPremiumRequiredException`, #910, **`main` seulement**).
+- Packs de Points stellaires : table `product`, migrations `2026/07/Version20260719170000` puis `2026/09/Version20260905090000` (DYN-301 : 100 pour 1,99 €) et `2026/09/Version20260906090000` (DYN-302 : 275 pour 4,99 €, 600 pour 9,99 €) ; textes `components/shop.json` `packs.stellar` (Pack Découverte, Expansion, Conquête). Ancienne valeur du wiki (25, 200, 500) : `misc-07`.
+- L'onglet de la boutique s'appelle désormais « Points stellaires » (`categories.stellar`) : la confusion avec les Crédits de la banque (`bank-01`, §11.9) a disparu côté boutique.
+- Point du jour : `DailyClaimSchedule` (1, 1, 1, 1, 1, 1, 5), `DailyClaimClock::TIMEZONE = Europe/Paris`, `DailyClaimEligibility` (compte humain avec au moins une base), `DailyClaimStreak` (jour manqué = jour 1).
+- Sources de Points stellaires : `StellarPointsTransactionType` (achat, quêtes, missions d'alliance, parrainage, lot Premium, codes cadeaux `reward_code`, point du jour, trophées). Usages : boutique, renommage de base (`base_rename_cost: 20`, `config/services.yaml` ; `Base::isNextRenameFree()` par base ; `RENAME_COOLDOWN_HOURS = 24`), Premium, alliance (renommage, description), talents (`TalentRespec::PRICE = 20`), changement de classe (`ClassChangeAllowance` 50).
+- Grille de prix par défaut des cosmétiques : `ShopPriceGrid::defaults()` (prix par objet réglables : `misc-08`). Emplacements : `CosmeticSlot` (avatar, cadre, couleur de pseudo, emblème, skin de planète, skin de lune, bannière, bulle de chat, thème, titre). Pièces d'identité portées par univers (Backend #744, `components/appearance.json`), thème pour tout le compte (`theme.json`), titre par univers dans la vitrine des trophées (`titles.json`).
+- Vitrines : `ShopRotationPolicy` (jour à minuit, À la une le lundi à minuit, fuseau de la boutique).
+- Atelier : `CosmeticRequest::MAX_PENDING_SUGGESTIONS = 3`, `MAX_IMAGES = 5`, `MIN_IMAGES = 1`, `MIN_TITLE_IMAGES = 0` ; exclusif payé en euros sur devis (`AtelierPriceGrid`, prix provisoires non publiés).
+- Codes : `rewardCodes.json` (codes cadeaux, une fois par compte) ; codes promo `PromotionScope` (packs, univers privé, Atelier ; jamais le Premium), `DiscountPercent` 1 à 90 %, Backend #862.
+
+### Univers privés (P-96)
+- `PlanTier` : joueurs 25 / 75 / 200, vitesse max ×5 / ×10 / ×20, semaine 4,99 / 6,99 / 12,99 €, mois 9,99 / 19,99 / 39,99 €, carte de max(100, 4 × joueurs) à 10 × joueurs positions, durée fixe = mois × jours / 30, −10 % dès 90 jours (`LONG_TERM_DAYS`, `LONG_TERM_DISCOUNT_PERCENT`). `FixedTerm::MINIMUM_DAYS = 7`, jour commencé compté. `UniverseLicense::GRACE_DAYS = 3`, `Universe::PURGE_DELAY_DAYS = 90` (univers gelé **ou terminé**), `GAMEPLAY_NOTICE_HOURS = 24`. Exemple recalculé : Flotte 90 jours = 1 999 × 90 / 30 × 0,9 = 5 397 centimes.
+
+### Parrainage (P-95)
+- `Referral` : `REWARD = 30`, `QUALIFYING_POINTS = 100` sur le meilleur score d'un univers, une fois par filleul, aucun plafond, rien pour le filleul ; lien et code (`pages/referral.json`).
+
+### Vue Empire et favoris (P-94)
+- `GetEmpireHandler` : Premium seulement (`PremiumRequiredException`) ; sections `pages/empire.json` (ressources, bâtiments #647, chantiers, mouvements, forces militaires, Technologies #821). Ordre des planètes : Backend #803, `PlanetOrder` (`pages/planet.json` `order`). Groupes de flotte lancés depuis un favori : `premium.json` `fleetGroups`.
+
+### Maintenance (P-92)
+- `FleetMission::isIntrusive()` : Attaque, Espionnage, Destruction de lune bloquées ; `MaintenanceGuard::assertHostilitiesAllowed()` aussi dans `LaunchOperationHandler` et `OpenAllianceVoteHandler` (vote de guerre) ; missiles (`LaunchMissilesHandler`).
+- Carte qui boucle (correction signalée par l'audit Univers, `universe-15`) : `Distance::roundTheRing()` (Backend #509, #513) prend min(écart direct, taille − écart) sur les galaxies et les systèmes, pas sur les positions. L'ancienne ligne « Carte circulaire : absente » de P-06 est remplacée. Glossaire : « Base planétaire » (planète mère) et « Base Coloniale » (colonie), noms de `buildings.json` ; accent corrigé dans le glossaire EN.
