@@ -21,7 +21,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 > Default: **6 attacks per 24 h** · Redline: **6 attacks per 24 h**
 {.is-info}
 
-<img src="/images/illustrations/facilities/arsenal-balistique.jpg" width="180" alt="Ballistic Arsenal"> <img src="/images/illustrations/defense/intercepteurs.jpg" width="180" alt="Anti-Ballistic Missile"> <img src="/images/illustrations/defense/ogives-longue-portee.jpg" width="180" alt="Long-Range Warheads">
+<img src="/images/illustrations/facilities/arsenal-balistique.jpg" width="180" alt="Ballistic Arsenal"> <img src="/images/illustrations/defense/intercepteurs.jpg" width="180" alt="Anti-Ballistic Missiles"> <img src="/images/illustrations/defense/ogives-longue-portee.jpg" width="180" alt="Long-Range Warheads">
 
 ## Rules
 
@@ -87,7 +87,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 | Missile | Metal | Crystal | Hydrogen | Points | Arsenal slots | Damage | Base time | Requirements |
 |---|---|---|---|---|---|---|---|---|
-| <img src="/images/illustrations/defense/intercepteurs.jpg" width="48" alt="Anti-Ballistic Missile"> Anti-Ballistic Missile | 8,000 | 2,000 | 0 | 10 | 1 | none | 3 h 12 min | Orbital Dock 1, Ballistic Arsenal 2 |
+| <img src="/images/illustrations/defense/intercepteurs.jpg" width="48" alt="Anti-Ballistic Missiles"> Anti-Ballistic Missiles | 8,000 | 2,000 | 0 | 10 | 1 | none | 3 h 12 min | Orbital Dock 1, Ballistic Arsenal 2 |
 | <img src="/images/illustrations/defense/ogives-longue-portee.jpg" width="48" alt="Long-Range Warheads"> Long-Range Warheads | 12,500 | 2,500 | 10,000 | 25 | 2 | 12,000 | 6 h | Orbital Dock 1, Ballistic Arsenal 4, Impulse Drive 1 |
 
 Damage is that of one Warhead with no research (rule 19). An Anti-Ballistic Missile deals no damage: it only shoots down a Warhead. The Impulse Drive 1 required for Warheads already gives a range of 4 systems.

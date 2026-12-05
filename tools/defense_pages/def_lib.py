@@ -64,7 +64,7 @@ CAT = [
      [('b', 'shipyard', 1), ('r', 'shielding', 2)]),
     ('protective_dome', 'Dôme protecteur', 'Protective Dome', 'dome-protecteur', (50000, 50000, 0), 100000, 10000, 1, 144000, True, False, 0,
      [('b', 'shipyard', 6), ('r', 'shielding', 6)]),
-    ('interceptors', 'Intercepteurs', 'Interception Missile', 'intercepteurs', (8000, 2000, 0), 8000, 1, 1, 11520, False, True, 1,
+    ('interceptors', 'Contre-ogives', 'Anti-Ballistic Missiles', 'intercepteurs', (8000, 2000, 0), 8000, 1, 1, 11520, False, True, 1,
      [('b', 'shipyard', 1), ('b', 'missile_silo', 2)]),
     ('long_range_warheads', 'Ogives longue portée', 'Long-Range Warheads', 'ogives-longue-portee', (12500, 2500, 10000), 15000, 1, 12000, 21600, False, True, 2,
      [('b', 'shipyard', 1), ('b', 'missile_silo', 4), ('r', 'impulse_drive', 1)]),
