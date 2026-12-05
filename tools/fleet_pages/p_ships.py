@@ -82,7 +82,7 @@ def body(lang):
 
 ## Règles
 
-1. Les vaisseaux se construisent au **Dock orbital**, sur une planète ou une lune. Une commande n'est acceptée que si la base peut la payer en entier ; chaque unité est ensuite payée au moment où elle entre en production (voir [Dock orbital](/fr/fleet/orbital-dock)).
+1. Les vaisseaux se construisent au **Dock orbital**, sur une planète ou une lune. Chaque unité est payée au moment où elle entre en production : il suffit d'avoir la première en stock, et une commande mise en file derrière une autre peut attendre que les ressources arrivent (voir [Dock orbital](/fr/fleet/orbital-dock)).
 2. Un vaisseau coûte **toujours le même prix**, quel que soit le nombre déjà construit.
 3. Le jeu les classe en trois familles : **Vaisseaux Civils**, **Vaisseaux de Combat** et **Vaisseaux Spéciaux**.
 4. Chaque vaisseau a un **moteur d'origine**. La Navette de fret, le Récupérateur et le Frappe-orbital **passent d'eux-mêmes à un meilleur moteur** quand la recherche de ce moteur atteint un niveau donné : leur vitesse de base et leur consommation changent avec lui (table plus bas). Si plusieurs objectifs sont atteints, le moteur le plus avancé l'emporte.
@@ -161,7 +161,7 @@ Le Récupérateur passe à la Navigation Transdimensionnelle dès son niveau 15,
 
 ## Rules
 
-1. Ships are built at the **Orbital Dock**, on a planet or a moon. An order is only accepted if the base can pay for all of it; each unit is then paid when it enters production (see [Orbital Dock](/en/fleet/orbital-dock)).
+1. Ships are built at the **Orbital Dock**, on a planet or a moon. Each unit is paid when it enters production: you only need the first one in stock, and an order queued behind another may wait for the resources to arrive (see [Orbital Dock](/en/fleet/orbital-dock)).
 2. A ship **always costs the same**, however many you already built.
 3. The game sorts them into three families: **Civil Ships**, **Combat Ships** and **Special Ships**.
 4. Every ship has a **built-in drive**. The Cargo Shuttle, the Salvager and the Orbital Striker **switch to a better drive on their own** once that drive's research reaches a given level: their base speed and consumption change with it (table below). If several goals are met, the most advanced drive wins.

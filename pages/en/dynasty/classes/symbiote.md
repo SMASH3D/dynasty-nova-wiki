@@ -185,15 +185,15 @@ graph TB
 |---|---|---|---|---|
 | 1 | **Cold Blood** | key | Your planets' temperature bonuses, cold for hydrogen and heat for solar, are 10% stronger. |  |
 | 2 | **Planetary Climate Control** | 3 ranks | On each planet, shift the temperature by 30° toward the cold or the heat, adjustable once a week. | 3 × 10° |
-| 3 | **A · Cold Pole** | choice | Your hydrogen synthesizer's cold bonus is 25% stronger still. | |
+| 3 | **A · Cold Pole** | choice | Your Hydrogen Condenser's cold bonus is 25% stronger still. | |
 |  | **B · Hot Pole** |  | The heat bonus of your solar plants and satellites is 25% stronger still. | |
-| 4 | **Skin of Light** | 3 ranks | The share of your solar satellites' energy that comes from temperature is 45% stronger. | 3 × 15% |
+| 4 | **Skin of Light** | 3 ranks | The share of your Solar Collectors' energy that comes from temperature is 45% stronger. | 3 × 15% |
 | 5 | **The Long Season** | key | Your solar plants always produce as at the month's hottest, instead of following the cycle. |  |
-| 6 | **A · Deep Roots** | choice | On a planet too hot for it, your hydrogen synthesizer's yield never drops below ×1. | |
+| 6 | **A · Deep Roots** | choice | On a planet too hot for it, your Hydrogen Condenser's yield never drops below ×1. | |
 |  | **B · Winter Sun** |  | On a cold planet, your solar plants' yield never drops below ×1.25. | |
 | 7 | **Reading the Climate** | 3 ranks | Your planets' temperature bonuses are 30% stronger still. | 3 × 10% |
-| 8 | **High-Altitude Satellites** | key | Your solar satellites produce as if the planet were 40° hotter. |  |
-| 9 | **The Two Seasons** | ultimate | Your hydrogen synthesizer reads the planet's coldest temperature, not its hottest. |  |
+| 8 | **High-Altitude Satellites** | key | Your Solar Collectors produce as if the planet were 40° hotter. |  |
+| 9 | **The Two Seasons** | ultimate | Your Hydrogen Condenser reads the planet's coldest temperature, not its hottest. |  |
 
 - **Cold Blood** and **Reading the Climate** add up (40% at most) and work on the Hydrogen Condenser and the Photovoltaic Sensors, not on Solar Collectors.
 - **Planetary Climate Control**: never on a moon. The first setting is immediate; after that each planet waits 7 days between two settings, going back to "no shift" included. The shift applies to the Condenser, the Sensors and the Collectors at once, in the same direction: toward the cold, more hydrogen and less solar energy.
@@ -218,8 +218,8 @@ graph TB
 | 5 | **Layering** | key | Your planets' position bonus is 90% stronger still. |  |
 | 6 | **A · Ground Gained** | choice | Each of your planets gains 2 buildable fields. | |
 |  | **B · Full Moon** |  | Your moons are no longer bounded by their diameter: each lunar base level gives them all its fields. | |
-| 7 | **Living Soil** | 3 ranks | Your terraformer and lunar base cost 24% less. | 3 × 8% |
-| 8 | **Living Terraformer** | key | Each terraformer level gives +1 field on top of its 5. |  |
+| 7 | **Living Soil** | 3 ranks | Your Planetary Modulator and Lunar Base cost 24% less. | 3 × 8% |
+| 8 | **Living Terraformer** | key | Each Planetary Modulator level gives +1 field on top of its 5. |  |
 | 9 | **Transplantation** | ultimate | Once a week, move a colony to a free position of its system, buildings and moon included, if no fleet is flying to or from it. |  |
 
 - **Roots** and **Hollowed Moons** set a **floor**: the metal and crystal mines of each of your planets, homeworld included, get at least this position bonus (15%, then 30% at rank 3 of Hollowed Moons), wherever they sit. The floor replaces a weaker bonus, it does not add to it. Moons get none.
@@ -265,16 +265,16 @@ The most the talents of both trees can bring this class, lever by lever. Past it
 | Class cap (talents of both trees) | What the class tree reaches |
 |---|---|
 | The temperature bonuses (cold for hydrogen, heat for solar) gain 40% amplitude | 40% |
-| The hydrogen synthesizer's cold bonus gains 25% amplitude | 25% |
+| The Hydrogen Condenser's cold bonus gains 25% amplitude | 25% |
 | The heat bonus of the solar plant and satellites gains 25% amplitude | 25% |
-| The share of solar satellites' energy that comes from temperature gains 45% amplitude | 45% |
+| The share of Solar Collectors' energy that comes from temperature gains 45% amplitude | 45% |
 | Every planet gets at least 30% position bonus on its metal and crystal mines | 30% |
 | The mother planet receives 105% of the position bonus of its place in the system | 105% |
 | The metal mines' position bonus gains 20% amplitude | 20% |
 | The crystal mines' position bonus gains 20% amplitude | 20% |
 | The system position bonus gains 90% amplitude | 90% |
 | +4 fields on every planet | 2 |
-| −24% terraformer and lunar base cost | 24% |
+| −24% Planetary Modulator and Lunar Base cost | 24% |
 | −15% building cost on a small world | 15% |
 
 The fields row is completed by the common tree's Surveyors (+2): the class tree only gives 2 of the 4. The Host's bonuses, the Climate Control, the yield floors, the Modulator fields are mechanics bounded to what the tree gives: no point is lost there.

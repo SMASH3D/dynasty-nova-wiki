@@ -52,6 +52,9 @@ updated: "2026-10-21T16:00:33.172Z"
 21. A private universe you created **stays open** until the end of the period paid, then ends as usual.
 22. If you cancel the deletion while the period paid is still running, the renewal resumes.
 
+### Account never confirmed
+23. An account whose email address was never confirmed cannot log in. **30 days after registration**, if it is still unconfirmed and has never entered a universe, it is wiped automatically, without any email: its pseudo and address become free at once, for you as for anyone else.
+
 ## Worked example
 
 You ask for the deletion on 16 October at 10:00:

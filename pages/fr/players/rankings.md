@@ -13,7 +13,7 @@ updated: "2026-10-15T18:54:50.409Z"
 
 # Classements et points
 
-> **En bref** : tout ce que vous bâtissez rapporte des points, à raison de **1 point pour 1 000 ressources** de son coût. Les joueurs sont classés sur quatre tableaux : Points (le total), Économie, Recherche et Militaire. Les alliances ont deux classements à elles : Puissance et Progression.
+> **En bref** : tout ce que vous bâtissez rapporte des points, à raison de **1 point pour 1 000 ressources** de son coût. Les joueurs sont classés sur quatre tableaux : Points (le total), Économie, Recherche et Militaire, plus Hauts faits quand l'univers les ouvre. Les alliances ont deux classements à elles : Puissance et Progression.
 {.is-info}
 
 ## Règles
@@ -25,10 +25,11 @@ updated: "2026-10-15T18:54:50.409Z"
 4. **Recherche** : chaque niveau de technologie, de la même façon.
 5. **Militaire** : **tous les vaisseaux**, y compris les vaisseaux civils (Navette de fret, Cargo stellaire, Pionnier spatial, Récupérateur, Éclaireur, Collecteur solaire), toutes les défenses et tous les missiles, à quai comme en vol.
 6. **Points** (le classement général) = Économie + Recherche + Militaire.
+   Un cinquième tableau, **Hauts faits**, classe les joueurs sur leurs points de hauts faits, qui ne se mélangent pas avec les points ci-dessus. Il n'apparaît que dans les univers qui ont ouvert les hauts faits (fermés par défaut). À égalité, celui qui a obtenu son dernier haut fait le plus tôt passe devant.
 7. Les points sont gagnés à la **fin** d'un niveau de bâtiment ou de recherche, et **à chaque livraison** du chantier pour les vaisseaux et les défenses.
 
 ### Ce qui fait monter ou baisser
-8. **Baissent** : vaisseaux et défenses détruits, missiles tirés, niveau de bâtiment démoli (il retire les points de ce niveau), colonie abandonnée (ses bâtiments, vaisseaux et défenses), lune détruite (ses bâtiments et tout ce qui s'y trouve).
+8. **Baissent** : vaisseaux et défenses détruits, missiles tirés, niveau de bâtiment démoli (il retire les points de ce niveau), colonie abandonnée (ses bâtiments, vaisseaux et défenses), lune détruite (ses bâtiments et tout ce qui s'y trouve), vaisseaux abandonnés pendant leur réparation à la Station de réparation.
 9. **Ne baissent pas** : les vaisseaux remorqués par la Station de réparation et les défenses remises en état après un combat, puisqu'ils ne sont pas perdus. Abandonner une colonie ne retire **aucun point de recherche** : les technologies appartiennent à l'empire.
 10. **Montent aussi** : vaisseaux trouvés en expédition, niveau de bâtiment offert (il compte comme un niveau construit), planète abandonnée recolonisée (vous recevez les points de ce qui y est encore debout).
 
@@ -84,7 +85,7 @@ Points de chaque défense et missile :
 | Éjecteur à plasma | 50 000 | 50 000 | 30 000 | 130 |
 | Barrière défensive | 10 000 | 10 000 | 0 | 20 |
 | Dôme protecteur | 50 000 | 50 000 | 0 | 100 |
-| Contre-ogives | 8 000 | 2 000 | 0 | 10 |
+| Intercepteurs | 8 000 | 2 000 | 0 | 10 |
 | Ogives longue portée | 12 500 | 2 500 | 10 000 | 25 |
 
 | Classement | Ce qui compte | Ce qui fait baisser |

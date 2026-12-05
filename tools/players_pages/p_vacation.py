@@ -23,6 +23,7 @@ def body(lang):
 2. **Conditions de départ**, toutes nécessaires :
    - aucune de vos flottes n'est en vol ;
    - aucun ordre n'est en cours : bâtiment, recherche, vaisseaux ou défenses ;
+   - aucune [Station de réparation](/fr/economy/repair-station) ne répare de vaisseaux ;
    - aucune attaque n'est en approche.
    Tant qu'une condition manque, le bouton est grisé et le jeu dit ce qu'il faut attendre.
 3. Au départ, chaque planète reçoit ce qu'elle a produit jusqu'à cet instant. Ensuite, la **production tombe à zéro** sur toutes vos planètes et lunes.
@@ -55,6 +56,7 @@ Vous partez le {d(START, 'fr')} :
 ## Pièges fréquents
 
 - **Préparez le départ** : faites rentrer vos flottes, laissez finir ou annulez vos ordres, sinon le départ est refusé.
+- **Les réparations en cours bloquent aussi le départ** : un joueur battu en défense ne peut pas s'abriter en vacances pendant que sa flotte est remise en état. Attendez la fin des réparations, ou abandonnez les vaisseaux en réparation depuis la page des vaisseaux de la planète : ils sont **perdus**, sans ressource rendue ni champ de débris, et vos points militaires baissent d'autant.
 - **Pas de départ sous la menace** : une attaque déjà lancée contre vous bloque le mode vacances.
 - **Les débris restent recyclables** : un champ de ruines au-dessus de votre planète peut être récupéré par d'autres pendant votre absence.
 - **Pas de production** : vos mines ne travaillent pas pendant les vacances.
@@ -78,6 +80,7 @@ Vous partez le {d(START, 'fr')} :
 2. **Departure conditions**, all required:
    - none of your fleets is in flight;
    - no order is running: building, research, ships or defenses;
+   - no [Repair Station](/en/economy/repair-station) is repairing ships;
    - no attack is inbound.
    While a condition is missing, the button is greyed out and the game says what to wait for.
 3. On departure, each planet is paid what it produced up to that moment. Then **production drops to zero** on all your planets and moons.
@@ -110,6 +113,7 @@ You leave on {d(START, 'en')}:
 ## Common pitfalls
 
 - **Prepare your departure**: bring your fleets home, let your orders finish or cancel them, otherwise the departure is refused.
+- **Repairs in progress also block the departure**: a player beaten in defense cannot shelter in vacation while their fleet is being repaired. Wait for the repairs to finish, or give up the ships under repair from the planet's ships page: they are **lost**, with no resources returned and no debris field, and your military points drop accordingly.
 - **No departure under threat**: an attack already launched at you blocks vacation mode.
 - **Debris stays recyclable**: a debris field above your planet can be collected by others while you are away.
 - **No production**: your mines do not work during the vacation.

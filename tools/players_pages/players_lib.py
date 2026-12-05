@@ -1,4 +1,4 @@
-"""Valeurs et règles de la rubrique Joueurs, reprises du code du jeu (astro-nova-backend main 7b255c83, 15 octobre 2026 ; sources dans DONNEES, section « Joueurs (code, 15 octobre 2026) »).
+"""Valeurs et règles de la rubrique Joueurs, reprises du code du jeu (astro-nova-backend main 7b255c83, 15 octobre 2026, puis main b7bdc0cd7, 5 décembre 2026 ; sources dans DONNEES, sections « Joueurs (code, 15 octobre 2026) » et « Audit du 5 décembre 2026 : Joueurs »).
 
 Régénérer une page : python3 tools/players_pages/p_rankings.py tools/players_pages  (idem p_index, p_beginner, p_attack, p_vacation, p_inactivity, p_messages).
 Chaque script réécrit le corps des pages FR et EN sans toucher au front matter (sauf titre ou description passés à write()).
@@ -16,6 +16,9 @@ NEWCOMER_DAYS = 7
 # Limite d'attaques (BashingRule::default, AttackTally : tranche fixe)
 BASH_MAX, BASH_WINDOW_H = 6, 24
 BASH_REDLINE = (6, 24)
+# Guerre et opérations groupées (BashingRule::duringWar, PlayerBashingRule, AllianceBashingQuota::OPERATION_WEIGHT, #724)
+BASH_WAR_FACTOR = 2                        # limite doublée contre un membre d'une alliance en guerre avec la vôtre
+OPERATION_WEIGHT = 2                       # une opération groupée pèse 2 attaques sur le budget de l'alliance
 # Mode vacances (VacationMode::MINIMUM_HOURS)
 VACATION_MIN_H = 48
 # Succession du fondateur (config/services.yaml alliance_succession_*)

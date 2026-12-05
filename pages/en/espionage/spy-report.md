@@ -32,7 +32,7 @@ updated: "2026-10-15T18:52:59.332Z"
 
 5. Each section opens at its **effective level** tier (see [Spying](/en/espionage/spying)):
    - **Resources** from 1: metal, crystal and hydrogen on hand when the probes arrive, production up to that moment included (within storage limits);
-   - **Fleet** from 3: the ships stationed on the spied body;
+   - **Fleet** from 3: the ships stationed on the spied body, then one "…'s garrison" block per ally standing guard there, with their name and ships: they will fight alongside the owner;
    - **Defenses** and **Missiles** from 5: missiles are listed apart, since they do not fight;
    - **Buildings** from 7: the level of each building;
    - **Research** from 9: the level of each of the player's research.
@@ -67,6 +67,7 @@ You send **2 Scouts**. The report shows resources and fleet, but the defenses ar
 - **Reports age**: the target produces, builds and moves its fleet. Spy right before attacking.
 - **An empty report may mean vacation**: check the status in the galaxy view.
 - **Planet and moon are two targets**: the fleet stationed on the moon does not show in the planet's report, and vice versa.
+- **Count the garrisons**: an ally's garrison fleet defends alongside the target. It only shows from the Fleet tier, like the owner's.
 
 ## Related pages
 

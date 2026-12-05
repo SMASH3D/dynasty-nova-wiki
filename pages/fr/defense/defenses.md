@@ -31,7 +31,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 1. Les défenses se construisent au **Dock orbital**, sur une planète ou sur une lune qui en possède un.
 2. Pendant l'agrandissement du Dock orbital, **aucune commande** de défense n'est acceptée.
 3. Les défenses ont **leur propre file**, distincte de celle des vaisseaux : les deux avancent en même temps. La file accepte **2 commandes** (**5** avec le Premium), celle en cours comprise (voir [Files de construction](/fr/economy/build-queue)).
-4. À la commande, la planète doit avoir les ressources de **toute la quantité**. Chaque unité est ensuite payée au moment où elle entre en production ; si l'unité suivante ne peut plus être payée, la commande s'arrête là.
+4. **Paiement unité par unité** : chaque unité est payée au moment où elle entre en production. À la commande, si le Dock orbital est libre, la planète doit seulement pouvoir payer **la première unité** ; une commande placée derrière une autre, ou des unités ajoutées à une commande, ne demandent **aucun stock** sur le moment (règle du 2 décembre 2026). Si la planète ne peut pas payer une unité quand vient son tour, la commande s'arrête là. La file affiche le temps restant de l'unité en cours.
 5. Commander une défense déjà en attente dans la file l'ajoute à cette commande, sans prendre de place supplémentaire.
 6. **Durée d'une unité**, en secondes, jamais moins d'une seconde :
 $$t = \frac{T}{(1 + D) \times 2^{A}} \div v$$
@@ -52,7 +52,7 @@ $$t = \frac{T}{(1 + D) \times 2^{A}} \div v$$
 ## Exemple chiffré
 
 **Commander 20 Projecteurs balistiques avec un Dock orbital niveau 4** (Assembleur moléculaire 0, vitesse ×1)
-- Coût : 20 × 2 000 = **40 000 métal**, à avoir sur la planète au moment de la commande ; **40 points** militaires une fois construits.
+- Coût : 20 × 2 000 = **40 000 métal**, payés 2 000 par 2 000 à chaque unité lancée (seule la première doit être en stock si le Dock est libre) ; **40 points** militaires une fois construits.
 - Une unité : 2 880 / (1 + 4) = **576 secondes**.
 - La commande entière : 20 × 576 = 11 520 secondes, soit **3 h 12 min**.
 
@@ -124,7 +124,7 @@ Chaque niveau d'Assembleur moléculaire divise encore ces durées par deux.
 ## Pièges fréquents
 
 - **Le Dock orbital bloque les commandes pendant son agrandissement** : lancez vos défenses avant de l'agrandir.
-- **Une grosse commande peut s'arrêter en route** : chaque unité est payée à son tour. Si vous dépensez les ressources ailleurs entre-temps, la commande s'arrête à la dernière unité payée.
+- **Une grosse commande peut s'arrêter en route** : chaque unité est payée à son tour, et le jeu accepte une commande que le stock ne couvre pas encore. Si les ressources ne sont pas là quand vient le tour d'une unité (dépensées ailleurs, transport en retard), la commande s'arrête à la dernière unité payée.
 - **Le Frappe-orbital est l'ennemi des défenses** : il a un tir rapide contre presque toutes. Face à lui, l'Éjecteur à plasma et les deux boucliers résistent le mieux.
 - **Les défenses ne rapportent rien à l'attaquant** : elles ne laissent pas de champ de ruines par défaut. Une planète très défendue coûte cher à attaquer sans rien rendre en débris.
 

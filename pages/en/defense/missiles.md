@@ -21,12 +21,12 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 > Default: **6 attacks per 24 h** · Redline: **6 attacks per 24 h**
 {.is-info}
 
-<img src="/images/illustrations/facilities/arsenal-balistique.jpg" width="180" alt="Ballistic Arsenal"> <img src="/images/illustrations/defense/intercepteurs.jpg" width="180" alt="Anti-Ballistic Missile"> <img src="/images/illustrations/defense/ogives-longue-portee.jpg" width="180" alt="Long-Range Warheads">
+<img src="/images/illustrations/facilities/arsenal-balistique.jpg" width="180" alt="Ballistic Arsenal"> <img src="/images/illustrations/defense/intercepteurs.jpg" width="180" alt="Anti-Ballistic Missiles"> <img src="/images/illustrations/defense/ogives-longue-portee.jpg" width="180" alt="Long-Range Warheads">
 
 ## Rules
 
 ### The Ballistic Arsenal
-1. Missiles are stored in the **Ballistic Arsenal**, which offers **10 slots per level** (level 10 at most). It can only be built on a planet.
+1. Missiles are stored in the **Ballistic Arsenal**, which offers **10 slots per level** (no maximum level since November 8, 2026). It can only be built on a planet.
 2. An **Anti-Ballistic Missile** takes **1 slot**, a **Long-Range Warhead** takes **2**.
 3. Missiles in the queue or under construction already count: an order that would not fit in the free slots is refused before anything is spent.
 4. Missiles take no planet fields. Only the Arsenal itself takes one field per level.
@@ -44,7 +44,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 ### Targets and restrictions
 12. A salvo leaves from a planet and targets a **planet**: never a moon, an empty slot or one of your own planets.
 13. Forbidden against a member of your alliance, a player **in vacation mode** and a protected player ([Beginner protection](/en/players/beginner-protection)). You cannot fire during your own vacation.
-14. A salvo **counts as an attack** in the [attack limit](/en/players/attack-limit) on the targeted player. Since it cannot be recalled, the slot is spent.
+14. A salvo **counts as an attack** in the [attack limit](/en/players/attack-limit) on the targeted player. Since it cannot be recalled, the slot is spent. The limit is doubled when your two alliances are at war.
 15. Firing **ends your own new-player protection**, for good.
 16. An abandoned planet can be targeted: nobody defends it, and the attack limit does not apply.
 17. During **maintenance**, no launch is accepted; a salvo already in flight lands normally.
@@ -58,7 +58,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 22. A defense is only destroyed **whole**. On each line, the salvo destroys as many units as its remaining damage pays for; if it cannot pay for a single one, it moves on to the next, less tough line. Whatever is left at the end is lost.
 23. A salvo **only destroys defenses**: never buildings, the fleet in orbit, resources or the missiles in the silo.
 24. Defenses destroyed by a Warhead are **lost for good**: no free rebuild. Their points are removed.
-25. Both the shooter and the defender get a report: Warheads fired, intercepted, landed, defenses hit and planet of origin.
+25. Both the shooter and the defender get a report: Warheads fired, intercepted, landed, defenses hit and planet of origin. Its recipient can share a strike report in the alliance channel, like a battle report.
 26. Some dynasty talents change the range, the Arsenal capacity, the damage and the interception (see [Dynasty and talents](/en/dynasty)).
 
 ## Worked example
@@ -87,14 +87,14 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 | Missile | Metal | Crystal | Hydrogen | Points | Arsenal slots | Damage | Base time | Requirements |
 |---|---|---|---|---|---|---|---|---|
-| <img src="/images/illustrations/defense/intercepteurs.jpg" width="48" alt="Anti-Ballistic Missile"> Anti-Ballistic Missile | 8,000 | 2,000 | 0 | 10 | 1 | none | 3 h 12 min | Orbital Dock 1, Ballistic Arsenal 2 |
+| <img src="/images/illustrations/defense/intercepteurs.jpg" width="48" alt="Anti-Ballistic Missiles"> Anti-Ballistic Missiles | 8,000 | 2,000 | 0 | 10 | 1 | none | 3 h 12 min | Orbital Dock 1, Ballistic Arsenal 2 |
 | <img src="/images/illustrations/defense/ogives-longue-portee.jpg" width="48" alt="Long-Range Warheads"> Long-Range Warheads | 12,500 | 2,500 | 10,000 | 25 | 2 | 12,000 | 6 h | Orbital Dock 1, Ballistic Arsenal 4, Impulse Drive 1 |
 
 Damage is that of one Warhead with no research (rule 19). An Anti-Ballistic Missile deals no damage: it only shoots down a Warhead. The Impulse Drive 1 required for Warheads already gives a range of 4 systems.
 
 ### Ballistic Arsenal
 
-Requirement: Orbital Dock 1. The cost doubles at each level.
+Requirement: Orbital Dock 1. The cost doubles at each level. The Arsenal no longer has a maximum level: the table stops at level 10.
 
 | Level | Metal | Crystal | Hydrogen | Slots | Warheads at most | Anti-Ballistic Missiles at most |
 |---|---|---|---|---|---|---|

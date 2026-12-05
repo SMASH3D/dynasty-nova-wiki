@@ -21,6 +21,6 @@ updated: "2026-10-15T18:53:14.824Z"
 - [Rapid fire](/en/fleet/rapid-fire): who fires several times at what, and how.
 - [Orbital Dock (shipyard)](/en/fleet/orbital-dock): queues, payment, delivery and build times.
 - [Fleet movement](/en/fleet/movement): fleet slots, distance, duration, hydrogen, recall.
-- [Missions](/en/fleet/missions): the ten missions and their rules.
+- [Missions](/en/fleet/missions): the twelve missions and their rules.
 - [Expeditions](/en/fleet/expeditions): deep space, its conditions and outcomes.
 - [Jump gate](/en/fleet/jump-gate): instant jumps between your moons.

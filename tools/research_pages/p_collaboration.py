@@ -38,7 +38,7 @@ def cost_table(lang):
     fr = lang == 'fr'
     N = lambda x: n(x, lang)
     rows = []
-    for L in range(1, RES['research_network'][3] + 1):
+    for L in range(1, NETWORK_TABLE_MAX + 1):
         m, c, h, e = cost('research_network', L)
         rows.append([L, N(m), N(c), N(h), dur(research_seconds('research_network', L, 10), lang), n(points('research_network', L), lang)])
     hdr = ['Niveau', 'Métal', 'Cristal', 'Hydrogène', 'Durée avec un Centre 10 seul', 'Points'] if fr else \
@@ -59,7 +59,6 @@ def body(lang):
     fr = lang == 'fr'
     N = lambda x: n(x, lang)
     pre = ', '.join(f'{nm(rc, lang)} {lv}' for t, rc, lv in RES['research_network'][6])
-    mx = RES['research_network'][3]
     tl = '\n'.join(f'- **{t[0][0 if fr else 1]}** : {t[1]}.' if fr else f'- **{t[0][1]}**: {t[2]}.' for t in TALENTS)
     if fr:
         return f'''# Collaboration Stellaire
@@ -71,13 +70,13 @@ def body(lang):
 
 ## Règles
 
-1. Prérequis : **{pre}**. Niveau maximum : {mx}.
+1. Prérequis : **{pre}**. Pas de niveau maximum.
 2. Au **niveau N**, une recherche met en réseau jusqu'à **N Centres d'innovation** de vos **autres** planètes du même univers.
 3. Un Centre n'est retenu que si son niveau est **au moins égal** à celui de la planète qui lance la recherche. Parmi ceux-là, les **plus avancés** passent en premier.
 4. **Niveau effectif** = Centre de la planète qui lance la recherche + somme des Centres retenus. C'est lui qui entre dans la formule de durée (voir [Liste des technologies](/fr/research/technologies)).
 5. Le réseau est fixé **au lancement** de l'étude, ou quand une étude en file prend son tour. Améliorer un Centre ensuite ne change pas une étude déjà lancée. Un Centre en travaux compte à son niveau actuel.
 6. La Collaboration Stellaire **ne change pas le coût** des recherches, et les Centres mis en réseau restent libres : ils ne sont ni bloqués ni consommés.
-7. Une seule étude avance à la fois dans l'empire : le réseau accélère cette étude, il n'en lance pas d'autres.
+7. Le réseau accélère l'étude, il n'en lance pas d'autres. Avec le Second centre d'innovation, chacune des deux études a son propre réseau, calculé depuis la planète qui l'a lancée.
 
 ### Talents du Théoricien
 
@@ -108,6 +107,8 @@ Niveau effectif et vitesse par rapport au Centre local seul, quand tous les Cent
 
 ### Coût de la Collaboration Stellaire
 
+La Collaboration Stellaire n'a pas de niveau maximum ; le tableau s'arrête au niveau {NETWORK_TABLE_MAX}. Chaque niveau coûte le double du précédent.
+
 {cost_table(lang)}
 
 ## Pièges fréquents
@@ -134,13 +135,13 @@ Niveau effectif et vitesse par rapport au Centre local seul, quand tous les Cent
 
 ## Rules
 
-1. Requirements: **{pre}**. Maximum level: {mx}.
+1. Requirements: **{pre}**. No maximum level.
 2. At **level N**, a study pools up to **N Innovation Centers** from your **other** planets in the same universe.
 3. A Center is only kept if its level is **at least equal** to that of the planet starting the research. Among those, the **most advanced** come first.
 4. **Effective level** = Center of the planet starting the research + sum of the Centers kept. That is what goes into the duration formula (see [Technologies list](/en/research/technologies)).
 5. The network is set **when the study starts**, or when a queued study takes its turn. Upgrading a Center afterwards does not change a study already running. A Center being upgraded counts at its current level.
 6. Stellar Collaboration **does not change the cost** of research, and pooled Centers stay free: they are neither locked nor used up.
-7. Only one study runs at a time in the empire: the network speeds up that study, it does not start others.
+7. The network speeds up the study, it does not start others. With the Second Innovation Center, each of the two studies has its own network, worked out from the planet that started it.
 
 ### Theorist talents
 
@@ -170,6 +171,8 @@ Effective level and speed compared with the local Center alone, when all Centers
 {gain_table(lang)}
 
 ### Stellar Collaboration cost
+
+Stellar Collaboration has no maximum level; the table stops at level {NETWORK_TABLE_MAX}. Each level costs twice the previous one.
 
 {cost_table(lang)}
 

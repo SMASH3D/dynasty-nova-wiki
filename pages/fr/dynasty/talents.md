@@ -57,6 +57,11 @@ updated: "2026-10-21T16:00:48.869Z"
 16. Le trait de votre dynastie s'ajoute **au-delà** du plafond des talents, puis l'alliance ; le plafond total reste le même pour tout le monde.
 17. Une classe peut renforcer un bonus commun, mais seulement sur un **périmètre étroit** (une famille de missions, de vaisseaux ou de bâtiments). C'est un **accent**, avec son propre plafond.
 18. Les bonus de vitesse de flotte (talents et alliance) **divisent la durée du vol** : +50 % de vitesse = un vol 1,5 fois plus court. Voir [Déplacements](/fr/fleet/movement).
+19. Deux sources s'ajoutent **au-delà de tous ces plafonds**, quand l'univers les ouvre : l'équipement de votre **Arsenal** et le **Courant porteur** (rattrapage des derniers arrivés). Elles ne prennent jamais la place d'un talent sous un plafond.
+20. Dans une **opération groupée** d'alliance, chaque flotte vole et combat avec les talents de son propre commandant ; la formation suit la flotte la plus lente.
+
+### Ce que voient les autres joueurs
+21. Votre profil a un onglet **Talents** : les autres joueurs y voient vos deux arbres, points validés seulement, et votre niveau.
 
 ## Exemple chiffré
 

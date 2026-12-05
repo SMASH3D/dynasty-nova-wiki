@@ -82,7 +82,7 @@ def body(lang):
 3. Un prérequis de **bâtiment** se lit sur la planète (ou la lune) où l'on construit ou d'où l'on lance la recherche. Un prérequis de **technologie** vaut pour tout l'empire. Dans les chemins complets, le Centre d'innovation est celui de la planète qui lance chaque recherche : pour la Porte de saut, bâtie sur une lune, il se trouve sur l'une de vos planètes.
 4. Les prérequis s'enchaînent : une technologie demandée a elle-même ses prérequis. Les tableaux de chemins donnent la **liste complète**, chaînes comprises, en gardant pour chaque élément le niveau le plus élevé demandé.
 5. Les prérequis d'un **bâtiment** ne se vérifient qu'à son premier niveau sur une planète. Ceux d'une **technologie** se vérifient à chaque niveau, sur la planète qui la lance ; ceux d'un **vaisseau** ou d'une **défense**, à chaque commande.
-6. Les bâtiments lunaires (Phalange de capteur, Porte de saut) demandent une Base lunaire sur la même lune.
+6. Les bâtiments lunaires ({nm('sensor_phalanx', lang)}, {nm('jump_gate', lang)}) demandent une Base lunaire sur la même lune.
 7. **Mise en file** : un prérequis compte déjà s'il sera atteint par un ordre placé avant (un bâtiment de la même planète, une étude de l'empire). Il est vérifié de nouveau quand l'ordre démarre ; s'il manque alors, l'ordre est abandonné sans frais.
 
 ## Exemple chiffré
@@ -91,7 +91,7 @@ Pour construire votre premier **Pionnier spatial** et coloniser, il faut au tota
 - Bâtiments, sur la planète qui le construit : {pb}.
 - Technologies : {pr}.
 
-Le Colossus stellaire, le vaisseau le plus exigeant, demande {len(col)} prérequis en tout, dont le Centre d'innovation et le Dock orbital au niveau 12, leur maximum.
+Le Colossus stellaire, le vaisseau le plus exigeant, demande {len(col)} prérequis en tout, dont le Centre d'innovation et le Dock orbital au niveau 12.
 
 ## Données détaillées
 
@@ -132,7 +132,7 @@ Collaboration Stellaire et Diplomatie Stellaire ne débloquent aucun bâtiment, 
 ## Pièges fréquents
 
 - **Renseignement Tactique mène à la colonisation** : son niveau 4 est requis pour la Cosmologie Appliquée, donc pour le Pionnier spatial.
-- **Le Centre d'innovation est le vrai verrou** : {', '.join(nm(c, lang) for c in lab12)} demandent un Centre de niveau 10 ou plus sur la planète qui lance la recherche. Le niveau 12 est aussi le maximum du Centre.
+- **Le Centre d'innovation est le vrai verrou** : {', '.join(nm(c, lang) for c in lab12)} demandent un Centre de niveau 10 ou plus sur la planète qui lance la recherche.
 - **Pliage Spatial ouvre la propulsion lourde** : sans Pliage Spatial 3, pas de Navigation Transdimensionnelle, donc pas de Cuirassé.
 - **Calcul Quantique mène à l'alliance** : son niveau 4 est requis pour la Diplomatie Stellaire, elle-même requise pour fonder une alliance.
 - **Le Dock orbital se monte sur chaque planète** : ses prérequis (Fabrique d'automates 2) et les niveaux de Dock demandés par les vaisseaux se lisent sur la planète qui construit.
@@ -170,7 +170,7 @@ To build your first **Space Pioneer** and colonize, you need in total:
 - Buildings, on the planet building it: {pb}.
 - Technologies: {pr}.
 
-The Stellar Colossus, the most demanding ship, has {len(col)} requirements in all, including the Innovation Center and the Orbital Dock at level 12, their maximum.
+The Stellar Colossus, the most demanding ship, has {len(col)} requirements in all, including the Innovation Center and the Orbital Dock at level 12.
 
 ## Detailed data
 
@@ -211,7 +211,7 @@ Stellar Collaboration and Stellar Diplomacy unlock no building, ship or defense:
 ## Common pitfalls
 
 - **Espionage Technology leads to colonization**: its level 4 is needed for Astrophysics, hence for the Space Pioneer.
-- **The Innovation Center is the real lock**: {', '.join(nm(c, lang) for c in lab12)} need a level 10 Center or higher on the planet starting the research. Level 12 is also the Center's maximum.
+- **The Innovation Center is the real lock**: {', '.join(nm(c, lang) for c in lab12)} need a level 10 Center or higher on the planet starting the research.
 - **Hyperspace Technology opens heavy propulsion**: without Hyperspace Technology 3, no Hyperspace Drive, hence no Battleship.
 - **Quantum Computing leads to alliances**: its level 4 is needed for Stellar Diplomacy, itself needed to found an alliance.
 - **The Orbital Dock is built on each planet**: its requirements (Automaton Factory 2) and the Dock levels ships ask for are read on the planet building them.

@@ -1,5 +1,7 @@
 """Valeurs et formules de la rubrique Recherche, reprises du code du jeu (astro-nova-backend main 7b255c83,
-15 octobre 2026 ; sources dans DONNEES §5). Catalogue relevé dans les tables research, building, ship et defense
+15 octobre 2026 ; sources dans DONNEES §5), mises à jour à l'audit du 5 décembre 2026 (backend main b7bdc0cd7,
+front ac2b4b08e ; DONNEES, « Audit du 5 décembre 2026 : Recherche ») : plus de niveau maximum (#749) sauf
+Diplomatie Stellaire et Base planétaire, noms du 15 novembre. Catalogue relevé dans les tables research, building, ship et defense
 d'une base où toutes les migrations ont été rejouées ; noms affichés relevés dans Astro-Nova-React (src/i18n/locales).
 
 Régénérer : python3 tools/research_pages/p_technologies.py (idem p_tech_tree, p_collaboration, p_index).
@@ -25,43 +27,43 @@ def dur(seconds, lang='fr'):
     parts = ([f"{n(d, lang)} {'j' if lang == 'fr' else 'd'}"] if d else []) + ([f'{h} h'] if h else []) + ([f'{m} min'] if m else []) + ([f'{s} s'] if s or not (d or h or m) else [])
     return ' '.join(parts)
 
-RESEARCH = [  # code, catégorie serveur, position, max, facteur, (M, C, H, énergie) niv. 1, prérequis
- ('energy_science', 'energy', 1, 25, 2, (0, 800, 400, 0), [('b', 'research_lab', 1)]),
- ('plasma', 'energy', 2, 20, 2, (2000, 4000, 1000, 0), [('b', 'research_lab', 4), ('r', 'energy_science', 8), ('r', 'laser', 10), ('r', 'ion', 5)]),
- ('quantum_computing', 'computer', 3, 20, 2, (0, 400, 600, 0), [('b', 'research_lab', 1)]),
- ('research_network', 'computer', 4, 10, 2, (240000, 400000, 160000, 0), [('b', 'research_lab', 10), ('r', 'quantum_computing', 8), ('r', 'hyperspace', 8)]),
- ('combustion_drive', 'drive', 5, 15, 2, (400, 0, 600, 0), [('b', 'research_lab', 1), ('r', 'energy_science', 1)]),
- ('impulse_drive', 'drive', 6, 15, 2, (2000, 4000, 600, 0), [('b', 'research_lab', 2), ('r', 'energy_science', 1), ('r', 'combustion_drive', 3)]),
- ('hyperspace_drive', 'drive', 7, 15, 2, (10000, 20000, 6000, 0), [('b', 'research_lab', 7), ('r', 'energy_science', 1), ('r', 'hyperspace', 3)]),
- ('laser', 'weapons', 8, 20, 2, (200, 100, 0, 0), [('b', 'research_lab', 1), ('r', 'energy_science', 2)]),
- ('ion', 'weapons', 9, 15, 2, (1000, 300, 100, 0), [('b', 'research_lab', 4), ('r', 'energy_science', 4), ('r', 'laser', 5)]),
- ('hyperspace', 'weapons', 10, 15, 2, (0, 4000, 2000, 0), [('b', 'research_lab', 7), ('r', 'energy_science', 5), ('r', 'laser', 7), ('r', 'ion', 5)]),
- ('shielding', 'defense', 11, 20, 2, (200, 600, 0, 0), [('b', 'research_lab', 6), ('r', 'energy_science', 3)]),
- ('armor', 'defense', 12, 20, 2, (1000, 0, 0, 0), [('b', 'research_lab', 2)]),
- ('weapons', 'weapons', 13, 20, 2, (800, 200, 0, 0), [('b', 'research_lab', 4)]),
- ('espionage', 'exploration', 14, 15, 2, (200, 1000, 200, 0), [('b', 'research_lab', 3)]),
- ('astrophysics', 'exploration', 15, 20, 1.75, (4000, 8000, 4000, 0), [('b', 'research_lab', 3), ('r', 'espionage', 4), ('r', 'impulse_drive', 3)]),
- ('graviton', 'weapons', 16, 10, 3, (0, 0, 0, 300000), [('b', 'research_lab', 12), ('r', 'energy_science', 12), ('r', 'laser', 12), ('r', 'ion', 8)]),
+RESEARCH = [  # code, catégorie serveur, position, max (None = sans maximum, #749), facteur, (M, C, H, énergie) niv. 1, prérequis
+ ('energy_science', 'energy', 1, None, 2, (0, 800, 400, 0), [('b', 'research_lab', 1)]),
+ ('plasma', 'energy', 2, None, 2, (2000, 4000, 1000, 0), [('b', 'research_lab', 4), ('r', 'energy_science', 8), ('r', 'laser', 10), ('r', 'ion', 5)]),
+ ('quantum_computing', 'computer', 3, None, 2, (0, 400, 600, 0), [('b', 'research_lab', 1)]),
+ ('research_network', 'computer', 4, None, 2, (240000, 400000, 160000, 0), [('b', 'research_lab', 10), ('r', 'quantum_computing', 8), ('r', 'hyperspace', 8)]),
+ ('combustion_drive', 'drive', 5, None, 2, (400, 0, 600, 0), [('b', 'research_lab', 1), ('r', 'energy_science', 1)]),
+ ('impulse_drive', 'drive', 6, None, 2, (2000, 4000, 600, 0), [('b', 'research_lab', 2), ('r', 'energy_science', 1), ('r', 'combustion_drive', 3)]),
+ ('hyperspace_drive', 'drive', 7, None, 2, (10000, 20000, 6000, 0), [('b', 'research_lab', 7), ('r', 'energy_science', 1), ('r', 'hyperspace', 3)]),
+ ('laser', 'weapons', 8, None, 2, (200, 100, 0, 0), [('b', 'research_lab', 1), ('r', 'energy_science', 2)]),
+ ('ion', 'weapons', 9, None, 2, (1000, 300, 100, 0), [('b', 'research_lab', 4), ('r', 'energy_science', 4), ('r', 'laser', 5)]),
+ ('hyperspace', 'weapons', 10, None, 2, (0, 4000, 2000, 0), [('b', 'research_lab', 7), ('r', 'energy_science', 5), ('r', 'laser', 7), ('r', 'ion', 5)]),
+ ('shielding', 'defense', 11, None, 2, (200, 600, 0, 0), [('b', 'research_lab', 6), ('r', 'energy_science', 3)]),
+ ('armor', 'defense', 12, None, 2, (1000, 0, 0, 0), [('b', 'research_lab', 2)]),
+ ('weapons', 'weapons', 13, None, 2, (800, 200, 0, 0), [('b', 'research_lab', 4)]),
+ ('espionage', 'exploration', 14, None, 2, (200, 1000, 200, 0), [('b', 'research_lab', 3)]),
+ ('astrophysics', 'exploration', 15, None, 1.75, (4000, 8000, 4000, 0), [('b', 'research_lab', 3), ('r', 'espionage', 4), ('r', 'impulse_drive', 3)]),
+ ('graviton', 'weapons', 16, None, 3, (0, 0, 0, 300000), [('b', 'research_lab', 12), ('r', 'energy_science', 12), ('r', 'laser', 12), ('r', 'ion', 8)]),
  ('interstellar_diplomacy', 'computer', 17, 8, 2, (5000, 10000, 5000, 0), [('b', 'research_lab', 5), ('r', 'quantum_computing', 4)]),
 ]
-BUILDINGS = [  # code, max, portée, prérequis
+BUILDINGS = [  # code, max (None = sans maximum, #749), portée, prérequis
  ('planetary_base', 1, 'planet', []),
- ('metal_mine', 50, 'planet', []),
- ('crystal_mine', 50, 'planet', []),
- ('hydrogen_synthesizer', 50, 'planet', []),
- ('solar_plant', 50, 'planet', []),
- ('fusion_plant', 50, 'planet', [('b', 'hydrogen_synthesizer', 5), ('r', 'energy_science', 3)]),
- ('metal_storage', 20, 'planet', []),
- ('crystal_storage', 20, 'planet', []),
- ('hydrogen_storage', 20, 'planet', []),
- ('research_lab', 12, 'planet', []),
- ('robotic_factory', 10, 'both', []),
- ('shipyard', 12, 'both', [('b', 'robotic_factory', 2)]),
- ('nanite_factory', 10, 'planet', [('b', 'robotic_factory', 10), ('r', 'quantum_computing', 10)]),
- ('terraformer', 10, 'planet', [('b', 'nanite_factory', 1), ('r', 'energy_science', 12)]),
- ('repair_dock', 10, 'planet', [('b', 'shipyard', 2)]),
- ('missile_silo', 10, 'planet', [('b', 'shipyard', 1)]),
- ('logistics_center', 10, 'planet', [('r', 'quantum_computing', 2)]),
+ ('metal_mine', None, 'planet', []),
+ ('crystal_mine', None, 'planet', []),
+ ('hydrogen_synthesizer', None, 'planet', []),
+ ('solar_plant', None, 'planet', []),
+ ('fusion_plant', None, 'planet', [('b', 'hydrogen_synthesizer', 5), ('r', 'energy_science', 3)]),
+ ('metal_storage', None, 'planet', []),
+ ('crystal_storage', None, 'planet', []),
+ ('hydrogen_storage', None, 'planet', []),
+ ('research_lab', None, 'planet', []),
+ ('robotic_factory', None, 'both', []),
+ ('shipyard', None, 'both', [('b', 'robotic_factory', 2)]),
+ ('nanite_factory', None, 'planet', [('b', 'robotic_factory', 10), ('r', 'quantum_computing', 10)]),
+ ('terraformer', None, 'planet', [('b', 'nanite_factory', 1), ('r', 'energy_science', 12)]),
+ ('repair_dock', None, 'planet', [('b', 'shipyard', 2)]),
+ ('missile_silo', None, 'planet', [('b', 'shipyard', 1)]),
+ ('logistics_center', None, 'planet', [('r', 'quantum_computing', 2)]),
  ('lunar_base', None, 'moon', []),
  ('sensor_phalanx', None, 'moon', [('b', 'lunar_base', 1)]),
  ('jump_gate', None, 'moon', [('b', 'lunar_base', 1), ('r', 'hyperspace', 7)]),
@@ -116,7 +118,7 @@ NAMES = {  # code: (FR, EN), noms affichés par le jeu ; vaisseaux : EN provisoi
  'astrophysics': ('Cosmologie Appliquée', 'Astrophysics'),
  'graviton': ('Manipulation Gravitationnelle', 'Graviton Technology'),
  'interstellar_diplomacy': ('Diplomatie Stellaire', 'Stellar Diplomacy'),
- 'planetary_base': ('Base planetaire', 'Planetary Base'),
+ 'planetary_base': ('Base planétaire', 'Planetary Base'),
  'metal_mine': ('Excavateur minéral', 'Mineral Excavator'),
  'crystal_mine': ('Extracteur cristallin', 'Crystal Extractor'),
  'hydrogen_synthesizer': ("Condensateur d'hydrogène", 'Hydrogen Condenser'),
@@ -134,7 +136,7 @@ NAMES = {  # code: (FR, EN), noms affichés par le jeu ; vaisseaux : EN provisoi
  'nanite_factory': ('Assembleur moléculaire', 'Molecular Assembler'),
  'robotic_factory': ("Fabrique d'automates", 'Automaton Factory'),
  'lunar_base': ('Base lunaire', 'Lunar base'),
- 'sensor_phalanx': ('Phalange de capteur', 'Sensor phalanx'),
+ 'sensor_phalanx': ('Phalange de capteurs', 'Sensor phalanx'),
  'jump_gate': ('Porte de saut', 'Jump gate'),
  'small_cargo': ('Navette de fret', 'Cargo Shuttle'),
  'large_cargo': ('Cargo stellaire', 'Stellar Freighter'),
@@ -158,7 +160,7 @@ NAMES = {  # code: (FR, EN), noms affichés par le jeu ; vaisseaux : EN provisoi
  'plasma_ejector': ('Éjecteur à plasma', 'Plasma Ejector'),
  'defensive_barrier': ('Barrière défensive', 'Defensive Barrier'),
  'protective_dome': ('Dôme protecteur', 'Protective Dome'),
- 'interceptors': ('Intercepteurs', 'Interception Missile'),
+ 'interceptors': ('Contre-ogives', 'Anti-Ballistic Missiles'),
  'long_range_warheads': ('Ogives longue portée', 'Long-Range Warheads'),
 }
 def nm(code, lang): return NAMES[code][0 if lang == 'fr' else 1]
@@ -235,3 +237,14 @@ ORDER = [b[0] for b in BUILDINGS] + [r[0] for r in RESEARCH]
 def fmt_need(need, lang):
     keys = sorted(need, key=lambda k: (0 if k in BLD else 1, ORDER.index(k)))
     return ', '.join(f'{nm(k, lang)} {need[k]}' for k in keys)
+
+# --- laboratoires et file (audit du 5 décembre 2026) ---
+SECOND_LAB_PACE = 50     # Second centre d'innovation : TalentMechanics::PARALLEL_RESEARCH_SPEED_CAP_PERCENT, CommonTalents
+TWIN_LAB_PACE = 80       # Centre d'innovation jumeau (Théoricien) avec le Second centre : TheoristTalents TWIN_LABORATORY
+TWIN_LAB_ALONE_PACE = 40 # Centre d'innovation jumeau seul : TWIN_LABORATORY_ALONE
+QUEUE_DEFAULT = (2, 5)   # ConstructionQueueCapacity::DEFAULT_FREE / DEFAULT_PREMIUM, une seule file de recherche par univers (#867)
+ASTRO_TABLE_MAX = 20     # Cosmologie Appliquée n'a plus de maximum (#749) : tableau arrêté au niveau 20, ancien plafond
+NETWORK_TABLE_MAX = 10   # idem pour la Collaboration Stellaire (ancien plafond 10)
+def second_lab_seconds(seconds, pace=SECOND_LAB_PACE):
+    """TalentMechanics::atSecondLaboratoryPace() : ⌈durée × 100 / allure⌉."""
+    return math.ceil(round(seconds * 100 / pace, 6))

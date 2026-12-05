@@ -24,14 +24,23 @@ updated: "2026-10-02T16:38:53.469Z"
 
 ### Bookmarks
 1. A **star** in the galaxy view adds a planet or a moon to your bookmarks, with an optional **private note**.
-2. The **Bookmarks** page (in the menu, next to Reports) shows each bookmark's current occupant, the editable note, and shortcuts to the galaxy, fleet dispatch and quick spy.
+2. The **Bookmarks** page (in the menu, next to Reports) shows each bookmark's current occupant, the editable note, and shortcuts to the galaxy, fleet dispatch and quick spy. A saved fleet group can also be launched from a bookmark.
 3. When sending a fleet, you can pick the destination from your bookmarks, in a side panel with search.
 4. In the orbit view, a star marks bookmarked bodies.
 5. Limit: **10 bookmarks** on a standard account, **200** with Premium.
 
 ### Empire view
-6. The Empire view gathers, for **all your planets**, stocks, running constructions, fleets and what needs your attention.
-7. It is a **Premium** feature.
+6. The Empire view gathers, for **all your planets** in the universe, on a single page:
+   - **resources**: output per hour, storage fill and time until full, energy;
+   - each base's **buildings**, with the level reached once the queue is done and what can be started right away;
+   - **queues**: each base's four queues, idle ones flagged;
+   - **fleet movements** and **military forces** (ships, defenses, missiles, including those in flight);
+   - the **Technologies** tab: each research with its current effect, the next level's cost, the base that would finish it soonest, running studies and the shared queue.
+7. It is a **Premium** feature. Without Premium, each base is viewed one at a time.
+
+### Planet order
+8. The **Planet order** button sorts your planets three ways: **Arrival** (the mother planet, then the others in the order they joined your dynasty; a retaken planet counts from the day it was retaken), **Galaxy** (by position) or **Custom** (drag and drop).
+9. Each moon stays right after its planet.
 
 ## Worked example
 

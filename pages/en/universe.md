@@ -20,7 +20,7 @@ updated: "2026-10-15T18:53:47.968Z"
 - [Universes](/en/universe/universes): separate games, settings, speeds, joining a universe
 - [Coordinates](/en/universe/coordinates): galaxy, system, position, wrap-around map, distances
 - [The galaxy view](/en/universe/galaxy-view): unexplored cells, badges, deep space, Stellar Station
-- [Planets: size, temperature, type](/en/universe/planets): fields, temperature, position bonus
+- [Planets: size, temperature, type](/en/universe/planets): fields, temperature, position bonus, planet order
 - [Colonization](/en/universe/colonization): Space Pioneer, Astrophysics, abandoned planets
 - [Abandoning a colony](/en/universe/abandoning-a-planet): conditions, first shock, decay
 - [Moons](/en/universe/moons): formation, diameter, fields, Lunar base

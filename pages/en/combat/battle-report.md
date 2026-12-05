@@ -43,11 +43,17 @@ updated: "2026-10-15T18:52:25.027Z"
 16. Defenses rebuilt for free after the battle are not listed: they are back on the planet. See [Defense rebuild](/en/combat/defense-rebuild).
 
 ### Sharing
-17. **Share with the alliance**: the message only carries a link to the report, which each member opens with their own rights. It stays 30 days in the channel.
-18. **Public link** ("Show off this battle"): a showcase anyone can open, with no coordinates, no planet names, no unit-by-unit breakdown, no debris and no time of the battle. The opponent is told and can hide their name. At most 10 publications per 24 hours.
+17. **Share with the alliance**: the message only carries a link to the report, which each member opens with their own rights. It stays 30 days in the channel. Spy reports and [missile](/en/defense/missiles) strike reports are shared the same way.
+18. **Public link** ("Show off this battle"): a showcase anyone can open, even without an account. It shows both players, the universe, the day of the battle, fleet and defense totals, losses, total plunder and, since November 14, 2026, the **debris field as one rounded total** (never resource by resource). It never shows coordinates, planet names, the unit-by-unit breakdown or the time of the battle. The opponent is told and can hide their name. **At most 10 publications per 24 hours.**
+   - The showcase can also be posted as a card in the **General** or **Alliance** chat channel; taking the link down greys the card out everywhere.
+   - Showcases feed the universe's **Hall of Fame**: Recent, Biggest losses, Humiliation of the week, Finest fails and Biggest debris fields (battles against the AI, pirates and aliens are left out of these rankings, except Recent).
 
 ### Moon destruction
 19. A Moon destruction mission produces a separate "Moon destruction" report: see [Moon destruction](/en/combat/moon-destruction).
+
+### Garrisons and grouped operations
+20. Every ally whose **garrison** stood guard gets the report from the defender's side, naming the planet defended. The report lists, for each garrison, what it brought, lost and got back from the host's Repair Station.
+21. In a **grouped operation**, every participant gets a report; each copy details the whole formation: who brought what, lost what and carried home what.
 
 ## Worked example
 

@@ -17,25 +17,30 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / 'pages'
 MAX_LEVEL = 50
+# Aucun bâtiment n'a de niveau maximal depuis Backend#749 (8 novembre 2026, migration Version20270419090000).
+# Règle d'affichage : jusqu'au premier niveau dont le coût (métal + cristal + hydrogène) dépasse COST_BOUND, 50 au plus.
+COST_BOUND = 100_000_000_000
+# RepairDock::SALVAGE_FACTOR (coefficient de la Station de réparation), 57 % au-delà du niveau 20
+REPAIR = [0.45, 0.48, 0.49, 0.50, 0.51, 0.52, 0.53, 0.53, 0.54, 0.54, 0.55, 0.55, 0.55, 0.56, 0.56, 0.56, 0.56, 0.57, 0.57, 0.57]
 
 # code: (coût niv. 1 métal, cristal, hydrogène), facteur, niveau max (None = aucun), énergie requise niv. 1, multiplicateur
 CATALOG = {
-    'metal_mine': ((60, 15, 0), 1.5, 50, 0, None),
-    'crystal_mine': ((48, 24, 0), 1.6, 50, 0, None),
-    'hydrogen_synthesizer': ((225, 75, 0), 1.5, 50, 0, None),
-    'solar_plant': ((75, 30, 0), 1.5, 50, 0, None),
-    'fusion_plant': ((900, 360, 180), 1.8, 50, 0, None),
-    'metal_storage': ((1000, 0, 0), 2, 20, 0, None),
-    'crystal_storage': ((1000, 500, 0), 2, 20, 0, None),
-    'hydrogen_storage': ((1000, 1000, 0), 2, 20, 0, None),
-    'research_lab': ((200, 400, 200), 2, 12, 0, None),
-    'robotic_factory': ((400, 120, 200), 2, 10, 0, None),
-    'shipyard': ((400, 200, 100), 2, 12, 0, None),
-    'nanite_factory': ((1000000, 500000, 100000), 2, 10, 0, None),
-    'repair_dock': ((200, 0, 50), 5, 10, 50, 2.5),
-    'terraformer': ((0, 50000, 100000), 2, 10, 1000, 2),
-    'missile_silo': ((20000, 20000, 1000), 2, 10, 0, None),
-    'logistics_center': ((20000, 40000, 0), 2, 10, 0, None),
+    'metal_mine': ((60, 15, 0), 1.5, None, 0, None),
+    'crystal_mine': ((48, 24, 0), 1.6, None, 0, None),
+    'hydrogen_synthesizer': ((225, 75, 0), 1.5, None, 0, None),
+    'solar_plant': ((75, 30, 0), 1.5, None, 0, None),
+    'fusion_plant': ((900, 360, 180), 1.8, None, 0, None),
+    'metal_storage': ((1000, 0, 0), 2, None, 0, None),
+    'crystal_storage': ((1000, 500, 0), 2, None, 0, None),
+    'hydrogen_storage': ((1000, 1000, 0), 2, None, 0, None),
+    'research_lab': ((200, 400, 200), 2, None, 0, None),
+    'robotic_factory': ((400, 120, 200), 2, None, 0, None),
+    'shipyard': ((400, 200, 100), 2, None, 0, None),
+    'nanite_factory': ((1000000, 500000, 100000), 2, None, 0, None),
+    'repair_dock': ((200, 0, 50), 5, None, 50, 2.5),
+    'terraformer': ((0, 50000, 100000), 2, None, 1000, 2),
+    'missile_silo': ((20000, 20000, 1000), 2, None, 0, None),
+    'logistics_center': ((20000, 40000, 0), 2, None, 0, None),
     'lunar_base': ((20000, 40000, 20000), 2, None, 0, None),
     'sensor_phalanx': ((20000, 40000, 20000), 2, None, 0, None),
     'jump_gate': ((2000000, 4000000, 2000000), 2, None, 0, None),
@@ -59,7 +64,7 @@ NAMES = {
     'missile_silo': ('Arsenal balistique', 'Ballistic Arsenal'),
     'logistics_center': ('Centre logistique', 'Logistics Center'),
     'lunar_base': ('Base lunaire', 'Lunar base'),
-    'sensor_phalanx': ('Phalange de capteur', 'Sensor phalanx'),
+    'sensor_phalanx': ('Phalange de capteurs', 'Sensor phalanx'),
     'jump_gate': ('Porte de saut', 'Jump gate'),
 }
 
@@ -94,7 +99,17 @@ def cost(code, level):
 
 
 def levels(code):
-    return range(1, min(CATALOG[code][2] or MAX_LEVEL, MAX_LEVEL) + 1)
+    if CATALOG[code][2]:
+        return range(1, min(CATALOG[code][2], MAX_LEVEL) + 1)
+    last = 1
+    while last < MAX_LEVEL and sum(cost(code, last)[:3]) <= COST_BOUND:
+        last += 1
+    return range(1, last + 1)
+
+
+def pct(x, locale):
+    t = f'{x:g}'
+    return t.replace('.', ',') + ' %' if locale == 'fr' else t + '%'
 
 
 def g(n):
@@ -121,12 +136,15 @@ def table(code, locale):
                           lambda n, se=se: 30 * n * (1.05 + 0.01 * se) ** n) for se in FUSION_SE]
         + [('Hydrogène consommé / h' if fr else 'Hydrogen used / h', lambda n: 10 * g(n))],
         'metal_storage': [('Capacité' if fr else 'Capacity', lambda n: 5000 * math.floor(2.5 * math.exp(20 * n / 33)))],
-        'logistics_center': [('Stockage' if fr else 'Storage', lambda n: f'+{10 * n} %' if fr else f'+{10 * n}%')],
+        'logistics_center': [('Stockage' if fr else 'Storage', lambda n: f'+{10 * n} %' if fr else f'+{10 * n}%'),
+                             ('Places de garnison' if fr else 'Garrison places', lambda n: str(min(8, 1 + n // 2)))],
         'research_lab': [('Durée des recherches' if fr else 'Research time', lambda n: f'÷ {n + 1}')],
         'robotic_factory': [('Durée des bâtiments' if fr else 'Building time', lambda n: f'÷ {n + 1}')],
         'nanite_factory': [('Durée des bâtiments' if fr else 'Building time', lambda n: f'÷ {fmt(2 ** n, locale)}')],
         'terraformer': [('Cases en plus (total)' if fr else 'Extra fields (total)', lambda n: f'+{5 * n + n // 2}')],
         'lunar_base': [('Cases (plafond : diamètre)' if fr else 'Fields (capped by diameter)', lambda n: 3 * n)],
+        'repair_dock': [('Part récupérée (débris 30 %)' if fr else 'Recovered share (debris 30%)',
+                         lambda n: pct(round(REPAIR[min(n, len(REPAIR)) - 1] * 70, 2), locale))],
     }
     extra['crystal_storage'] = extra['hydrogen_storage'] = extra['metal_storage']
     columns = extra.get(code, [])
@@ -148,27 +166,27 @@ NOTES = {
         'hydrogen_synthesizer': "Production de base : à multiplier par le facteur de température (1,44 − 0,004 × température maximale), par exemple ×1,28 à 40 °C ou ×1,56 à −30 °C.",
         'solar_plant': "Production de base, valable quand la température actuelle est nulle ou négative ; au-dessus, multipliez par (1 + température actuelle / 100), par exemple ×1,23 à 23 °C.",
         'fusion_plant': "La production dépend du niveau de Science Énergétique ; trois niveaux sont montrés. Le Réacteur demande Condensateur d'hydrogène 5 et Science Énergétique 3.",
-        'metal_storage': "Capacité du bâtiment seul, avant les 10 000 par niveau de Base planetaire et le bonus du Centre logistique.",
-        'logistics_center': "Le bonus s'ajoute à ceux des talents et s'applique à toute la capacité de stockage de la base, Base planetaire comprise.",
+        'metal_storage': "Capacité du bâtiment seul, avant les 10 000 par niveau de Base planétaire et le bonus du Centre logistique.",
         'research_lab': "Durée de base des recherches, hors réseau de laboratoires (Collaboration Stellaire).",
         'robotic_factory': "Se combine avec l'Assembleur moléculaire : la durée est divisée par (1 + niveau de la Fabrique) × 2^niveau de l'Assembleur.",
         'nanite_factory': "Se combine avec la Fabrique d'automates : la durée est divisée par (1 + niveau de la Fabrique) × 2^niveau de l'Assembleur.",
         'terraformer': "5 cases par niveau, plus une case tous les deux niveaux (total cumulé). L'énergie requise est un seuil à atteindre pour construire le niveau, elle n'est pas consommée.",
         'lunar_base': "3 cases par niveau, sans dépasser ce que permet le diamètre de la lune.",
-        'repair_dock': "L'énergie requise est un seuil à atteindre pour construire le niveau ; la Station n'en consomme pas en fonctionnement.",
+        'repair_dock': "L'énergie requise est un seuil à atteindre pour construire le niveau ; la Station n'en consomme pas en fonctionnement. Le coefficient de récupération ne monte plus au-delà du niveau 20 (57 %).",
+        'logistics_center': "Le bonus s'ajoute à ceux des talents et s'applique à toute la capacité de stockage de la base, Base planétaire comprise. Places de garnison du bâtiment seul (8 au plus), sans celles du talent d'alliance Garnisons étendues.",
     },
     'en': {
         'hydrogen_synthesizer': 'Base output: multiply by the temperature factor (1.44 − 0.004 × maximum temperature), e.g. ×1.28 at 40 °C or ×1.56 at −30 °C.',
         'solar_plant': 'Base output, valid when the current temperature is zero or below; above that, multiply by (1 + current temperature / 100), e.g. ×1.23 at 23 °C.',
         'fusion_plant': 'Output depends on the Energy Science level; three levels are shown. The Reactor requires Hydrogen Condenser 5 and Energy Science 3.',
         'metal_storage': 'Capacity of the building alone, before the 10,000 per Planetary Base level and the Logistics Center bonus.',
-        'logistics_center': "The bonus adds up with talent bonuses and applies to the base's whole storage capacity, Planetary Base included.",
         'research_lab': 'Base research time, without the laboratory network (Stellar Collaboration).',
         'robotic_factory': 'Combines with the Molecular Assembler: time is divided by (1 + Factory level) × 2^Assembler level.',
         'nanite_factory': 'Combines with the Automaton Factory: time is divided by (1 + Factory level) × 2^Assembler level.',
         'terraformer': '5 fields per level, plus one field every two levels (running total). The energy required is a threshold to build the level, it is not used up.',
         'lunar_base': "3 fields per level, never beyond what the moon's diameter allows.",
-        'repair_dock': 'The energy required is a threshold to build the level; the Station uses none while running.',
+        'repair_dock': 'The energy required is a threshold to build the level; the Station uses none while running. The recovery coefficient no longer rises past level 20 (57%).',
+        'logistics_center': "The bonus adds up with talent bonuses and applies to the base's whole storage capacity, Planetary Base included. Garrison places of the building alone (8 at most), without those of the Extended garrisons alliance talent.",
     },
 }
 for _l in NOTES:
@@ -197,29 +215,29 @@ def example(locale):
 TEXT = {
     'fr': {
         'title': 'Annexe : les bâtiments niveau par niveau',
-        'brief': "> **En bref** : pour chaque bâtiment, le coût de chaque niveau, l'énergie qu'il consomme ou produit et sa production, jusqu'à son niveau maximal (50 au plus). La durée de construction n'est pas indiquée : elle dépend trop de la Fabrique d'automates, de l'Assembleur moléculaire, de la vitesse de l'univers et des talents.\n{.is-info}",
+        'brief': "> **En bref** : pour chaque bâtiment, le coût de chaque niveau, l'énergie qu'il consomme ou produit et sa production, jusqu'à un niveau où le coût dépasse 100 milliards de ressources (50 au plus) : aucun bâtiment n'a plus de niveau maximal, sauf la Base planétaire. La durée de construction n'est pas indiquée : elle dépend trop de la Fabrique d'automates, de l'Assembleur moléculaire, de la vitesse de l'univers et des talents.\n{.is-info}",
         'universe': "> **Paramètre d'univers** : la production est multipliée par la vitesse d'économie de l'univers ; la consommation d'énergie ne l'est pas.\n> Par défaut : **×1** · Redline : **×1**\n{.is-info}",
         'rules': ["Le coût du niveau N vaut le coût du niveau 1 multiplié par le **facteur** du bâtiment, N − 1 fois, arrondi à l'inférieur pour chaque ressource.",
                   "La **production** est donnée à la vitesse ×1, avant les bonus (bonus de position des colonies, Maîtrise du Plasma, talents) et avant un éventuel déficit d'énergie.",
                   "L'**énergie consommée** par une mine ne dépend pas de la vitesse de l'univers. Si la production d'énergie ne suffit pas, les trois mines ralentissent dans la même proportion (voir [L'énergie](/fr/economy/energy)).",
-                  "Un bâtiment sans niveau maximal est montré jusqu'au niveau 50.",
+                  "Aucun bâtiment n'a de niveau maximal depuis le 8 novembre 2026. Chaque tableau s'arrête au premier niveau dont le coût (métal + cristal + hydrogène) dépasse **100 milliards**, et au niveau 50 au plus ; la formule de coût continue au-delà.",
                   "Chaque niveau rapporte des **points** : 1 point par 1 000 ressources de son coût (métal + cristal + hydrogène)."],
         'example': '## Exemple chiffré', 'rules_h': '## Règles', 'data': '## Données détaillées',
-        'factor': 'Facteur {f}, niveau maximal {m}.', 'nomax': 'Facteur {f}, pas de niveau maximal.',
+        'factor': 'Facteur {f}, niveau maximal {m}.', 'nomax': 'Facteur {f}, pas de niveau maximal ; tableau jusqu\'au niveau {m}.',
         'related': "## Pages liées\n\n- [Liste des bâtiments](/fr/economy/buildings)\n- [Les ressources](/fr/economy/resources)\n- [L'énergie](/fr/economy/energy)\n- [Le stockage](/fr/economy/storage)\n- [Modulateur planétaire et Centre logistique](/fr/economy/terraformer-and-logistics)",
         'description': "Coût, énergie et production de chaque bâtiment, niveau par niveau.",
     },
     'en': {
         'title': 'Appendix: buildings level by level',
-        'brief': "> **In short**: for each building, the cost of every level, the energy it uses or produces and its output, up to its maximum level (50 at most). Build time is not shown: it depends too much on the Automaton Factory, the Molecular Assembler, the universe speed and talents.\n{.is-info}",
+        'brief': "> **In short**: for each building, the cost of every level, the energy it uses or produces and its output, up to a level whose cost exceeds 100 billion resources (50 at most): no building has a maximum level any more, except the Planetary Base. Build time is not shown: it depends too much on the Automaton Factory, the Molecular Assembler, the universe speed and talents.\n{.is-info}",
         'universe': '> **Universe setting**: output is multiplied by the universe economy speed; energy use is not.\n> Default: **×1** · Redline: **×1**\n{.is-info}',
         'rules': ["The cost of level N is the level 1 cost multiplied by the building's **factor**, N − 1 times, rounded down for each resource.",
                   'The **output** is given at speed ×1, before bonuses (colony position bonus, Plasma Technology, talents) and before any energy shortage.',
                   'The **energy used** by a mine does not depend on the universe speed. If energy output falls short, all three mines slow down in the same proportion (see [Energy](/en/economy/energy)).',
-                  'A building with no maximum level is shown up to level 50.',
+                  'No building has had a maximum level since November 8, 2026. Each table stops at the first level whose cost (metal + crystal + hydrogen) exceeds **100 billion**, and at level 50 at most; the cost formula goes on beyond.',
                   'Each level is worth **points**: 1 point per 1,000 resources of its cost (metal + crystal + hydrogen).'],
         'example': '## Worked example', 'rules_h': '## Rules', 'data': '## Detailed data',
-        'factor': 'Factor {f}, maximum level {m}.', 'nomax': 'Factor {f}, no maximum level.',
+        'factor': 'Factor {f}, maximum level {m}.', 'nomax': 'Factor {f}, no maximum level; table up to level {m}.',
         'related': '## Related pages\n\n- [Buildings list](/en/economy/buildings)\n- [Resources](/en/economy/resources)\n- [Energy](/en/economy/energy)\n- [Storage](/en/economy/storage)\n- [Planetary Modulator and Logistics Center](/en/economy/terraformer-and-logistics)',
         'description': 'Cost, energy and output of every building, level by level.',
     },
@@ -237,7 +255,7 @@ def body(locale):
             name = NAMES[code][0 if locale == 'fr' else 1]
             _, factor, maxi, _, _ = CATALOG[code]
             f = str(factor).replace('.', ',') if locale == 'fr' else str(factor)
-            out += [f'#### {name}', '', (t['factor'].format(f=f, m=maxi) if maxi else t['nomax'].format(f=f))
+            out += [f'#### {name}', '', (t['factor'].format(f=f, m=maxi) if maxi else t['nomax'].format(f=f, m=levels(code)[-1]))
                     + (' ' + NOTES[locale][code] if code in NOTES[locale] else ''), '', table(code, locale), '']
     out += [t['related'], '']
     return '\n'.join(out)

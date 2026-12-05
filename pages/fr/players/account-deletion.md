@@ -52,6 +52,9 @@ updated: "2026-10-21T16:00:53.277Z"
 21. Un univers privé que vous avez créé **reste ouvert** jusqu'à la fin de la période payée, puis suit sa fin habituelle.
 22. Si vous annulez la suppression alors que la période payée court encore, le renouvellement reprend.
 
+### Compte jamais confirmé
+23. Un compte dont l'adresse e-mail n'a jamais été confirmée ne peut pas se connecter. **30 jours après l'inscription**, s'il n'est toujours pas confirmé et n'est entré dans aucun univers, il est effacé automatiquement, sans mail : son pseudo et son adresse redeviennent libres aussitôt, pour vous comme pour les autres.
+
 ## Exemple chiffré
 
 Vous demandez la suppression le 16 octobre à 10:00 :

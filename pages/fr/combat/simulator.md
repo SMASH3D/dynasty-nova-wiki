@@ -23,7 +23,7 @@ updated: "2026-10-15T18:53:58.417Z"
 2. Depuis un rapport, chaque partie du défenseur compte comme **vue** seulement si l'espionnage a atteint son palier. Le simulateur indique ce qu'il a supposé et la date du rapport.
 3. Un rapport qui **n'a pas vu la flotte** est refusé : il n'y a rien à simuler.
 4. Des **défenses non vues** sont supposées **absentes** : le taux de victoire affiché est alors un plancher optimiste. Saisissez une estimation si vous en avez une.
-5. Des **recherches non vues** sont supposées **égales aux vôtres**, sans vos talents.
+5. Des **recherches non vues** sont supposées **égales à celles de votre camp** dans la simulation (vos niveaux, ou ceux que vous avez saisis), sans vos talents.
 6. Modifier une valeur importée fait passer la simulation en **saisie manuelle** : le rapport n'est plus utilisé.
 7. Le défenseur combat **sans talents ni bonus de dynastie** : ils ne sont jamais révélés.
 8. Les missiles du silo ne combattent jamais : ils ne figurent pas dans le simulateur.
@@ -31,7 +31,7 @@ updated: "2026-10-15T18:53:58.417Z"
 ### Votre camp
 9. Votre flotte combat avec vos recherches, votre dynastie et vos talents, comme dans un vrai combat.
 10. Vous pouvez saisir plus de vaisseaux que vous n'en possédez : le simulateur sert aussi à décider quoi construire.
-11. Pour simuler d'autres niveaux de Systèmes Offensifs, Champs de Protection ou Métallurgie Avancée, remplissez les **trois** champs de recherche.
+11. **Un champ de recherche laissé vide vaut votre niveau réel**, jamais zéro, de votre côté comme pour un défenseur saisi à la main. Un champ rempli remplace ce niveau, champ par champ : pour tester un autre niveau de Systèmes Offensifs, il suffit de remplir ce seul champ.
 
 ### Le résultat
 12. Chaque simulation rejoue le combat **50 fois** et donne les **taux de victoire** de l'attaquant et du défenseur et le taux de match nul, le nombre moyen de rounds, les **pertes** et **survivants** moyens, arrondis à l'unité.
@@ -54,6 +54,7 @@ updated: "2026-10-15T18:53:58.417Z"
 - **Un vieux rapport ment** : une planète change vite, refaites un espionnage avant d'engager.
 - **Le défenseur peut être plus fort que prévu** : ses talents ne sont pas simulés.
 - **Les technologies comptent** : si vous connaissez celles de la cible, saisissez-les.
+- **Un champ vide n'est pas un zéro** : pour simuler un défenseur sans recherche, tapez 0 dans chaque champ ; laissé vide, il prend votre propre niveau.
 
 ## Pages liées
 

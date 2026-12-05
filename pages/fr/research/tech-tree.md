@@ -32,7 +32,7 @@ Pour construire votre premier **Pionnier spatial** et coloniser, il faut au tota
 - Bâtiments, sur la planète qui le construit : Centre d'innovation 3, Fabrique d'automates 2, Dock orbital 4.
 - Technologies : Science Énergétique 1, Propulseur Chimique 3, Moteur Magnétique 3, Renseignement Tactique 4, Cosmologie Appliquée 1.
 
-Le Colossus stellaire, le vaisseau le plus exigeant, demande 9 prérequis en tout, dont le Centre d'innovation et le Dock orbital au niveau 12, leur maximum.
+Le Colossus stellaire, le vaisseau le plus exigeant, demande 9 prérequis en tout, dont le Centre d'innovation et le Dock orbital au niveau 12.
 
 ## Données détaillées
 
@@ -193,7 +193,7 @@ Collaboration Stellaire et Diplomatie Stellaire ne débloquent aucun bâtiment, 
 ## Pièges fréquents
 
 - **Renseignement Tactique mène à la colonisation** : son niveau 4 est requis pour la Cosmologie Appliquée, donc pour le Pionnier spatial.
-- **Le Centre d'innovation est le vrai verrou** : Collaboration Stellaire, Manipulation Gravitationnelle demandent un Centre de niveau 10 ou plus sur la planète qui lance la recherche. Le niveau 12 est aussi le maximum du Centre.
+- **Le Centre d'innovation est le vrai verrou** : Collaboration Stellaire, Manipulation Gravitationnelle demandent un Centre de niveau 10 ou plus sur la planète qui lance la recherche.
 - **Pliage Spatial ouvre la propulsion lourde** : sans Pliage Spatial 3, pas de Navigation Transdimensionnelle, donc pas de Cuirassé.
 - **Calcul Quantique mène à l'alliance** : son niveau 4 est requis pour la Diplomatie Stellaire, elle-même requise pour fonder une alliance.
 - **Le Dock orbital se monte sur chaque planète** : ses prérequis (Fabrique d'automates 2) et les niveaux de Dock demandés par les vaisseaux se lisent sur la planète qui construit.

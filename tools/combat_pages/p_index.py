@@ -8,7 +8,7 @@ def body(lang):
 
 **Déroulement des combats et leurs suites.**
 
-Une flotte en mission Attaque combat ce qui défend la planète ou la lune visée : vaisseaux en orbite et défenses. Le combat dure au plus {ROUNDS} rounds, puis viennent le butin, les débris, la chance de lune et les réparations.
+Une flotte en mission Attaque combat ce qui défend la planète ou la lune visée : vaisseaux en orbite et défenses, plus les garnisons alliées qui y montent la garde. Le combat dure au plus {ROUNDS} rounds, puis viennent le butin, les débris, la chance de lune et les réparations.
 
 ```mermaid
 graph TB
@@ -35,7 +35,7 @@ graph TB
 
 **How battles work and what follows.**
 
-A fleet on an Attack mission fights whatever defends the target planet or moon: ships in orbit and defenses. The battle lasts at most {ROUNDS} rounds, then come the loot, the debris, the moon chance and the repairs.
+A fleet on an Attack mission fights whatever defends the target planet or moon: ships in orbit and defenses, plus any allied garrisons standing guard there. The battle lasts at most {ROUNDS} rounds, then come the loot, the debris, the moon chance and the repairs.
 
 ```mermaid
 graph TB

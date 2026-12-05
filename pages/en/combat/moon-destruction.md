@@ -26,9 +26,9 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 2. It follows the same conditions as an attack: it is not offered against a protected player, a member of your alliance or a target whose [attack limit](/en/players/attack-limit) is reached.
 
 ### The battle
-3. A **regular battle** takes place first, against the ships and defenses **of the moon**. See [How combat works](/en/combat/how-combat-works).
+3. A **regular battle** takes place first, against the ships and defenses **of the moon**, and the allied garrisons standing guard over it. See [How combat works](/en/combat/how-combat-works).
 4. The moon's destroyed defenses follow the [defense rebuild](/en/combat/defense-rebuild).
-5. This battle leaves **no plunder, no debris and no new moon**.
+5. This battle leaves **no plunder, no debris and no new moon**. It still counts as a raid, won or lost: for alliance war records, trophies and alliance experience, each side is credited with what it destroyed (since November 28, 2026).
 
 ### The two rolls
 6. The rolls only happen if the attacker **wins**. On a draw or a defeat, the moon is untouched and the survivors fly home.
@@ -44,7 +44,7 @@ $$p_{moon} = \min\left(100,\ (100 - \sqrt{S}) \times \sqrt{N}\right) \qquad p_{f
 10. The **Moonbreaker** talent ([Admiral](/en/dynasty/classes/admiral)) multiplies the risk of losing the fleet by 0.75. The **The Moon Holds** talent ([Veteran](/en/dynasty/classes/veteran)) multiplies the chance of destroying the Veteran's moon by 0.75.
 
 ### Aftermath
-11. If the moon is destroyed: everything on it disappears, and the matching points are removed from its owner. Fleets on their way to the moon, or due to return to it, are redirected to the planet.
+11. If the moon is destroyed: everything on it disappears, and the matching points are removed from its owner. Fleets on their way to the moon, or due to return to it, are redirected to the planet. Garrisons that guarded the moon fly home.
 12. Each side receives a **Moon destruction** report, which gives both chances even when the battle is lost. This report can be turned off in the report settings.
 13. A moon whose owner is on vacation cannot be targeted.
 

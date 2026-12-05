@@ -23,11 +23,11 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 1. Chaque planète a une **capacité par ressource** : métal, cristal, hydrogène.
 2. La **Base planétaire** fournit **10 000** de capacité pour chaque ressource. Une **lune**, qui n'a ni Base planétaire ni entrepôts, stocke elle aussi 10 000 de chaque ressource.
-3. Chaque entrepôt ajoute sa capacité à une ressource : **Dépôt d'alliages** (métal), **Chambre cristalline** (cristal), **Citerne d'hydrogène** (hydrogène). Au niveau N, il contient 5 000 × partie entière(2,5 × e^(20 × N / 33)), jusqu'au niveau 20.
-4. La production remplit l'entrepôt **jusqu'à sa capacité, jamais au-delà**. Quand le stock **atteint** la capacité, la **production de cette ressource s'arrête** ; elle reprend dès que le stock repasse en dessous.
+3. Chaque entrepôt ajoute sa capacité à une ressource : **Dépôt d'alliages** (métal), **Chambre cristalline** (cristal), **Citerne d'hydrogène** (hydrogène). Au niveau N, il contient 5 000 × partie entière(2,5 × e^(20 × N / 33)), sans niveau maximal.
+4. La production remplit l'entrepôt **jusqu'à sa capacité, jamais au-delà**. Quand le stock **atteint** la capacité, la **production de cette ressource s'arrête** ; elle reprend dès que le stock repasse en dessous. Certains talents de dynastie gardent une partie de cette production ou la convertissent en une autre ressource (voir [Dynastie et talents](/fr/dynasty)).
 5. Un stock **au-dessus** de la capacité reste entièrement utilisable : construction, recherche, chantier, transport.
-6. Le **Centre logistique** agrandit la capacité de **10 % par niveau**, jusqu'à +100 % au niveau 10 (voir [Modulateur planétaire et Centre logistique](/fr/economy/terraformer-and-logistics)).
-7. Le talent d'alliance **Entrepôts fédérés** ajoute **10 %** de capacité par niveau (2 niveaux), et certains talents de dynastie en ajoutent aussi.
+6. Le **Centre logistique** agrandit la capacité de **10 % par niveau**, sans plafond (voir [Modulateur planétaire et Centre logistique](/fr/economy/terraformer-and-logistics)).
+7. Le talent d'alliance **Entrepôts fédérés** ajoute **10 %** de capacité par niveau (2 niveaux) ; certains talents de dynastie et l'équipement de l'Arsenal en ajoutent aussi.
 8. Ces bonus **s'additionnent** : ils ne se multiplient pas entre eux. Ils s'appliquent à toute la capacité de la planète, **les 10 000 de la Base planétaire compris**.
 
 ## Exemple chiffré
@@ -40,7 +40,7 @@ Ajoutez un Centre logistique niveau 3 (+30 %) et Entrepôts fédérés niveau 2 
 
 ## Données détaillées
 
-Capacité d'un entrepôt au niveau N, sans la Base planétaire ni les bonus, et coût pour atteindre ce niveau (métal / cristal) :
+Capacité d'un entrepôt au niveau N, sans la Base planétaire ni les bonus, et coût pour atteindre ce niveau (métal / cristal), jusqu'au niveau 25 ; les niveaux suivants sont dans l'[annexe : les bâtiments niveau par niveau](/fr/economy/building-levels) :
 
 | Niveau | Capacité | Dépôt d'alliages (métal) | Chambre cristalline | Citerne d'hydrogène |
 |---|---|---|---|---|
@@ -64,6 +64,11 @@ Capacité d'un entrepôt au niveau N, sans la Base planétaire ni les bonus, et 
 | 18 | 683 385 000 | 131 072 000 | 131 072 000 / 65 536 000 | 131 072 000 / 131 072 000 |
 | 19 | 1 252 785 000 | 262 144 000 | 262 144 000 / 131 072 000 | 262 144 000 / 262 144 000 |
 | 20 | 2 296 600 000 | 524 288 000 | 524 288 000 / 262 144 000 | 524 288 000 / 524 288 000 |
+| 21 | 4 210 115 000 | 1 048 576 000 | 1 048 576 000 / 524 288 000 | 1 048 576 000 / 1 048 576 000 |
+| 22 | 7 717 970 000 | 2 097 152 000 | 2 097 152 000 / 1 048 576 000 | 2 097 152 000 / 2 097 152 000 |
+| 23 | 14 148 545 000 | 4 194 304 000 | 4 194 304 000 / 2 097 152 000 | 4 194 304 000 / 4 194 304 000 |
+| 24 | 25 937 050 000 | 8 388 608 000 | 8 388 608 000 / 4 194 304 000 | 8 388 608 000 / 8 388 608 000 |
+| 25 | 47 547 690 000 | 16 777 216 000 | 16 777 216 000 / 8 388 608 000 | 16 777 216 000 / 16 777 216 000 |
 
 ## Pièges fréquents
 

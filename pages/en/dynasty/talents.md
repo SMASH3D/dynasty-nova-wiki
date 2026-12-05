@@ -60,6 +60,11 @@ updated: "2026-10-21T16:00:28.611Z"
 16. Your dynasty's trait adds **past** the talent cap, then the alliance; the total cap stays the same for everyone.
 17. A class may strengthen a common bonus, but only on a **narrow scope** (a family of missions, ships or buildings). This is an **accent**, with its own cap.
 18. Fleet speed bonuses (talents and alliance) **divide the flight duration**: +50% speed = a flight 1.5 times shorter. See [Movement](/en/fleet/movement).
+19. Two sources add **beyond all these caps**, when the universe opens them: the gear of your **Armory** and the **Updraft** (catch-up for late joiners). They never take a talent's room under a cap.
+20. In an alliance **grouped operation**, each fleet flies and fights with its own commander's talents; the formation keeps to the slowest fleet.
+
+### What other players see
+21. Your profile has a **Talents** tab: other players see your two trees there, committed points only, and your level.
 
 ## Worked example
 

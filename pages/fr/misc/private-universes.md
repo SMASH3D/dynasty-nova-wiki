@@ -19,8 +19,8 @@ updated: "2026-10-06T08:08:44.033Z"
 ## Règles
 
 ### Créer un univers
-1. Trois formules existent : jusqu'à **25**, **75** ou **200 joueurs**, avec des vitesses pouvant aller jusqu'à **×5**, **×10** ou **×20** selon la formule. Elles s'appellent **Escouade** (25), **Flotte** (75) et **Armada** (200), et se paient à la semaine, au mois ou pour une durée fixe, **à partir de 4,99 € la semaine**.
-2. Vous réglez la taille de la carte, les cinq vitesses (économie, bâtiments, recherche, chantier, flottes) et les règles : protection des débutants, limite d'attaques, taux de débris, formation des lunes, abandon des planètes, taille des files, favoris.
+1. Trois formules existent : jusqu'à **25**, **75** ou **200 joueurs**, avec des vitesses pouvant aller jusqu'à **×5**, **×10** ou **×20** selon la formule. Elles s'appellent **Escouade** (25), **Flotte** (75) et **Armada** (200), et se paient à la semaine, au mois ou pour une durée fixe (prix dans les Données détaillées).
+2. Vous réglez la taille de la carte (de 4 à 10 positions par joueur de la formule, au moins 100 positions), les cinq vitesses (économie, bâtiments, recherche, chantier, flottes) et les règles : protection des débutants, limite d'attaques, taux de débris, formation des lunes, abandon des planètes, taille des files, favoris.
 3. Vous fixez la **date d'ouverture**. Avant l'ouverture, tout reste modifiable, et la date peut être déplacée ou avancée.
 4. Les joueurs rejoignent l'univers avec un **code d'invitation** ou un lien. Générer un nouveau code invalide l'ancien, sans toucher aux joueurs déjà inscrits.
 
@@ -31,14 +31,25 @@ updated: "2026-10-06T08:08:44.033Z"
 8. Le créateur peut **retirer des articles de la boutique** de son univers : un article retiré ne peut ni s'y acheter ni s'y utiliser.
 
 ### Paiement et fin
-9. L'abonnement se résilie à tout moment. Si un paiement échoue, le créateur a **3 jours** pour régulariser ; sinon l'univers est **gelé** pour tout le monde, comme des vacances générales, et reprend tel quel dès que le paiement est réglé. Un univers gelé est **supprimé 90 jours plus tard**.
-10. Un univers peut aussi être payé pour une durée fixe. À sa date de fin, il reste consultable avec un classement final figé, et peut être prolongé en payant les jours ajoutés.
+9. Un **code promo** peut s'appliquer à l'achat d'un univers ; sur un abonnement, la remise porte sur le premier paiement.
+10. L'abonnement se résilie à tout moment. Si un paiement échoue, le créateur a **3 jours** pour régulariser ; sinon l'univers est **gelé** pour tout le monde, comme des vacances générales, et reprend tel quel dès que le paiement est réglé. Un univers gelé est **supprimé 90 jours plus tard**.
+11. Un univers peut aussi être payé pour une **durée fixe**, de **7 jours au moins**. Chaque jour commencé compte et coûte le prix du mois divisé par 30, avec **10 % de remise dès 90 jours**. À sa date de fin, l'univers reste consultable avec un classement final figé, et peut être prolongé en payant les jours ajoutés. Un univers terminé est lui aussi **supprimé 90 jours plus tard**.
 
 ## Exemple chiffré
 
 Le lundi à 20:00, vous passez la vitesse des flottes de votre univers de ×2 à ×3 :
 - les joueurs sont prévenus immédiatement, et le changement apparaît dans le journal public ;
 - la nouvelle vitesse s'applique le **mardi à 20:00**.
+
+Une formule Flotte payée pour une durée fixe de 90 jours : 19,99 € × 90 / 30 = 59,97 €, moins 10 % = **53,97 €**.
+
+## Données détaillées
+
+| Formule | Joueurs | Vitesse maximale | Carte (positions) | Semaine | Mois |
+|---|---|---|---|---|---|
+| Escouade | 25 | ×5 | 100 à 250 | 4,99 € | 9,99 € |
+| Flotte | 75 | ×10 | 300 à 750 | 6,99 € | 19,99 € |
+| Armada | 200 | ×20 | 800 à 2 000 | 12,99 € | 39,99 € |
 
 ## Pièges fréquents
 

@@ -46,6 +46,7 @@ updated: "2026-10-15T18:54:44.723Z"
 ### Les deux ensemble
 14. Les deux protections **s'ajoutent** : une attaque doit passer l'une et l'autre, puis la [limite d'attaques](/fr/players/attack-limit). La protection nouvel arrivant ne dépend pas des points ; la protection par points ne dépend pas de l'ancienneté.
 15. Dans la [vue galaxie](/fr/universe/galaxy-view), l'attaque, les missiles et la destruction de lune ne sont pas proposés contre un joueur que l'une des deux protections couvre.
+16. **Opérations groupées** (fonction d'univers, fermée par défaut) : les deux protections valent pour **chaque participant**, pas seulement pour le capitaine. Une opération ne peut pas viser un nouvel arrivant protégé. Le capitaine est refusé à l'ouverture et chaque membre au moment où il rejoint, si la protection par points l'empêche d'attaquer la cible ; au lancement, celui qui est sorti des paliers entre-temps est écarté. Partir en opération met fin à votre propre protection nouvel arrivant, comme une attaque seule.
 
 ## Exemple chiffré
 

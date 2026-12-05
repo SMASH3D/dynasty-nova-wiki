@@ -13,7 +13,7 @@ updated: "2026-10-15T16:27:39.188Z"
 
 # Annexe : les bâtiments niveau par niveau
 
-> **En bref** : pour chaque bâtiment, le coût de chaque niveau, l'énergie qu'il consomme ou produit et sa production, jusqu'à son niveau maximal (50 au plus). La durée de construction n'est pas indiquée : elle dépend trop de la Fabrique d'automates, de l'Assembleur moléculaire, de la vitesse de l'univers et des talents.
+> **En bref** : pour chaque bâtiment, le coût de chaque niveau, l'énergie qu'il consomme ou produit et sa production, jusqu'à un niveau où le coût dépasse 100 milliards de ressources (50 au plus) : aucun bâtiment n'a plus de niveau maximal, sauf la Base planétaire. La durée de construction n'est pas indiquée : elle dépend trop de la Fabrique d'automates, de l'Assembleur moléculaire, de la vitesse de l'univers et des talents.
 {.is-info}
 
 > **Paramètre d'univers** : la production est multipliée par la vitesse d'économie de l'univers ; la consommation d'énergie ne l'est pas.
@@ -25,7 +25,7 @@ updated: "2026-10-15T16:27:39.188Z"
 1. Le coût du niveau N vaut le coût du niveau 1 multiplié par le **facteur** du bâtiment, N − 1 fois, arrondi à l'inférieur pour chaque ressource.
 2. La **production** est donnée à la vitesse ×1, avant les bonus (bonus de position des colonies, Maîtrise du Plasma, talents) et avant un éventuel déficit d'énergie.
 3. L'**énergie consommée** par une mine ne dépend pas de la vitesse de l'univers. Si la production d'énergie ne suffit pas, les trois mines ralentissent dans la même proportion (voir [L'énergie](/fr/economy/energy)).
-4. Un bâtiment sans niveau maximal est montré jusqu'au niveau 50.
+4. Aucun bâtiment n'a de niveau maximal depuis le 8 novembre 2026. Chaque tableau s'arrête au premier niveau dont le coût (métal + cristal + hydrogène) dépasse **100 milliards**, et au niveau 50 au plus ; la formule de coût continue au-delà.
 5. Chaque niveau rapporte des **points** : 1 point par 1 000 ressources de son coût (métal + cristal + hydrogène).
 
 ## Exemple chiffré
@@ -42,7 +42,7 @@ updated: "2026-10-15T16:27:39.188Z"
 
 #### Excavateur minéral
 
-Facteur 1,5, niveau maximal 50.
+Facteur 1,5, pas de niveau maximal ; tableau jusqu'au niveau 50.
 
 | Niveau | Métal | Cristal | Métal / h | Énergie consommée |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ Facteur 1,5, niveau maximal 50.
 
 #### Extracteur cristallin
 
-Facteur 1,6, niveau maximal 50.
+Facteur 1,6, pas de niveau maximal ; tableau jusqu'au niveau 46.
 
 | Niveau | Métal | Cristal | Cristal / h | Énergie consommée |
 |---|---|---|---|---|
@@ -149,14 +149,10 @@ Facteur 1,6, niveau maximal 50.
 | 44 | 28 734 291 391 | 14 367 145 695 | 58 312 | 29 156 |
 | 45 | 45 974 866 225 | 22 987 433 112 | 65 601 | 32 800 |
 | 46 | 73 559 785 961 | 36 779 892 980 | 73 765 | 36 882 |
-| 47 | 117 695 657 538 | 58 847 828 769 | 82 905 | 41 452 |
-| 48 | 188 313 052 061 | 94 156 526 030 | 93 136 | 46 568 |
-| 49 | 301 300 883 298 | 150 650 441 649 | 104 584 | 52 292 |
-| 50 | 482 081 413 277 | 241 040 706 638 | 117 390 | 58 695 |
 
 #### Condensateur d'hydrogène
 
-Facteur 1,5, niveau maximal 50. Production de base : à multiplier par le facteur de température (1,44 − 0,004 × température maximale), par exemple ×1,28 à 40 °C ou ×1,56 à −30 °C.
+Facteur 1,5, pas de niveau maximal ; tableau jusqu'au niveau 50. Production de base : à multiplier par le facteur de température (1,44 − 0,004 × température maximale), par exemple ×1,28 à 40 °C ou ×1,56 à −30 °C.
 
 | Niveau | Métal | Cristal | Hydrogène / h, base | Énergie consommée |
 |---|---|---|---|---|
@@ -215,7 +211,7 @@ Facteur 1,5, niveau maximal 50. Production de base : à multiplier par le facteu
 
 #### Capteurs photovoltaïques
 
-Facteur 1,5, niveau maximal 50. Production de base, valable quand la température actuelle est nulle ou négative ; au-dessus, multipliez par (1 + température actuelle / 100), par exemple ×1,23 à 23 °C.
+Facteur 1,5, pas de niveau maximal ; tableau jusqu'au niveau 50. Production de base, valable quand la température actuelle est nulle ou négative ; au-dessus, multipliez par (1 + température actuelle / 100), par exemple ×1,23 à 23 °C.
 
 | Niveau | Métal | Cristal | Énergie produite, base |
 |---|---|---|---|
@@ -272,7 +268,7 @@ Facteur 1,5, niveau maximal 50. Production de base, valable quand la températur
 
 #### Réacteur thermonucléaire
 
-Facteur 1,8, niveau maximal 50. La production dépend du niveau de Science Énergétique ; trois niveaux sont montrés. Le Réacteur demande Condensateur d'hydrogène 5 et Science Énergétique 3.
+Facteur 1,8, pas de niveau maximal ; tableau jusqu'au niveau 32. La production dépend du niveau de Science Énergétique ; trois niveaux sont montrés. Le Réacteur demande Condensateur d'hydrogène 5 et Science Énergétique 3.
 
 | Niveau | Métal | Cristal | Hydrogène | Énergie (Sc. Én. 5) | Énergie (Sc. Én. 10) | Énergie (Sc. Én. 15) | Hydrogène consommé / h |
 |---|---|---|---|---|---|---|---|
@@ -308,30 +304,12 @@ Facteur 1,8, niveau maximal 50. La production dépend du niveau de Science Éner
 | 30 | 22 758 579 803 | 9 103 431 921 | 4 551 715 960 | 15 704 | 59 590 | 213 638 | 5 234 |
 | 31 | 40 965 443 647 | 16 386 177 458 | 8 193 088 729 | 17 850 | 70 813 | 264 911 | 5 950 |
 | 32 | 73 737 798 564 | 29 495 119 425 | 14 747 559 712 | 20 269 | 84 062 | 328 149 | 6 756 |
-| 33 | 132 728 037 416 | 53 091 214 966 | 26 545 607 483 | 22 992 | 99 692 | 406 084 | 7 664 |
-| 34 | 238 910 467 349 | 95 564 186 939 | 47 782 093 469 | 26 058 | 118 120 | 502 067 | 8 686 |
-| 35 | 430 038 841 229 | 172 015 536 491 | 86 007 768 245 | 29 507 | 139 834 | 620 201 | 9 835 |
-| 36 | 774 069 914 213 | 309 627 965 685 | 154 813 982 842 | 33 385 | 165 404 | 765 506 | 11 128 |
-| 37 | 1 393 325 845 584 | 557 330 338 233 | 278 665 169 116 | 37 744 | 195 498 | 944 124 | 12 581 |
-| 38 | 2 507 986 522 052 | 1 003 194 608 821 | 501 597 304 410 | 42 640 | 230 899 | 1 163 569 | 14 213 |
-| 39 | 4 514 375 739 695 | 1 805 750 295 878 | 902 875 147 939 | 48 139 | 272 522 | 1 433 027 | 16 046 |
-| 40 | 8 125 876 331 451 | 3 250 350 532 580 | 1 625 175 266 290 | 54 311 | 321 436 | 1 763 725 | 18 103 |
-| 41 | 14 626 577 396 612 | 5 850 630 958 645 | 2 925 315 479 322 | 61 235 | 378 892 | 2 169 382 | 20 411 |
-| 42 | 26 327 839 313 903 | 10 531 135 725 561 | 5 265 567 862 780 | 69 002 | 446 354 | 2 666 753 | 23 000 |
-| 43 | 47 390 110 765 025 | 18 956 044 306 010 | 9 478 022 153 005 | 77 709 | 525 529 | 3 276 297 | 25 903 |
-| 44 | 85 302 199 377 046 | 34 120 879 750 818 | 17 060 439 875 409 | 87 468 | 618 413 | 4 022 988 | 29 156 |
-| 45 | 153 543 958 878 684 | 61 417 583 551 473 | 30 708 791 775 736 | 98 402 | 727 338 | 4 937 303 | 32 800 |
-| 46 | 276 379 125 981 631 | 110 551 650 392 652 | 55 275 825 196 326 | 110 647 | 855 026 | 6 056 425 | 36 882 |
-| 47 | 497 482 426 766 936 | 198 992 970 706 774 | 99 496 485 353 387 | 124 358 | 1 004 656 | 7 425 704 | 41 452 |
-| 48 | 895 468 368 180 485 | 358 187 347 272 194 | 179 093 673 636 097 | 139 704 | 1 179 937 | 9 100 438 | 46 568 |
-| 49 | 1 611 843 062 724 874 | 644 737 225 089 949 | 322 368 612 544 974 | 156 876 | 1 385 196 | 11 148 036 | 52 292 |
-| 50 | 2 901 317 512 904 773 | 1 160 527 005 161 909 | 580 263 502 580 954 | 176 086 | 1 625 486 | 13 650 657 | 58 695 |
 
 ### Stockage
 
 #### Dépôt d'alliages
 
-Facteur 2, niveau maximal 20. Capacité du bâtiment seul, avant les 10 000 par niveau de Base planétaire et le bonus du Centre logistique.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 28. Capacité du bâtiment seul, avant les 10 000 par niveau de Base planétaire et le bonus du Centre logistique.
 
 | Niveau | Métal | Capacité |
 |---|---|---|
@@ -355,10 +333,18 @@ Facteur 2, niveau maximal 20. Capacité du bâtiment seul, avant les 10 000 par 
 | 18 | 131 072 000 | 683 385 000 |
 | 19 | 262 144 000 | 1 252 785 000 |
 | 20 | 524 288 000 | 2 296 600 000 |
+| 21 | 1 048 576 000 | 4 210 115 000 |
+| 22 | 2 097 152 000 | 7 717 970 000 |
+| 23 | 4 194 304 000 | 14 148 545 000 |
+| 24 | 8 388 608 000 | 25 937 050 000 |
+| 25 | 16 777 216 000 | 47 547 690 000 |
+| 26 | 33 554 432 000 | 87 164 210 000 |
+| 27 | 67 108 864 000 | 159 789 040 000 |
+| 28 | 134 217 728 000 | 292 924 545 000 |
 
 #### Chambre cristalline
 
-Facteur 2, niveau maximal 20. Capacité du bâtiment seul, avant les 10 000 par niveau de Base planétaire et le bonus du Centre logistique.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 27. Capacité du bâtiment seul, avant les 10 000 par niveau de Base planétaire et le bonus du Centre logistique.
 
 | Niveau | Métal | Cristal | Capacité |
 |---|---|---|---|
@@ -382,10 +368,17 @@ Facteur 2, niveau maximal 20. Capacité du bâtiment seul, avant les 10 000 par 
 | 18 | 131 072 000 | 65 536 000 | 683 385 000 |
 | 19 | 262 144 000 | 131 072 000 | 1 252 785 000 |
 | 20 | 524 288 000 | 262 144 000 | 2 296 600 000 |
+| 21 | 1 048 576 000 | 524 288 000 | 4 210 115 000 |
+| 22 | 2 097 152 000 | 1 048 576 000 | 7 717 970 000 |
+| 23 | 4 194 304 000 | 2 097 152 000 | 14 148 545 000 |
+| 24 | 8 388 608 000 | 4 194 304 000 | 25 937 050 000 |
+| 25 | 16 777 216 000 | 8 388 608 000 | 47 547 690 000 |
+| 26 | 33 554 432 000 | 16 777 216 000 | 87 164 210 000 |
+| 27 | 67 108 864 000 | 33 554 432 000 | 159 789 040 000 |
 
 #### Citerne d'hydrogène
 
-Facteur 2, niveau maximal 20. Capacité du bâtiment seul, avant les 10 000 par niveau de Base planétaire et le bonus du Centre logistique.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 27. Capacité du bâtiment seul, avant les 10 000 par niveau de Base planétaire et le bonus du Centre logistique.
 
 | Niveau | Métal | Cristal | Capacité |
 |---|---|---|---|
@@ -409,29 +402,48 @@ Facteur 2, niveau maximal 20. Capacité du bâtiment seul, avant les 10 000 par 
 | 18 | 131 072 000 | 131 072 000 | 683 385 000 |
 | 19 | 262 144 000 | 262 144 000 | 1 252 785 000 |
 | 20 | 524 288 000 | 524 288 000 | 2 296 600 000 |
+| 21 | 1 048 576 000 | 1 048 576 000 | 4 210 115 000 |
+| 22 | 2 097 152 000 | 2 097 152 000 | 7 717 970 000 |
+| 23 | 4 194 304 000 | 4 194 304 000 | 14 148 545 000 |
+| 24 | 8 388 608 000 | 8 388 608 000 | 25 937 050 000 |
+| 25 | 16 777 216 000 | 16 777 216 000 | 47 547 690 000 |
+| 26 | 33 554 432 000 | 33 554 432 000 | 87 164 210 000 |
+| 27 | 67 108 864 000 | 67 108 864 000 | 159 789 040 000 |
 
 #### Centre logistique
 
-Facteur 2, niveau maximal 10. Le bonus s'ajoute à ceux des talents et s'applique à toute la capacité de stockage de la base, Base planétaire comprise.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 22. Le bonus s'ajoute à ceux des talents et s'applique à toute la capacité de stockage de la base, Base planétaire comprise. Places de garnison du bâtiment seul (8 au plus), sans celles du talent d'alliance Garnisons étendues.
 
-| Niveau | Métal | Cristal | Stockage |
-|---|---|---|---|
-| 1 | 20 000 | 40 000 | +10 % |
-| 2 | 40 000 | 80 000 | +20 % |
-| 3 | 80 000 | 160 000 | +30 % |
-| 4 | 160 000 | 320 000 | +40 % |
-| 5 | 320 000 | 640 000 | +50 % |
-| 6 | 640 000 | 1 280 000 | +60 % |
-| 7 | 1 280 000 | 2 560 000 | +70 % |
-| 8 | 2 560 000 | 5 120 000 | +80 % |
-| 9 | 5 120 000 | 10 240 000 | +90 % |
-| 10 | 10 240 000 | 20 480 000 | +100 % |
+| Niveau | Métal | Cristal | Stockage | Places de garnison |
+|---|---|---|---|---|
+| 1 | 20 000 | 40 000 | +10 % | 1 |
+| 2 | 40 000 | 80 000 | +20 % | 2 |
+| 3 | 80 000 | 160 000 | +30 % | 2 |
+| 4 | 160 000 | 320 000 | +40 % | 3 |
+| 5 | 320 000 | 640 000 | +50 % | 3 |
+| 6 | 640 000 | 1 280 000 | +60 % | 4 |
+| 7 | 1 280 000 | 2 560 000 | +70 % | 4 |
+| 8 | 2 560 000 | 5 120 000 | +80 % | 5 |
+| 9 | 5 120 000 | 10 240 000 | +90 % | 5 |
+| 10 | 10 240 000 | 20 480 000 | +100 % | 6 |
+| 11 | 20 480 000 | 40 960 000 | +110 % | 6 |
+| 12 | 40 960 000 | 81 920 000 | +120 % | 7 |
+| 13 | 81 920 000 | 163 840 000 | +130 % | 7 |
+| 14 | 163 840 000 | 327 680 000 | +140 % | 8 |
+| 15 | 327 680 000 | 655 360 000 | +150 % | 8 |
+| 16 | 655 360 000 | 1 310 720 000 | +160 % | 8 |
+| 17 | 1 310 720 000 | 2 621 440 000 | +170 % | 8 |
+| 18 | 2 621 440 000 | 5 242 880 000 | +180 % | 8 |
+| 19 | 5 242 880 000 | 10 485 760 000 | +190 % | 8 |
+| 20 | 10 485 760 000 | 20 971 520 000 | +200 % | 8 |
+| 21 | 20 971 520 000 | 41 943 040 000 | +210 % | 8 |
+| 22 | 41 943 040 000 | 83 886 080 000 | +220 % | 8 |
 
 ### Installations
 
 #### Centre d'innovation
 
-Facteur 2, niveau maximal 12. Durée de base des recherches, hors réseau de laboratoires (Collaboration Stellaire).
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 28. Durée de base des recherches, hors réseau de laboratoires (Collaboration Stellaire).
 
 | Niveau | Métal | Cristal | Hydrogène | Durée des recherches |
 |---|---|---|---|---|
@@ -447,10 +459,26 @@ Facteur 2, niveau maximal 12. Durée de base des recherches, hors réseau de lab
 | 10 | 102 400 | 204 800 | 102 400 | ÷ 11 |
 | 11 | 204 800 | 409 600 | 204 800 | ÷ 12 |
 | 12 | 409 600 | 819 200 | 409 600 | ÷ 13 |
+| 13 | 819 200 | 1 638 400 | 819 200 | ÷ 14 |
+| 14 | 1 638 400 | 3 276 800 | 1 638 400 | ÷ 15 |
+| 15 | 3 276 800 | 6 553 600 | 3 276 800 | ÷ 16 |
+| 16 | 6 553 600 | 13 107 200 | 6 553 600 | ÷ 17 |
+| 17 | 13 107 200 | 26 214 400 | 13 107 200 | ÷ 18 |
+| 18 | 26 214 400 | 52 428 800 | 26 214 400 | ÷ 19 |
+| 19 | 52 428 800 | 104 857 600 | 52 428 800 | ÷ 20 |
+| 20 | 104 857 600 | 209 715 200 | 104 857 600 | ÷ 21 |
+| 21 | 209 715 200 | 419 430 400 | 209 715 200 | ÷ 22 |
+| 22 | 419 430 400 | 838 860 800 | 419 430 400 | ÷ 23 |
+| 23 | 838 860 800 | 1 677 721 600 | 838 860 800 | ÷ 24 |
+| 24 | 1 677 721 600 | 3 355 443 200 | 1 677 721 600 | ÷ 25 |
+| 25 | 3 355 443 200 | 6 710 886 400 | 3 355 443 200 | ÷ 26 |
+| 26 | 6 710 886 400 | 13 421 772 800 | 6 710 886 400 | ÷ 27 |
+| 27 | 13 421 772 800 | 26 843 545 600 | 13 421 772 800 | ÷ 28 |
+| 28 | 26 843 545 600 | 53 687 091 200 | 26 843 545 600 | ÷ 29 |
 
 #### Fabrique d'automates
 
-Facteur 2, niveau maximal 10. Se combine avec l'Assembleur moléculaire : la durée est divisée par (1 + niveau de la Fabrique) × 2^niveau de l'Assembleur.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 29. Se combine avec l'Assembleur moléculaire : la durée est divisée par (1 + niveau de la Fabrique) × 2^niveau de l'Assembleur.
 
 | Niveau | Métal | Cristal | Hydrogène | Durée des bâtiments |
 |---|---|---|---|---|
@@ -464,10 +492,29 @@ Facteur 2, niveau maximal 10. Se combine avec l'Assembleur moléculaire : la dur
 | 8 | 51 200 | 15 360 | 25 600 | ÷ 9 |
 | 9 | 102 400 | 30 720 | 51 200 | ÷ 10 |
 | 10 | 204 800 | 61 440 | 102 400 | ÷ 11 |
+| 11 | 409 600 | 122 880 | 204 800 | ÷ 12 |
+| 12 | 819 200 | 245 760 | 409 600 | ÷ 13 |
+| 13 | 1 638 400 | 491 520 | 819 200 | ÷ 14 |
+| 14 | 3 276 800 | 983 040 | 1 638 400 | ÷ 15 |
+| 15 | 6 553 600 | 1 966 080 | 3 276 800 | ÷ 16 |
+| 16 | 13 107 200 | 3 932 160 | 6 553 600 | ÷ 17 |
+| 17 | 26 214 400 | 7 864 320 | 13 107 200 | ÷ 18 |
+| 18 | 52 428 800 | 15 728 640 | 26 214 400 | ÷ 19 |
+| 19 | 104 857 600 | 31 457 280 | 52 428 800 | ÷ 20 |
+| 20 | 209 715 200 | 62 914 560 | 104 857 600 | ÷ 21 |
+| 21 | 419 430 400 | 125 829 120 | 209 715 200 | ÷ 22 |
+| 22 | 838 860 800 | 251 658 240 | 419 430 400 | ÷ 23 |
+| 23 | 1 677 721 600 | 503 316 480 | 838 860 800 | ÷ 24 |
+| 24 | 3 355 443 200 | 1 006 632 960 | 1 677 721 600 | ÷ 25 |
+| 25 | 6 710 886 400 | 2 013 265 920 | 3 355 443 200 | ÷ 26 |
+| 26 | 13 421 772 800 | 4 026 531 840 | 6 710 886 400 | ÷ 27 |
+| 27 | 26 843 545 600 | 8 053 063 680 | 13 421 772 800 | ÷ 28 |
+| 28 | 53 687 091 200 | 16 106 127 360 | 26 843 545 600 | ÷ 29 |
+| 29 | 107 374 182 400 | 32 212 254 720 | 53 687 091 200 | ÷ 30 |
 
 #### Dock orbital
 
-Facteur 2, niveau maximal 12.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 29.
 
 | Niveau | Métal | Cristal | Hydrogène |
 |---|---|---|---|
@@ -483,10 +530,27 @@ Facteur 2, niveau maximal 12.
 | 10 | 204 800 | 102 400 | 51 200 |
 | 11 | 409 600 | 204 800 | 102 400 |
 | 12 | 819 200 | 409 600 | 204 800 |
+| 13 | 1 638 400 | 819 200 | 409 600 |
+| 14 | 3 276 800 | 1 638 400 | 819 200 |
+| 15 | 6 553 600 | 3 276 800 | 1 638 400 |
+| 16 | 13 107 200 | 6 553 600 | 3 276 800 |
+| 17 | 26 214 400 | 13 107 200 | 6 553 600 |
+| 18 | 52 428 800 | 26 214 400 | 13 107 200 |
+| 19 | 104 857 600 | 52 428 800 | 26 214 400 |
+| 20 | 209 715 200 | 104 857 600 | 52 428 800 |
+| 21 | 419 430 400 | 209 715 200 | 104 857 600 |
+| 22 | 838 860 800 | 419 430 400 | 209 715 200 |
+| 23 | 1 677 721 600 | 838 860 800 | 419 430 400 |
+| 24 | 3 355 443 200 | 1 677 721 600 | 838 860 800 |
+| 25 | 6 710 886 400 | 3 355 443 200 | 1 677 721 600 |
+| 26 | 13 421 772 800 | 6 710 886 400 | 3 355 443 200 |
+| 27 | 26 843 545 600 | 13 421 772 800 | 6 710 886 400 |
+| 28 | 53 687 091 200 | 26 843 545 600 | 13 421 772 800 |
+| 29 | 107 374 182 400 | 53 687 091 200 | 26 843 545 600 |
 
 #### Assembleur moléculaire
 
-Facteur 2, niveau maximal 10. Se combine avec la Fabrique d'automates : la durée est divisée par (1 + niveau de la Fabrique) × 2^niveau de l'Assembleur.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 17. Se combine avec la Fabrique d'automates : la durée est divisée par (1 + niveau de la Fabrique) × 2^niveau de l'Assembleur.
 
 | Niveau | Métal | Cristal | Hydrogène | Durée des bâtiments |
 |---|---|---|---|---|
@@ -500,27 +564,38 @@ Facteur 2, niveau maximal 10. Se combine avec la Fabrique d'automates : la duré
 | 8 | 128 000 000 | 64 000 000 | 12 800 000 | ÷ 256 |
 | 9 | 256 000 000 | 128 000 000 | 25 600 000 | ÷ 512 |
 | 10 | 512 000 000 | 256 000 000 | 51 200 000 | ÷ 1 024 |
+| 11 | 1 024 000 000 | 512 000 000 | 102 400 000 | ÷ 2 048 |
+| 12 | 2 048 000 000 | 1 024 000 000 | 204 800 000 | ÷ 4 096 |
+| 13 | 4 096 000 000 | 2 048 000 000 | 409 600 000 | ÷ 8 192 |
+| 14 | 8 192 000 000 | 4 096 000 000 | 819 200 000 | ÷ 16 384 |
+| 15 | 16 384 000 000 | 8 192 000 000 | 1 638 400 000 | ÷ 32 768 |
+| 16 | 32 768 000 000 | 16 384 000 000 | 3 276 800 000 | ÷ 65 536 |
+| 17 | 65 536 000 000 | 32 768 000 000 | 6 553 600 000 | ÷ 131 072 |
 
 #### Station de réparation
 
-Facteur 5, niveau maximal 10. L'énergie requise est un seuil à atteindre pour construire le niveau ; la Station n'en consomme pas en fonctionnement.
+Facteur 5, pas de niveau maximal ; tableau jusqu'au niveau 14. L'énergie requise est un seuil à atteindre pour construire le niveau ; la Station n'en consomme pas en fonctionnement. Le coefficient de récupération ne monte plus au-delà du niveau 20 (57 %).
 
-| Niveau | Métal | Hydrogène | Énergie requise |
-|---|---|---|---|
-| 1 | 200 | 50 | 50 |
-| 2 | 1 000 | 250 | 125 |
-| 3 | 5 000 | 1 250 | 312 |
-| 4 | 25 000 | 6 250 | 781 |
-| 5 | 125 000 | 31 250 | 1 953 |
-| 6 | 625 000 | 156 250 | 4 882 |
-| 7 | 3 125 000 | 781 250 | 12 207 |
-| 8 | 15 625 000 | 3 906 250 | 30 517 |
-| 9 | 78 125 000 | 19 531 250 | 76 293 |
-| 10 | 390 625 000 | 97 656 250 | 190 734 |
+| Niveau | Métal | Hydrogène | Énergie requise | Part récupérée (débris 30 %) |
+|---|---|---|---|---|
+| 1 | 200 | 50 | 50 | 31,5 % |
+| 2 | 1 000 | 250 | 125 | 33,6 % |
+| 3 | 5 000 | 1 250 | 312 | 34,3 % |
+| 4 | 25 000 | 6 250 | 781 | 35 % |
+| 5 | 125 000 | 31 250 | 1 953 | 35,7 % |
+| 6 | 625 000 | 156 250 | 4 882 | 36,4 % |
+| 7 | 3 125 000 | 781 250 | 12 207 | 37,1 % |
+| 8 | 15 625 000 | 3 906 250 | 30 517 | 37,1 % |
+| 9 | 78 125 000 | 19 531 250 | 76 293 | 37,8 % |
+| 10 | 390 625 000 | 97 656 250 | 190 734 | 37,8 % |
+| 11 | 1 953 125 000 | 488 281 250 | 476 837 | 38,5 % |
+| 12 | 9 765 625 000 | 2 441 406 250 | 1 192 092 | 38,5 % |
+| 13 | 48 828 125 000 | 12 207 031 250 | 2 980 232 | 38,5 % |
+| 14 | 244 140 625 000 | 61 035 156 250 | 7 450 580 | 39,2 % |
 
 #### Modulateur planétaire
 
-Facteur 2, niveau maximal 10. 5 cases par niveau, plus une case tous les deux niveaux (total cumulé). L'énergie requise est un seuil à atteindre pour construire le niveau, elle n'est pas consommée.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 21. 5 cases par niveau, plus une case tous les deux niveaux (total cumulé). L'énergie requise est un seuil à atteindre pour construire le niveau, elle n'est pas consommée.
 
 | Niveau | Cristal | Hydrogène | Énergie requise | Cases en plus (total) |
 |---|---|---|---|---|
@@ -534,10 +609,21 @@ Facteur 2, niveau maximal 10. 5 cases par niveau, plus une case tous les deux ni
 | 8 | 6 400 000 | 12 800 000 | 128 000 | +44 |
 | 9 | 12 800 000 | 25 600 000 | 256 000 | +49 |
 | 10 | 25 600 000 | 51 200 000 | 512 000 | +55 |
+| 11 | 51 200 000 | 102 400 000 | 1 024 000 | +60 |
+| 12 | 102 400 000 | 204 800 000 | 2 048 000 | +66 |
+| 13 | 204 800 000 | 409 600 000 | 4 096 000 | +71 |
+| 14 | 409 600 000 | 819 200 000 | 8 192 000 | +77 |
+| 15 | 819 200 000 | 1 638 400 000 | 16 384 000 | +82 |
+| 16 | 1 638 400 000 | 3 276 800 000 | 32 768 000 | +88 |
+| 17 | 3 276 800 000 | 6 553 600 000 | 65 536 000 | +93 |
+| 18 | 6 553 600 000 | 13 107 200 000 | 131 072 000 | +99 |
+| 19 | 13 107 200 000 | 26 214 400 000 | 262 144 000 | +104 |
+| 20 | 26 214 400 000 | 52 428 800 000 | 524 288 000 | +110 |
+| 21 | 52 428 800 000 | 104 857 600 000 | 1 048 576 000 | +115 |
 
 #### Arsenal balistique
 
-Facteur 2, niveau maximal 10.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 23.
 
 | Niveau | Métal | Cristal | Hydrogène |
 |---|---|---|---|
@@ -551,12 +637,25 @@ Facteur 2, niveau maximal 10.
 | 8 | 2 560 000 | 2 560 000 | 128 000 |
 | 9 | 5 120 000 | 5 120 000 | 256 000 |
 | 10 | 10 240 000 | 10 240 000 | 512 000 |
+| 11 | 20 480 000 | 20 480 000 | 1 024 000 |
+| 12 | 40 960 000 | 40 960 000 | 2 048 000 |
+| 13 | 81 920 000 | 81 920 000 | 4 096 000 |
+| 14 | 163 840 000 | 163 840 000 | 8 192 000 |
+| 15 | 327 680 000 | 327 680 000 | 16 384 000 |
+| 16 | 655 360 000 | 655 360 000 | 32 768 000 |
+| 17 | 1 310 720 000 | 1 310 720 000 | 65 536 000 |
+| 18 | 2 621 440 000 | 2 621 440 000 | 131 072 000 |
+| 19 | 5 242 880 000 | 5 242 880 000 | 262 144 000 |
+| 20 | 10 485 760 000 | 10 485 760 000 | 524 288 000 |
+| 21 | 20 971 520 000 | 20 971 520 000 | 1 048 576 000 |
+| 22 | 41 943 040 000 | 41 943 040 000 | 2 097 152 000 |
+| 23 | 83 886 080 000 | 83 886 080 000 | 4 194 304 000 |
 
 ### Bâtiments lunaires
 
 #### Base lunaire
 
-Facteur 2, pas de niveau maximal. 3 cases par niveau, sans dépasser ce que permet le diamètre de la lune.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 22. 3 cases par niveau, sans dépasser ce que permet le diamètre de la lune.
 
 | Niveau | Métal | Cristal | Hydrogène | Cases (plafond : diamètre) |
 |---|---|---|---|---|
@@ -582,38 +681,10 @@ Facteur 2, pas de niveau maximal. 3 cases par niveau, sans dépasser ce que perm
 | 20 | 10 485 760 000 | 20 971 520 000 | 10 485 760 000 | 60 |
 | 21 | 20 971 520 000 | 41 943 040 000 | 20 971 520 000 | 63 |
 | 22 | 41 943 040 000 | 83 886 080 000 | 41 943 040 000 | 66 |
-| 23 | 83 886 080 000 | 167 772 160 000 | 83 886 080 000 | 69 |
-| 24 | 167 772 160 000 | 335 544 320 000 | 167 772 160 000 | 72 |
-| 25 | 335 544 320 000 | 671 088 640 000 | 335 544 320 000 | 75 |
-| 26 | 671 088 640 000 | 1 342 177 280 000 | 671 088 640 000 | 78 |
-| 27 | 1 342 177 280 000 | 2 684 354 560 000 | 1 342 177 280 000 | 81 |
-| 28 | 2 684 354 560 000 | 5 368 709 120 000 | 2 684 354 560 000 | 84 |
-| 29 | 5 368 709 120 000 | 10 737 418 240 000 | 5 368 709 120 000 | 87 |
-| 30 | 10 737 418 240 000 | 21 474 836 480 000 | 10 737 418 240 000 | 90 |
-| 31 | 21 474 836 480 000 | 42 949 672 960 000 | 21 474 836 480 000 | 93 |
-| 32 | 42 949 672 960 000 | 85 899 345 920 000 | 42 949 672 960 000 | 96 |
-| 33 | 85 899 345 920 000 | 171 798 691 840 000 | 85 899 345 920 000 | 99 |
-| 34 | 171 798 691 840 000 | 343 597 383 680 000 | 171 798 691 840 000 | 102 |
-| 35 | 343 597 383 680 000 | 687 194 767 360 000 | 343 597 383 680 000 | 105 |
-| 36 | 687 194 767 360 000 | 1 374 389 534 720 000 | 687 194 767 360 000 | 108 |
-| 37 | 1 374 389 534 720 000 | 2 748 779 069 440 000 | 1 374 389 534 720 000 | 111 |
-| 38 | 2 748 779 069 440 000 | 5 497 558 138 880 000 | 2 748 779 069 440 000 | 114 |
-| 39 | 5 497 558 138 880 000 | 10 995 116 277 760 000 | 5 497 558 138 880 000 | 117 |
-| 40 | 10 995 116 277 760 000 | 21 990 232 555 520 000 | 10 995 116 277 760 000 | 120 |
-| 41 | 21 990 232 555 520 000 | 43 980 465 111 040 000 | 21 990 232 555 520 000 | 123 |
-| 42 | 43 980 465 111 040 000 | 87 960 930 222 080 000 | 43 980 465 111 040 000 | 126 |
-| 43 | 87 960 930 222 080 000 | 175 921 860 444 160 000 | 87 960 930 222 080 000 | 129 |
-| 44 | 175 921 860 444 160 000 | 351 843 720 888 320 000 | 175 921 860 444 160 000 | 132 |
-| 45 | 351 843 720 888 320 000 | 703 687 441 776 640 000 | 351 843 720 888 320 000 | 135 |
-| 46 | 703 687 441 776 640 000 | 1 407 374 883 553 280 000 | 703 687 441 776 640 000 | 138 |
-| 47 | 1 407 374 883 553 280 000 | 2 814 749 767 106 560 000 | 1 407 374 883 553 280 000 | 141 |
-| 48 | 2 814 749 767 106 560 000 | 5 629 499 534 213 120 000 | 2 814 749 767 106 560 000 | 144 |
-| 49 | 5 629 499 534 213 120 000 | 11 258 999 068 426 240 000 | 5 629 499 534 213 120 000 | 147 |
-| 50 | 11 258 999 068 426 240 000 | 22 517 998 136 852 480 000 | 11 258 999 068 426 240 000 | 150 |
 
 #### Phalange de capteurs
 
-Facteur 2, pas de niveau maximal.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 22.
 
 | Niveau | Métal | Cristal | Hydrogène |
 |---|---|---|---|
@@ -639,38 +710,10 @@ Facteur 2, pas de niveau maximal.
 | 20 | 10 485 760 000 | 20 971 520 000 | 10 485 760 000 |
 | 21 | 20 971 520 000 | 41 943 040 000 | 20 971 520 000 |
 | 22 | 41 943 040 000 | 83 886 080 000 | 41 943 040 000 |
-| 23 | 83 886 080 000 | 167 772 160 000 | 83 886 080 000 |
-| 24 | 167 772 160 000 | 335 544 320 000 | 167 772 160 000 |
-| 25 | 335 544 320 000 | 671 088 640 000 | 335 544 320 000 |
-| 26 | 671 088 640 000 | 1 342 177 280 000 | 671 088 640 000 |
-| 27 | 1 342 177 280 000 | 2 684 354 560 000 | 1 342 177 280 000 |
-| 28 | 2 684 354 560 000 | 5 368 709 120 000 | 2 684 354 560 000 |
-| 29 | 5 368 709 120 000 | 10 737 418 240 000 | 5 368 709 120 000 |
-| 30 | 10 737 418 240 000 | 21 474 836 480 000 | 10 737 418 240 000 |
-| 31 | 21 474 836 480 000 | 42 949 672 960 000 | 21 474 836 480 000 |
-| 32 | 42 949 672 960 000 | 85 899 345 920 000 | 42 949 672 960 000 |
-| 33 | 85 899 345 920 000 | 171 798 691 840 000 | 85 899 345 920 000 |
-| 34 | 171 798 691 840 000 | 343 597 383 680 000 | 171 798 691 840 000 |
-| 35 | 343 597 383 680 000 | 687 194 767 360 000 | 343 597 383 680 000 |
-| 36 | 687 194 767 360 000 | 1 374 389 534 720 000 | 687 194 767 360 000 |
-| 37 | 1 374 389 534 720 000 | 2 748 779 069 440 000 | 1 374 389 534 720 000 |
-| 38 | 2 748 779 069 440 000 | 5 497 558 138 880 000 | 2 748 779 069 440 000 |
-| 39 | 5 497 558 138 880 000 | 10 995 116 277 760 000 | 5 497 558 138 880 000 |
-| 40 | 10 995 116 277 760 000 | 21 990 232 555 520 000 | 10 995 116 277 760 000 |
-| 41 | 21 990 232 555 520 000 | 43 980 465 111 040 000 | 21 990 232 555 520 000 |
-| 42 | 43 980 465 111 040 000 | 87 960 930 222 080 000 | 43 980 465 111 040 000 |
-| 43 | 87 960 930 222 080 000 | 175 921 860 444 160 000 | 87 960 930 222 080 000 |
-| 44 | 175 921 860 444 160 000 | 351 843 720 888 320 000 | 175 921 860 444 160 000 |
-| 45 | 351 843 720 888 320 000 | 703 687 441 776 640 000 | 351 843 720 888 320 000 |
-| 46 | 703 687 441 776 640 000 | 1 407 374 883 553 280 000 | 703 687 441 776 640 000 |
-| 47 | 1 407 374 883 553 280 000 | 2 814 749 767 106 560 000 | 1 407 374 883 553 280 000 |
-| 48 | 2 814 749 767 106 560 000 | 5 629 499 534 213 120 000 | 2 814 749 767 106 560 000 |
-| 49 | 5 629 499 534 213 120 000 | 11 258 999 068 426 240 000 | 5 629 499 534 213 120 000 |
-| 50 | 11 258 999 068 426 240 000 | 22 517 998 136 852 480 000 | 11 258 999 068 426 240 000 |
 
 #### Porte de saut
 
-Facteur 2, pas de niveau maximal.
+Facteur 2, pas de niveau maximal ; tableau jusqu'au niveau 15.
 
 | Niveau | Métal | Cristal | Hydrogène |
 |---|---|---|---|
@@ -689,41 +732,6 @@ Facteur 2, pas de niveau maximal.
 | 13 | 8 192 000 000 | 16 384 000 000 | 8 192 000 000 |
 | 14 | 16 384 000 000 | 32 768 000 000 | 16 384 000 000 |
 | 15 | 32 768 000 000 | 65 536 000 000 | 32 768 000 000 |
-| 16 | 65 536 000 000 | 131 072 000 000 | 65 536 000 000 |
-| 17 | 131 072 000 000 | 262 144 000 000 | 131 072 000 000 |
-| 18 | 262 144 000 000 | 524 288 000 000 | 262 144 000 000 |
-| 19 | 524 288 000 000 | 1 048 576 000 000 | 524 288 000 000 |
-| 20 | 1 048 576 000 000 | 2 097 152 000 000 | 1 048 576 000 000 |
-| 21 | 2 097 152 000 000 | 4 194 304 000 000 | 2 097 152 000 000 |
-| 22 | 4 194 304 000 000 | 8 388 608 000 000 | 4 194 304 000 000 |
-| 23 | 8 388 608 000 000 | 16 777 216 000 000 | 8 388 608 000 000 |
-| 24 | 16 777 216 000 000 | 33 554 432 000 000 | 16 777 216 000 000 |
-| 25 | 33 554 432 000 000 | 67 108 864 000 000 | 33 554 432 000 000 |
-| 26 | 67 108 864 000 000 | 134 217 728 000 000 | 67 108 864 000 000 |
-| 27 | 134 217 728 000 000 | 268 435 456 000 000 | 134 217 728 000 000 |
-| 28 | 268 435 456 000 000 | 536 870 912 000 000 | 268 435 456 000 000 |
-| 29 | 536 870 912 000 000 | 1 073 741 824 000 000 | 536 870 912 000 000 |
-| 30 | 1 073 741 824 000 000 | 2 147 483 648 000 000 | 1 073 741 824 000 000 |
-| 31 | 2 147 483 648 000 000 | 4 294 967 296 000 000 | 2 147 483 648 000 000 |
-| 32 | 4 294 967 296 000 000 | 8 589 934 592 000 000 | 4 294 967 296 000 000 |
-| 33 | 8 589 934 592 000 000 | 17 179 869 184 000 000 | 8 589 934 592 000 000 |
-| 34 | 17 179 869 184 000 000 | 34 359 738 368 000 000 | 17 179 869 184 000 000 |
-| 35 | 34 359 738 368 000 000 | 68 719 476 736 000 000 | 34 359 738 368 000 000 |
-| 36 | 68 719 476 736 000 000 | 137 438 953 472 000 000 | 68 719 476 736 000 000 |
-| 37 | 137 438 953 472 000 000 | 274 877 906 944 000 000 | 137 438 953 472 000 000 |
-| 38 | 274 877 906 944 000 000 | 549 755 813 888 000 000 | 274 877 906 944 000 000 |
-| 39 | 549 755 813 888 000 000 | 1 099 511 627 776 000 000 | 549 755 813 888 000 000 |
-| 40 | 1 099 511 627 776 000 000 | 2 199 023 255 552 000 000 | 1 099 511 627 776 000 000 |
-| 41 | 2 199 023 255 552 000 000 | 4 398 046 511 104 000 000 | 2 199 023 255 552 000 000 |
-| 42 | 4 398 046 511 104 000 000 | 8 796 093 022 208 000 000 | 4 398 046 511 104 000 000 |
-| 43 | 8 796 093 022 208 000 000 | 17 592 186 044 416 000 000 | 8 796 093 022 208 000 000 |
-| 44 | 17 592 186 044 416 000 000 | 35 184 372 088 832 000 000 | 17 592 186 044 416 000 000 |
-| 45 | 35 184 372 088 832 000 000 | 70 368 744 177 664 000 000 | 35 184 372 088 832 000 000 |
-| 46 | 70 368 744 177 664 000 000 | 140 737 488 355 328 000 000 | 70 368 744 177 664 000 000 |
-| 47 | 140 737 488 355 328 000 000 | 281 474 976 710 656 000 000 | 140 737 488 355 328 000 000 |
-| 48 | 281 474 976 710 656 000 000 | 562 949 953 421 312 000 000 | 281 474 976 710 656 000 000 |
-| 49 | 562 949 953 421 312 000 000 | 1 125 899 906 842 624 000 000 | 562 949 953 421 312 000 000 |
-| 50 | 1 125 899 906 842 624 000 000 | 2 251 799 813 685 248 000 000 | 1 125 899 906 842 624 000 000 |
 
 ## Pages liées
 

@@ -6,10 +6,10 @@ from datetime import date, timedelta
 GROUPS = {
  'fr': [('Combats et espionnage', ["Rapport d'espionnage*", 'Rapport de combat*', "Alerte d'intrusion", 'Rapport de frappe', 'Destruction de lune']),
         ('Missions de flotte', ['Rapport de transport', 'Rapport de recyclage', "Rapport d'expédition", 'Rapport de stationnement', 'Rapport de colonisation']),
-        ('Retours de flotte', ["Retour d'espionnage", 'Retour de combat', 'Retour de transport', 'Retour de recyclage', "Retour d'expédition", 'Retour de stationnement', 'Retour de colonisation', 'Retour de destruction', 'Retour de la banque', "Retour de la trésorerie d'alliance"])],
+        ('Retours de flotte', ["Retour d'espionnage", 'Retour de combat', 'Retour de transport', 'Retour de recyclage', "Retour d'expédition", 'Retour de stationnement', 'Retour de colonisation', 'Retour de destruction', 'Retour de la banque', "Retour de la trésorerie d'alliance", 'Retour de la Forge', 'Retour du boss mondial'])],
  'en': [('Combat and espionage', ['Spy report*', 'Battle report*', 'Intrusion alert', 'Strike report', 'Moon destruction']),
         ('Fleet missions', ['Transport report', 'Recycling report', 'Expedition report', 'Stationing report', 'Colonization report']),
-        ('Fleet returns', ['Spy return', 'Battle return', 'Transport return', 'Recycling return', 'Expedition return', 'Stationing return', 'Colonization return', 'Moon strike return', 'Return from the bank', 'Return from the alliance treasury'])],
+        ('Fleet returns', ['Spy return', 'Battle return', 'Transport return', 'Recycling return', 'Expedition return', 'Stationing return', 'Colonization return', 'Moon strike return', 'Return from the bank', 'Return from the alliance treasury', 'Return from the Forge', 'Return from the world boss'])],
 }
 SHARE = date(2026, 11, 1)
 SHARE_END = SHARE + timedelta(days=ALLIANCE_CHAT_D)
@@ -48,10 +48,12 @@ def body(lang):
 2. Vous pouvez écrire à un joueur depuis la galaxie, la fiche d'une planète ou sa fiche au classement.
 3. Un message fait **{N(CHAT_MAX_CHARS)} caractères au plus**. Les **liens** et les propos interdits sont refusés.
 4. **Anti-flood** : au plus **{SPAM_MAX} messages par {SPAM_WINDOW_S} secondes** ; le suivant est refusé (« Vous écrivez trop vite »).
-5. Vous pouvez **répondre** à un message, **mentionner** un joueur avec @pseudo, **réagir** avec l'une des 10 réactions proposées (et voir qui a réagi), et **traduire** un message dans votre langue.
-6. **Bloquer** un joueur : il ne peut plus vous écrire en privé, ses messages sur les canaux sont repliés et ses réactions ne comptent plus pour vous. La liste « Joueurs bloqués » permet de le débloquer.
+5. Vous pouvez **répondre** à un message, **mentionner** un joueur avec @pseudo, **réagir** avec l'une des 10 réactions proposées (et voir qui a réagi), et **traduire** un message dans votre langue. Les mentions non lues sont comptées à part pour le canal général et le canal d'alliance ; elles s'effacent quand vous ouvrez le canal.
+   - **Modifier** : vous seul pouvez modifier vos messages, sur tous les canaux, sans limite de temps. Le nouveau texte suit les mêmes règles qu'un envoi (longueur, liens, propos interdits). Le message porte alors la mention « (modifié) » ; l'ancien texte n'est pas gardé. Un @pseudo ajouté en modifiant ne prévient personne.
+   - **Supprimer** : vous seul pouvez supprimer vos messages. Le message reste dans la conversation sous la mention « Message supprimé » ; on ne peut plus y répondre ni y réagir. C'est définitif.
+6. **Bloquer** un joueur : il ne peut plus vous écrire en privé, ses messages sur les canaux sont repliés et ses réactions ne comptent plus pour vous. La liste « Joueurs bloqués » permet de le débloquer. « Supprimer la conversation » retire une conversation privée de **votre** liste seulement : elle revient au prochain message échangé.
 7. Le canal **Alliance** garde les messages **{ALLIANCE_CHAT_D} jours**, puis ils disparaissent. Le fondateur et la vice-présidence peuvent y **épingler {PINS_MAX} messages** au plus.
-8. Dans le canal Alliance, vous pouvez partager des cartes : rapport d'espionnage, rapport de combat, coordonnée galactique, contribution à la trésorerie, projet collectif, mission d'alliance. Un **combat exposé**, déjà public, se partage dans tous les canaux.
+8. Dans le canal Alliance, vous pouvez partager des cartes : rapport d'espionnage, rapport de combat, rapport de frappe (missiles), coordonnée galactique, contribution à la trésorerie, projet collectif, mission d'alliance, et, si l'univers les ouvre, opération groupée et appel à l'aide. Vous ne partagez que vos propres rapports. Un **combat exposé**, déjà public, se partage dans tous les canaux.
 9. La modération peut retirer le droit d'écrire dans le chat, pour une durée donnée ou jusqu'à nouvel ordre. Vous continuez de jouer normalement.
 10. Dans les Paramètres, la rubrique **Notifications** règle ce que la cloche et la pastille de la messagerie vous signalent (canal général, canal d'alliance, messages privés, événements d'alliance, etc.).
 
@@ -59,7 +61,7 @@ def body(lang):
 11. Chaque espionnage, combat, frappe de missiles, destruction de lune, transport, recyclage, expédition, stationnement, colonisation, alerte d'intrusion et retour de flotte produit un **rapport** dans la page Rapports, filtrable par type.
 12. Un rapport est gardé **{REPORT_RETENTION_D} jours** après sa création, lu ou non, puis il disparaît.
 13. Vous pouvez supprimer un rapport, une sélection, une catégorie (« Vider la catégorie ») ou tout (« Tout supprimer »). La suppression est **définitive**.
-14. **Partager** un rapport d'espionnage ou de combat qui vous appartient le rend lisible par tous les membres de votre alliance, présents et futurs, depuis le canal d'alliance. Le message ne contient qu'un lien : chacun l'ouvre avec ses propres droits.
+14. **Partager** un rapport d'espionnage, de combat ou de frappe de missiles qui vous appartient (attaquant ou cible) le rend lisible par tous les membres de votre alliance, présents et futurs, depuis le canal d'alliance. Le message ne contient qu'un lien : chacun l'ouvre avec ses propres droits.
 15. Un rapport partagé est gardé **{ALLIANCE_CHAT_D} jours** à compter du partage, dans votre historique comme dans le canal. Si vous le supprimez ensuite, il quitte votre historique mais reste ouvrable par l'alliance jusqu'à la fin de ces {ALLIANCE_CHAT_D} jours, et au moins **{SHARED_GRACE_D} jours** après la suppression.
 16. Un rapport qu'un allié a partagé appartient à son destinataire : vous ne pouvez ni le supprimer ni le partager à nouveau.
 17. Vous pouvez aussi partager une **position** de la galaxie avec votre alliance (voir [La vue galaxie](/fr/universe/galaxy-view)).
@@ -109,10 +111,12 @@ Réglages de la rubrique Rapports :
 2. You can message a player from the galaxy, a planet's card or their ranking card.
 3. A message is **{N(CHAT_MAX_CHARS)} characters at most**. **Links** and forbidden words are refused.
 4. **Anti-flood**: at most **{SPAM_MAX} messages per {SPAM_WINDOW_S} seconds**; the next one is refused ("You are typing too fast").
-5. You can **reply** to a message, **mention** a player with @name, **react** with one of the 10 reactions offered (and see who reacted), and **translate** a message into your language.
-6. **Blocking** a player: they can no longer message you privately, their channel messages are folded and their reactions no longer count for you. The "Blocked players" list lets you unblock them.
+5. You can **reply** to a message, **mention** a player with @name, **react** with one of the 10 reactions offered (and see who reacted), and **translate** a message into your language. Unread mentions are counted separately for the general and alliance channels; they clear when you open the channel.
+   - **Edit**: only you can edit your messages, in every channel, with no time limit. The new text follows the same rules as a new message (length, links, banned words). The message then shows "(edited)"; the old text is not kept. An @name added while editing notifies nobody.
+   - **Delete**: only you can delete your messages. The message stays in the conversation as "Message deleted"; it can no longer be replied to or reacted to. This is permanent.
+6. **Blocking** a player: they can no longer message you privately, their channel messages are folded and their reactions no longer count for you. The "Blocked players" list lets you unblock them. "Delete the conversation" removes a private conversation from **your** list only: it comes back with the next message exchanged.
 7. The **Alliance** channel keeps messages for **{ALLIANCE_CHAT_D} days**, then they disappear. The founder and the vice-presidency can **pin up to {PINS_MAX} messages** there.
-8. In the Alliance channel you can share cards: spy report, battle report, galactic coordinate, treasury contribution, collective project, alliance mission. A **battle showcase**, already public, can be shared in every channel.
+8. In the Alliance channel you can share cards: spy report, battle report, strike report (missiles), galactic coordinate, treasury contribution, collective project, alliance mission, and, where the universe opens them, grouped operation and call for help. You only share your own reports. A **battle showcase**, already public, can be shared in every channel.
 9. Moderation can take away the right to write in chat, for a given time or until further notice. You keep playing normally.
 10. In Settings, the **Notifications** section sets what the bell and the messaging badge tell you about (general channel, alliance channel, private messages, alliance events, etc.).
 
@@ -120,7 +124,7 @@ Réglages de la rubrique Rapports :
 11. Every espionage, battle, missile strike, moon destruction, transport, recycling, expedition, stationing, colonization, intrusion alert and fleet return produces a **report** on the Reports page, which can be filtered by type.
 12. A report is kept for **{REPORT_RETENTION_D} days** after it is created, read or not, then it disappears.
 13. You can delete one report, a selection, a category ("Clear category") or everything ("Delete all"). Deletion is **permanent**.
-14. **Sharing** a spy or battle report of yours makes it readable by every member of your alliance, current and future, from the alliance channel. The message only carries a link: everyone opens it with their own rights.
+14. **Sharing** a spy, battle or missile strike report of yours (as attacker or target) makes it readable by every member of your alliance, current and future, from the alliance channel. The message only carries a link: everyone opens it with their own rights.
 15. A shared report is kept for **{ALLIANCE_CHAT_D} days** from the share, in your history as in the channel. If you then delete it, it leaves your history but stays openable by the alliance until the end of those {ALLIANCE_CHAT_D} days, and for at least **{SHARED_GRACE_D} days** after the deletion.
 16. A report an ally shared belongs to its recipient: you can neither delete nor re-share it.
 17. You can also share a galaxy **position** with your alliance (see [The galaxy view](/en/universe/galaxy-view)).

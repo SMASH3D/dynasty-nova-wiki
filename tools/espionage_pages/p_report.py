@@ -31,7 +31,7 @@ def body(lang):
 
 5. Chaque section s'ouvre à son palier de **niveau effectif** (voir [Espionner](/fr/espionage/spying)) :
    - **Ressources** dès 1 : métal, cristal et hydrogène sur place à l'arrivée des sondes, production comprise jusqu'à cet instant (dans la limite des entrepôts) ;
-   - **Flotte** dès 3 : les vaisseaux stationnés sur le corps espionné ;
+   - **Flotte** dès 3 : les vaisseaux stationnés sur le corps espionné, puis un bloc « Garnison de … » par allié qui y monte la garde, avec son pseudo et ses vaisseaux : ils combattront aux côtés du propriétaire ;
    - **Défenses** et **Missiles** dès 5 : les missiles sont listés à part, car ils ne combattent pas ;
    - **Bâtiments** dès 7 : le niveau de chaque bâtiment ;
    - **Recherches** dès 9 : le niveau de chaque recherche du joueur.
@@ -66,6 +66,7 @@ Vous envoyez **{SENT} Éclaireurs**. Le rapport montre les ressources et la flot
 - **Le rapport vieillit** : la cible produit, construit et déplace sa flotte. Espionnez juste avant d'attaquer.
 - **Un rapport vide peut signifier des vacances** : vérifiez le statut dans la vue galaxie.
 - **Planète et lune sont deux cibles** : la flotte stationnée sur la lune n'apparaît pas dans le rapport de la planète, et l'inverse.
+- **Comptez les garnisons** : la flotte d'un allié en garnison se défend avec la cible. Elle n'apparaît qu'à partir du palier Flotte, comme celle du propriétaire.
 
 ## Pages liées
 
@@ -95,7 +96,7 @@ Vous envoyez **{SENT} Éclaireurs**. Le rapport montre les ressources et la flot
 
 5. Each section opens at its **effective level** tier (see [Spying](/en/espionage/spying)):
    - **Resources** from 1: metal, crystal and hydrogen on hand when the probes arrive, production up to that moment included (within storage limits);
-   - **Fleet** from 3: the ships stationed on the spied body;
+   - **Fleet** from 3: the ships stationed on the spied body, then one "…'s garrison" block per ally standing guard there, with their name and ships: they will fight alongside the owner;
    - **Defenses** and **Missiles** from 5: missiles are listed apart, since they do not fight;
    - **Buildings** from 7: the level of each building;
    - **Research** from 9: the level of each of the player's research.
@@ -130,6 +131,7 @@ You send **{SENT} Scouts**. The report shows resources and fleet, but the defens
 - **Reports age**: the target produces, builds and moves its fleet. Spy right before attacking.
 - **An empty report may mean vacation**: check the status in the galaxy view.
 - **Planet and moon are two targets**: the fleet stationed on the moon does not show in the planet's report, and vice versa.
+- **Count the garrisons**: an ally's garrison fleet defends alongside the target. It only shows from the Fleet tier, like the owner's.
 
 ## Related pages
 

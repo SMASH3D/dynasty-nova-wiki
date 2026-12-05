@@ -177,11 +177,11 @@ graph TB
 | 5 | **Momentum** | key | When you complete a known level, the next level of the same research, if known, starts with 10% of its time already done. |  |
 | 6 | **A · Catching Up** | choice | On a research where you are 5 levels or more behind the most common level, Archive Holdings counts twice. | |
 |  | **B · Neck and Neck** |  | Any level the player ranked just above you holds counts as known. | |
-| 7 | **Headway** | 3 ranks | Momentum gives the next level 15% more head start. | 3 × 5% |
+| 7 | **Headway** | 3 ranks | Momentum gives the next level, if known, 15% more head start. | 3 × 5% |
 | 8 | **Working Memory** | key | A known level starts without the innovation center level it requires: the other requirements are enough. |  |
 | 9 | **Universal Library** | ultimate | A level counts as known as soon as a single player of the universe holds it. Only the first to reach it gains nothing on that research. |  |
 
-- **Alliance Library**: a level another member of your alliance holds, at that level or higher. **Neck and Neck**: the player ranked just above you in the general ranking. Both lists are read again once a day.
+- **Alliance Library**: a level another member of your alliance holds, at that level or higher. **Neck and Neck**: the player ranked just above you in the general ranking. Your alliance's levels are read again at once: when you commit your talents or apply a build, when a member joins or leaves, when an ally finishes a research. The player ranked above you is read again once a day.
 - **Momentum**: the completed level must be known, and the next one known when you start it. The head start is a share of the study's real duration and adds past the Theorist's head start ceiling. One momentum at a time: completing another known level replaces it.
 - **Catching Up**: the most common level is the one the most counted players hold exactly (the lowest on a tie). Only the Archive Holdings share counts double: 10 + 15 × 2 = 40%.
 - **Working Memory** only waives the required Innovation Center level: the planet must still have an Innovation Center.
@@ -230,7 +230,7 @@ graph TB
 |  | **B · War Discount** |  | Registry ships cost 8% less still. | |
 | 7 | **War Chest** | 3 ranks | Indemnity pays you 3% more of the value lost. | 3 × 1 pts |
 | 8 | **Lessons of Defeat** | key | After a battle in which you lose more than you destroy, your Weapon Systems, Shielding Technology and Armor Technology research runs 20% faster for 24 h. |  |
-| 9 | **Relief Yard** | ultimate | The registry rebuilds on a second shipyard line, alongside your normal one: no more choosing between rearming and building on. |  |
+| 9 | **Relief Yard** | ultimate | The registry rebuilds on a second Orbital Dock line, alongside your normal one: no more choosing between rearming and building on. |  |
 
 - **Swift Relief** counts 24 h from **the last** loss still in the registry.
 - **Indemnity** is computed on the normal price of the ships lost, resource by resource, and goes to the planet the fleet left from, or to the defended planet, if it is still yours.

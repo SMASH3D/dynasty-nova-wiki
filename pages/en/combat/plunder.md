@@ -31,6 +31,12 @@ updated: "2026-10-21T16:00:20.415Z"
 ### What changes plunder
 10. [Dynasty and class talents](/en/dynasty/talents) can change these rules: the defender can shelter part of its stock (the rate it suffers never goes below **30%**); the attacker can plunder more on any victory (Admiral) or from an abandoned planet, plunder a little on a draw, enlarge its holds or choose the loading order.
 
+### Grouped operation
+11. A **grouped operation** plunders at the 50% rate, moved by the participants' "Share of the Spoils" talents averaged by what each one brought; the defender's shelter and the 30% floor apply next.
+12. Each participant is owed a **share in proportion to the value of the ships they brought** at the start of the battle (counted in military points), loaded into their free cargo space.
+13. What a hold cannot take goes to the participants who still have room, **in proportion to that room**. What fits nowhere stays on the planet.
+14. Each one then flies straight home with their share. **Garrisons** defending a planet are never plundered: they carry nothing.
+
 ## Worked example
 
 The target stores 100,000 metal, 60,000 crystal and 20,000 hydrogen.
@@ -39,6 +45,11 @@ The target stores 100,000 metal, 60,000 crystal and 20,000 hydrogen.
 - With only 50 Assailants (5,000 cargo): the holds take only 5,000 out of 90,000.
 - With 45,000 free cargo space, half the loot: **25,000 metal, 15,000 crystal and 5,000 hydrogen**.
 - After a first full raid (90,000 taken), 50,000 metal, 30,000 crystal and 10,000 hydrogen remain: a second attack right after, with no production in between, can only take **45,000**.
+
+**Grouped operation** on the same target: loot of 90,000. Participant A brought 600 military points and has 27,000 free cargo space; B brought 400 and has 100,000.
+- Shares: A 54,000, B 36,000.
+- A can only load 27,000: **15,000 metal, 9,000 crystal, 3,000 hydrogen**.
+- B loads its share, then A's overflow: **35,000 metal, 21,000 crystal, 7,000 hydrogen**, so 63,000. All the loot is carried away.
 
 ## Detailed data
 

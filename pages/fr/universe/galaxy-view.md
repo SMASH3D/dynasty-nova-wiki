@@ -54,17 +54,22 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 14. **Station stellaire** (position 17 sur Redline) : une par système. Le bouton **« Ouvrir la station »** mène à la [Banque stellaire](/fr/economy/stellar-bank) et, si vous avez une alliance, à sa trésorerie.
 
 ### Agir depuis une case
-15. **Espionnage rapide** : le bouton de la ligne envoie **un Éclaireur** à vitesse maximale depuis votre planète actuelle. Il faut un Éclaireur disponible sur cette planète.
-16. **Fiche de la case** : un clic ouvre la fiche, avec les missions possibles (espionner, attaquer, coloniser, transporter, recycler, frappe de missiles ; sur une lune : espionner, attaquer, détruire, transporter ; déployer sur vos propres planètes et lunes).
-17. **Coloniser** et **recycler** demandent une case déjà espionnée, par vous ou par votre alliance.
-18. **Partager une position** avec votre alliance : chaque membre l'ouvre dans sa propre vue galaxie, avec ce qu'il a le droit d'y voir. Le message reste **30 jours** dans le canal.
-19. Une **étoile** ajoute la position (ou la lune) à vos **favoris**.
-20. Vous pouvez écrire au propriétaire d'une planète découverte, sauf à un adversaire contrôlé par le jeu.
-21. Si vous êtes en mode vacances, aucune mission n'est proposée.
+15. **Espionnage rapide** : les **jumelles** de la ligne envoient des Éclaireurs depuis votre planète actuelle, d'un clic. Vous réglez le nombre d'Éclaireurs (1 à 10) et la vitesse (10 à 100 %, par paliers de 10) avec le bouton en tête de la liste du système ou dans Réglages > Préférences, à la ligne « Espionnage rapide ». Par défaut : 1 Éclaireur à 100 %. Les jumelles des favoris utilisent le même réglage.
+16. S'il manque des Éclaireurs à quai, les jumelles envoient ceux qui restent ; sans aucun Éclaireur sur la planète, elles ne fonctionnent pas.
+17. **Fiche de la case** : un clic ouvre la fiche, avec les missions possibles (espionner, attaquer, coloniser, transporter, recycler, frappe de missiles ; sur une lune : espionner, attaquer, détruire, transporter ; stationner sur vos propres planètes et lunes ; garnison chez un allié, quand l'univers et votre alliance l'ont ouverte).
+18. Depuis une planète ou une lune **sans Dock orbital**, aucune flotte ne peut partir : la fiche ne propose pas les missions avec retour.
+19. **Coloniser** et **recycler** demandent une case déjà espionnée, par vous ou par votre alliance.
+20. **Lancer un groupe** : si vous avez enregistré des **groupes de flotte** (page Flotte), un bouton à côté des jumelles lance l'un d'eux sur la case en un clic.
+21. **Partager une position** avec votre alliance : chaque membre l'ouvre dans sa propre vue galaxie, avec ce qu'il a le droit d'y voir. Le message reste **30 jours** dans le canal.
+22. Une **étoile** ajoute la position (ou la lune) à vos **favoris**.
+23. Le **pseudo** du propriétaire ouvre sa fiche de joueur, d'où vous pouvez lui écrire (sauf à un adversaire contrôlé par le jeu).
+24. Si vous êtes en mode vacances, aucune mission n'est proposée.
 
 ## Exemple chiffré
 
 Sur Redline, vous pouvez attaquer un même joueur **6 fois par 24 heures**. Vous l'avez déjà attaqué deux fois : sur sa ligne, le badge affiche **« Attaques restantes : 4 / 6 »**. Après 4 autres attaques, il affichera 0 / 6 et toute nouvelle attaque sera refusée jusqu'à ce que la première sorte de la fenêtre de 24 heures.
+
+Si son alliance est en guerre avec la vôtre, la limite double : le badge affiche **« Attaques restantes : 10 / 12 »** après vos deux attaques.
 
 ## Données détaillées
 
@@ -76,7 +81,7 @@ Chaque coin de la vignette n'affiche qu'un badge à la fois.
 |---|---|---|
 | Haut gauche | Nouveau joueur | Joueur dans ses 7 premiers jours dans l'univers : ni attaque ni missiles |
 | Haut gauche | Débutant protégé / Trop fort pour vous | Écart de points trop grand entre vous (voir [Protection des débutants](/fr/players/beginner-protection)) |
-| Haut gauche | Attaques restantes : x / y | Attaques qu'il vous reste contre ce joueur dans la fenêtre en cours, affiché dès la première attaque |
+| Haut gauche | Attaques restantes : x / y | Attaques qu'il vous reste contre ce joueur dans la fenêtre en cours, affiché dès la première attaque ; la limite double entre deux alliances en guerre |
 | Haut droit | Champ de ruines | Débris en orbite, à recycler |
 | Bas droit | Espionnée récemment | Vous l'avez espionnée il y a moins de 5 minutes |
 | Bas droit | Découverte par un membre de l'alliance | Case révélée par l'espionnage d'un membre de votre alliance |
@@ -88,7 +93,7 @@ Chaque coin de la vignette n'affiche qu'un badge à la fois.
 - **Une case illisible ne dit rien** : elle peut cacher un joueur comme être vide. Envoyez un Éclaireur avant de conclure.
 - **Pas de colonisation à l'aveugle** : une position jamais espionnée ne peut pas être colonisée.
 - **Le compteur d'attaques est par joueur** : il compte toutes ses planètes ensemble.
-- **L'espionnage rapide part de la planète sélectionnée** : sans Éclaireur sur cette planète, le bouton ne fonctionne pas.
+- **L'espionnage rapide part de la planète sélectionnée** : sans Éclaireur sur cette planète, les jumelles ne fonctionnent pas. Avec moins d'Éclaireurs que le réglage, le rapport sera moins profond.
 - **Les débris sont à tout le monde** : un champ de ruines repéré revient au premier qui le recycle.
 
 ## Pages liées
