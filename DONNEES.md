@@ -1494,3 +1494,14 @@ Backend `origin/main` b7bdc0cd7 (production : `origin/production` 2.62.0), front
 - Opération : `OperationTerms::BASE_SEATS` = 3, Coordination offensive 2 places par niveau au-dessus de 2 ; rassemblement `BASE_MUSTER_MINUTES` 30 à `MAX_MUSTER_MINUTES` 720 ; rendez-vous `GroupedOperation::MAX_WAVES_PER_PLAYER` = 2, `MAX_DELAY_PERCENT` = 30 (Backend#806).
 - Limite : `AllianceBashingQuota` (`OPERATION_WEIGHT` = 2, plafond = limite de l'univers, doublé en guerre), `GroupedOperation::DAILY_LIMIT_PER_DEFENDER` = 2 (`LaunchOperationHandler`, `RendezvousWaves`).
 - Talents de doctrine : migration Version20270203094517 (extended_garrisons 2 × 1, thrifty_watch 2 × 25, alert_network 2 × 10, common_rampart 1 × 10, offensive_coordination 4 × 2, rapid_mobilisation 2 × 10, interstellar_command 1 × 10) ; noms front `pages/alliance.json`.
+
+#### Compléments P-68 (vérifiés le 5 décembre 2026, d'après les relevés de l'agent Alliances)
+- Redline ouvert : migration Version20270617090000 (ouvre `grouped-operations` sur chaque univers existant, 9 novembre 2026).
+- Qui combat : `FleetDoctrineRepository::findDefendersOf()` (statut `stationed` et `stationEndsAt` > impact, ou en formation sur le monde de ralliement d'une opération).
+- Pacte d'alliance en vigueur depuis 24 h : `AllianceMembershipAdapter::PACT_SETTLING_HOURS` = 24 ; allié rejoignant une opération sur la station du chef : `OperationTerms::ofAlly()`.
+- Nouvel arrivant : `GarrisonEligibilityChecker` (`GARRISON_NEWCOMER_HOST`, sauf garnison elle-même protégée).
+- Hydrogène de garde : `HoldDuration::fuelFor()` = ⌈h × consommation totale / 10⌉, moins Garde économe (`FlightPlan::holdFuelOf()`), remboursement au prorata du temps restant (`Fleet::unusedHoldFuel()`). Exemple : 20 Cuirassés (consommation 500, DONNEES §6), 8 h : 8 000 ; Garde économe 2 : 4 000 ; rappel après 3 h : ⌊8 000 × 5/8⌋ = 5 000.
+- Retour immédiat : handlers `ReleaseGarrisons` sur départ de membre, dissolution, fin de pacte, abandon de planète, vacances de l'hôte.
+- Appel à l'aide : `DistressCall::DAILY_LIMIT` = 3, `DAILY_WINDOW_HOURS` = 24 ; un appel actif par corps (`RaiseDistressCallHandler`, `findActiveOn`) ; appel retiré compté (Backend#804, non relu ligne à ligne).
+- Opération : lancement refusé sous 2 commandants en formation (`LaunchOperationHandler`, `tooFewInFormation`) ; réserve d'hydrogène à pleine vitesse (`OperationLogistics::escrowFor()`) ; protection vérifiée pour chaque participant (Backend#865).
+- Écartés, non trouvés dans le code : « garnison sans transport », « une place de garnison par emplacement de flotte », règle des retardataires ; l'expiration de 72 h et le refus de l'Intendant (#850) concernent une autre demande (aide d'alliance), pas l'appel à l'aide.
