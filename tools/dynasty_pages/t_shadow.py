@@ -38,7 +38,7 @@ FR = {
         'stealth': """- **[[shadow_stealth_1]]** : l'écran d'envoi calcule la chance au moment de l'envoi ; le tirage se fait à l'arrivée des Éclaireurs.
 - **[[shadow_stealth_3:1]]** et **[[shadow_stealth_4]]** s'additionnent ; le nombre d'Éclaireurs sauvés est arrondi à l'inférieur, un Éclaireur seul ne rentre jamais. [[shadow_stealth_3:2]] étant l'autre choix, la survie est alors de 21 % au plus.
 - **[[shadow_stealth_5]]** : compare la chance bornes comprises. La vague a fait le vol aller-retour et payé son hydrogène. Vous recevez une notification.
-- **[[shadow_stealth_6:1]]** : vaut pour tout balayage de Phalange de capteur, y compris ceux partagés en alliance.
+- **[[shadow_stealth_6:1]]** : vaut pour tout balayage de Phalange de capteurs, y compris ceux partagés en alliance.
 - **[[shadow_stealth_6:2]]** : seulement les Attaques à l'aller, pour tout autre joueur (cible et Phalanges).
 - **[[shadow_stealth_7]]** : la fausse origine est une planète d'un joueur inactif de votre galaxie ; s'il n'y en a aucune, la vraie origine est donnée. Inutile avec [[shadow_stealth_3:2]], puisque la vague n'est jamais tracée.
 - **[[shadow_stealth_8]]** : « aucun risque » veut dire une chance de 0 % ; une cible qui a [[shadow_counterlight_1]] garde ses orbites vides à 5 %. Le défenseur reçoit « activité repérée » dans son système, à l'heure près, au lieu de l'alerte.
@@ -74,7 +74,7 @@ Avant la rangée 7 de la branche principale, placez au moins 2 points dans la se
     'related': [
         "[Talents](/fr/dynasty/talents)", "[Arbre commun](/fr/dynasty/common-tree)", "[Classes](/fr/dynasty/classes)",
         "[Dynasties](/fr/dynasty/dynasties)", "[Espionner](/fr/espionage/spying)",
-        "[Lire un rapport d'espionnage](/fr/espionage/spy-report)", "[Phalange de capteur](/fr/espionage/sensor-phalanx)",
+        "[Lire un rapport d'espionnage](/fr/espionage/spy-report)", "[Phalange de capteurs](/fr/espionage/sensor-phalanx)",
     ],
 }
 

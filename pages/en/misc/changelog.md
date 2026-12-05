@@ -49,6 +49,20 @@ updated: "2026-11-05T12:59:37.424Z"
 - **5 November 2026**: [expeditions](/en/fleet/expeditions): each hour of hold beyond the first adds 15% to the find; an area wears out from 20 expeditions in 24 h and is depleted from 40; expedition points worked out on hull cost; odds of each outcome published.
 - **15 November 2026**: names updated from the game: the missiles formerly called "Interception Missiles" (shown in game as "Interceptors") are now [Anti-Ballistic Missiles](/en/defense/missiles) (the Interceptor ship keeps its name), and the Veteran talent becomes "Recovered Anti-Ballistic Missiles".
 
+## December 2026
+
+On **5 December 2026**, the whole wiki was reviewed against the game code:
+
+- **Economy**: no building has a maximum level any more, except the Planetary Base; the [levels appendix](/en/economy/building-levels) is extended. A single research queue for all your planets; a ship or defense order no longer needs the whole stock. [Repair Station](/en/economy/repair-station): coefficients up to level 20, speed doubled by the Molecular Assembler, ships under repair still count in your points. Logistics Center: garrison places.
+- **Research**: no maximum level any more except Stellar Diplomacy (8); second innovation centre clarified; the Salvager switches to the Impulse Drive at level 17; Technologies tab of the Empire view.
+- **Fleet**: no departure from a base without an Orbital Dock; recall after a speed change and return time; Garrison and Grouped operation missions; [expeditions](/en/fleet/expeditions): hold bonus clarified, area wear effect, encounter size, resource found, strength of pirates and Unknowns.
+- **Combat and defense**: battles with several players (garrisons, grouped operations); public showcase with the debris field; grouped operation loot; moon destruction counted as a raid; blank simulator fields; Ballistic Arsenal with no maximum level.
+- **Espionage and universe**: [Sensor Phalanx](/en/espionage/sensor-phalanx) range set by galaxy size; garrisons in spy reports; adjustable binoculars; Orbital Dock required for a fleet to leave a colony or a moon; Colonial Base kept on abandonment; planet order; Updraft.
+- **Alliances**: dissolution delayed by 24 hours, automatic promotion of recruits, public profile; aid open for 72 hours; [alliance missions](/en/players/alliance-missions): 7-day cap of 120 hours or a week of income, shares delivered in 1 hour, two new missions, 21 doctrine talents.
+- **Players**: [pacts and wars](/en/players/pacts-and-wars) rewritten (war goals, stake, treaties, deposit, record, galactic chronicle, peace dividends); [attack limit](/en/players/attack-limit) doubled at war and alliance budget for operations; editing and deleting your messages; achievements ranking; never-confirmed accounts wiped after 30 days.
+- **Dynasty and talents**: Master stroke at 3%; First pour capped by storage; free class change after a rebalance; Test Bench and study prototype side by side; talents in grouped operations; Prospector's Nose odds recalculated.
+- **Getting started and miscellaneous**: [tutorial](/en/getting-started/tutorial-quests) down to 90 quests with each grade's rewards; [glossary](/en/getting-started/glossary) with translated ships and new terms; map that wraps around galaxies and systems; new Stellar Point pack prices and the daily point; private universe prices and fixed terms.
+
 ## Related pages
 
 - [FAQ](/en/getting-started/faq)

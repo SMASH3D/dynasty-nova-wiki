@@ -23,6 +23,7 @@ updated: "2026-10-15T18:53:28.170Z"
 2. **Departure conditions**, all required:
    - none of your fleets is in flight;
    - no order is running: building, research, ships or defenses;
+   - no [Repair Station](/en/economy/repair-station) is repairing ships;
    - no attack is inbound.
    While a condition is missing, the button is greyed out and the game says what to wait for.
 3. On departure, each planet is paid what it produced up to that moment. Then **production drops to zero** on all your planets and moons.
@@ -55,6 +56,7 @@ You leave on Friday 18:00:
 ## Common pitfalls
 
 - **Prepare your departure**: bring your fleets home, let your orders finish or cancel them, otherwise the departure is refused.
+- **Repairs in progress also block the departure**: a player beaten in defense cannot shelter in vacation while their fleet is being repaired. Wait for the repairs to finish, or give up the ships under repair from the planet's ships page: they are **lost**, with no resources returned and no debris field, and your military points drop accordingly.
 - **No departure under threat**: an attack already launched at you blocks vacation mode.
 - **Debris stays recyclable**: a debris field above your planet can be collected by others while you are away.
 - **No production**: your mines do not work during the vacation.

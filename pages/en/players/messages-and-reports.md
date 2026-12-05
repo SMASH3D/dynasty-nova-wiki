@@ -23,10 +23,12 @@ updated: "2026-10-15T18:53:23.876Z"
 2. You can message a player from the galaxy, a planet's card or their ranking card.
 3. A message is **500 characters at most**. **Links** and forbidden words are refused.
 4. **Anti-flood**: at most **5 messages per 60 seconds**; the next one is refused ("You are typing too fast").
-5. You can **reply** to a message, **mention** a player with @name, **react** with one of the 10 reactions offered (and see who reacted), and **translate** a message into your language.
-6. **Blocking** a player: they can no longer message you privately, their channel messages are folded and their reactions no longer count for you. The "Blocked players" list lets you unblock them.
+5. You can **reply** to a message, **mention** a player with @name, **react** with one of the 10 reactions offered (and see who reacted), and **translate** a message into your language. Unread mentions are counted separately for the general and alliance channels; they clear when you open the channel.
+   - **Edit**: only you can edit your messages, in every channel, with no time limit. The new text follows the same rules as a new message (length, links, banned words). The message then shows "(edited)"; the old text is not kept. An @name added while editing notifies nobody.
+   - **Delete**: only you can delete your messages. The message stays in the conversation as "Message deleted"; it can no longer be replied to or reacted to. This is permanent.
+6. **Blocking** a player: they can no longer message you privately, their channel messages are folded and their reactions no longer count for you. The "Blocked players" list lets you unblock them. "Delete the conversation" removes a private conversation from **your** list only: it comes back with the next message exchanged.
 7. The **Alliance** channel keeps messages for **30 days**, then they disappear. The founder and the vice-presidency can **pin up to 3 messages** there.
-8. In the Alliance channel you can share cards: spy report, battle report, galactic coordinate, treasury contribution, collective project, alliance mission. A **battle showcase**, already public, can be shared in every channel.
+8. In the Alliance channel you can share cards: spy report, battle report, strike report (missiles), galactic coordinate, treasury contribution, collective project, alliance mission, and, where the universe opens them, grouped operation and call for help. You only share your own reports. A **battle showcase**, already public, can be shared in every channel.
 9. Moderation can take away the right to write in chat, for a given time or until further notice. You keep playing normally.
 10. In Settings, the **Notifications** section sets what the bell and the messaging badge tell you about (general channel, alliance channel, private messages, alliance events, etc.).
 
@@ -34,7 +36,7 @@ updated: "2026-10-15T18:53:23.876Z"
 11. Every espionage, battle, missile strike, moon destruction, transport, recycling, expedition, stationing, colonization, intrusion alert and fleet return produces a **report** on the Reports page, which can be filtered by type.
 12. A report is kept for **7 days** after it is created, read or not, then it disappears.
 13. You can delete one report, a selection, a category ("Clear category") or everything ("Delete all"). Deletion is **permanent**.
-14. **Sharing** a spy or battle report of yours makes it readable by every member of your alliance, current and future, from the alliance channel. The message only carries a link: everyone opens it with their own rights.
+14. **Sharing** a spy, battle or missile strike report of yours (as attacker or target) makes it readable by every member of your alliance, current and future, from the alliance channel. The message only carries a link: everyone opens it with their own rights.
 15. A shared report is kept for **30 days** from the share, in your history as in the channel. If you then delete it, it leaves your history but stays openable by the alliance until the end of those 30 days, and for at least **7 days** after the deletion.
 16. A report an ally shared belongs to its recipient: you can neither delete nor re-share it.
 17. You can also share a galaxy **position** with your alliance (see [The galaxy view](/en/universe/galaxy-view)).
@@ -78,6 +80,8 @@ Settings of the Reports section:
 | Fleet returns | Moon strike return | your choice | your choice |
 | Fleet returns | Return from the bank | your choice | your choice |
 | Fleet returns | Return from the alliance treasury | your choice | your choice |
+| Fleet returns | Return from the Forge | your choice | your choice |
+| Fleet returns | Return from the world boss | your choice | your choice |
 
 ## Common pitfalls
 

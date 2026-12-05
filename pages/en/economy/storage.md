@@ -23,11 +23,11 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 1. Each planet has a **capacity per resource**: metal, crystal, hydrogen.
 2. The **Planetary Base** provides **10,000** capacity for each resource. A **moon**, which has neither a Planetary Base nor storage buildings, also holds 10,000 of each resource.
-3. Each storage building adds its capacity to one resource: **Alloy Depot** (metal), **Crystal Chamber** (crystal), **Hydrogen Tank** (hydrogen). At level N it holds 5,000 × integer part(2.5 × e^(20 × N / 33)), up to level 20.
-4. Production fills storage **up to its capacity, never beyond**. When the stock **reaches** capacity, **production of that resource stops**; it resumes as soon as the stock drops below it.
+3. Each storage building adds its capacity to one resource: **Alloy Depot** (metal), **Crystal Chamber** (crystal), **Hydrogen Tank** (hydrogen). At level N it holds 5,000 × integer part(2.5 × e^(20 × N / 33)), with no maximum level.
+4. Production fills storage **up to its capacity, never beyond**. When the stock **reaches** capacity, **production of that resource stops**; it resumes as soon as the stock drops below it. Some dynasty talents keep part of that production or convert it into another resource (see [Dynasty and talents](/en/dynasty)).
 5. A stock **above** capacity stays fully usable: construction, research, shipyard, transport.
-6. The **Logistics Center** enlarges capacity by **10% per level**, up to +100% at level 10 (see [Planetary Modulator and Logistics Center](/en/economy/terraformer-and-logistics)).
-7. The **Federated warehouses** alliance talent adds **10%** capacity per level (2 levels), and some dynasty talents add more.
+6. The **Logistics Center** enlarges capacity by **10% per level**, with no ceiling (see [Planetary Modulator and Logistics Center](/en/economy/terraformer-and-logistics)).
+7. The **Federated warehouses** alliance talent adds **10%** capacity per level (2 levels); some dynasty talents and Arsenal gear add more.
 8. These bonuses **add up**: they do not multiply each other. They apply to the planet's whole capacity, **the Planetary Base's 10,000 included**.
 
 ## Worked example
@@ -40,7 +40,7 @@ Add a level 3 Logistics Center (+30%) and Federated warehouses level 2 (+20%):
 
 ## Detailed data
 
-Capacity of one storage building at level N, without the Planetary Base or bonuses, and cost to reach that level (metal / crystal):
+Capacity of one storage building at level N, without the Planetary Base or bonuses, and cost to reach that level (metal / crystal), up to level 25; higher levels are in the [appendix: buildings level by level](/en/economy/building-levels):
 
 | Level | Capacity | Alloy Depot (metal) | Crystal Chamber | Hydrogen Tank |
 |---|---|---|---|---|
@@ -64,6 +64,11 @@ Capacity of one storage building at level N, without the Planetary Base or bonus
 | 18 | 683,385,000 | 131,072,000 | 131,072,000 / 65,536,000 | 131,072,000 / 131,072,000 |
 | 19 | 1,252,785,000 | 262,144,000 | 262,144,000 / 131,072,000 | 262,144,000 / 262,144,000 |
 | 20 | 2,296,600,000 | 524,288,000 | 524,288,000 / 262,144,000 | 524,288,000 / 524,288,000 |
+| 21 | 4,210,115,000 | 1,048,576,000 | 1,048,576,000 / 524,288,000 | 1,048,576,000 / 1,048,576,000 |
+| 22 | 7,717,970,000 | 2,097,152,000 | 2,097,152,000 / 1,048,576,000 | 2,097,152,000 / 2,097,152,000 |
+| 23 | 14,148,545,000 | 4,194,304,000 | 4,194,304,000 / 2,097,152,000 | 4,194,304,000 / 4,194,304,000 |
+| 24 | 25,937,050,000 | 8,388,608,000 | 8,388,608,000 / 4,194,304,000 | 8,388,608,000 / 8,388,608,000 |
+| 25 | 47,547,690,000 | 16,777,216,000 | 16,777,216,000 / 8,388,608,000 | 16,777,216,000 / 16,777,216,000 |
 
 ## Common pitfalls
 

@@ -5,7 +5,7 @@ PAGES = [
     ('universes', 'Les univers', 'parties indépendantes, réglages, vitesses, arrivée dans un univers', 'Universes', 'separate games, settings, speeds, joining a universe'),
     ('coordinates', 'Coordonnées', 'galaxie, système, position, carte qui boucle, distances', 'Coordinates', 'galaxy, system, position, wrap-around map, distances'),
     ('galaxy-view', 'La vue galaxie', 'cases inexplorées, badges, espace lointain, Station stellaire', 'The galaxy view', 'unexplored cells, badges, deep space, Stellar Station'),
-    ('planets', 'Planètes : taille, température, type', 'cases, température, bonus de position', 'Planets: size, temperature, type', 'fields, temperature, position bonus'),
+    ('planets', 'Planètes : taille, température, type', 'cases, température, bonus de position, ordre des planètes', 'Planets: size, temperature, type', 'fields, temperature, position bonus, planet order'),
     ('colonization', 'Coloniser', 'Pionnier spatial, Cosmologie Appliquée, planètes abandonnées', 'Colonization', 'Space Pioneer, Astrophysics, abandoned planets'),
     ('abandoning-a-planet', 'Abandonner une colonie', 'conditions, premier choc, dégradation', 'Abandoning a colony', 'conditions, first shock, decay'),
     ('moons', 'Les lunes', 'formation, diamètre, cases, Base lunaire', 'Moons', 'formation, diameter, fields, Lunar base'),

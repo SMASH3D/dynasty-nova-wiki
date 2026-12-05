@@ -18,7 +18,7 @@ def body(lang):
 2. Depuis un rapport, chaque partie du défenseur compte comme **vue** seulement si l'espionnage a atteint son palier. Le simulateur indique ce qu'il a supposé et la date du rapport.
 3. Un rapport qui **n'a pas vu la flotte** est refusé : il n'y a rien à simuler.
 4. Des **défenses non vues** sont supposées **absentes** : le taux de victoire affiché est alors un plancher optimiste. Saisissez une estimation si vous en avez une.
-5. Des **recherches non vues** sont supposées **égales aux vôtres**, sans vos talents.
+5. Des **recherches non vues** sont supposées **égales à celles de votre camp** dans la simulation (vos niveaux, ou ceux que vous avez saisis), sans vos talents.
 6. Modifier une valeur importée fait passer la simulation en **saisie manuelle** : le rapport n'est plus utilisé.
 7. Le défenseur combat **sans talents ni bonus de dynastie** : ils ne sont jamais révélés.
 8. Les missiles du silo ne combattent jamais : ils ne figurent pas dans le simulateur.
@@ -26,7 +26,7 @@ def body(lang):
 ### Votre camp
 9. Votre flotte combat avec vos recherches, votre dynastie et vos talents, comme dans un vrai combat.
 10. Vous pouvez saisir plus de vaisseaux que vous n'en possédez : le simulateur sert aussi à décider quoi construire.
-11. Pour simuler d'autres niveaux de Systèmes Offensifs, Champs de Protection ou Métallurgie Avancée, remplissez les **trois** champs de recherche.
+11. **Un champ de recherche laissé vide vaut votre niveau réel**, jamais zéro, de votre côté comme pour un défenseur saisi à la main. Un champ rempli remplace ce niveau, champ par champ : pour tester un autre niveau de Systèmes Offensifs, il suffit de remplir ce seul champ.
 
 ### Le résultat
 12. Chaque simulation rejoue le combat **{SIM_FRONT_ITER} fois** et donne les **taux de victoire** de l'attaquant et du défenseur et le taux de match nul, le nombre moyen de rounds, les **pertes** et **survivants** moyens, arrondis à l'unité.
@@ -49,6 +49,7 @@ def body(lang):
 - **Un vieux rapport ment** : une planète change vite, refaites un espionnage avant d'engager.
 - **Le défenseur peut être plus fort que prévu** : ses talents ne sont pas simulés.
 - **Les technologies comptent** : si vous connaissez celles de la cible, saisissez-les.
+- **Un champ vide n'est pas un zéro** : pour simuler un défenseur sans recherche, tapez 0 dans chaque champ ; laissé vide, il prend votre propre niveau.
 
 ## Pages liées
 
@@ -69,7 +70,7 @@ def body(lang):
 2. From a report, each part of the defender counts as **seen** only if the espionage reached its tier. The simulator says what it assumed and how old the report is.
 3. A report that **did not see the fleet** is refused: there is nothing to simulate.
 4. **Unseen defenses** are assumed to be **absent**: the victory rate shown is then an optimistic floor. Enter an estimate if you have one.
-5. **Unseen research** is assumed to be **equal to yours**, without your talents.
+5. **Unseen research** is assumed to be **equal to your side's** in the simulation (your levels, or the ones you typed in), without your talents.
 6. Changing an imported value switches the simulation to **manual entry**: the report is no longer used.
 7. The defender fights **without talents or dynasty bonuses**: they are never revealed.
 8. Silo missiles never fight: they do not appear in the simulator.
@@ -77,7 +78,7 @@ def body(lang):
 ### Your side
 9. Your fleet fights with your research, dynasty and talents, as in a real battle.
 10. You can enter more ships than you own: the simulator also helps decide what to build.
-11. To simulate other Weapon Systems, Shielding Technology or Armor Technology levels, fill in **all three** research fields.
+11. **A research field left blank stands for your real level**, never zero, on your side as for a hand-typed defender. A filled-in field replaces that level, field by field: to try another Weapon Systems level, filling in that one field is enough.
 
 ### The result
 12. Each simulation replays the battle **{SIM_FRONT_ITER} times** and gives the attacker's and defender's **victory rates** and the draw rate, the average number of rounds, and the average **losses** and **survivors**, rounded to whole units.
@@ -100,6 +101,7 @@ def body(lang):
 - **An old report lies**: a planet changes fast, spy again before you commit.
 - **The defender may be stronger than expected**: its talents are not simulated.
 - **Technologies matter**: if you know the target's, enter them.
+- **A blank field is not a zero**: to simulate a defender with no research, type 0 in each field; left blank, it takes your own level.
 
 ## Related pages
 

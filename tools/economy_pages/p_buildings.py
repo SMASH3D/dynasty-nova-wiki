@@ -24,7 +24,7 @@ ROLE = {
  'repair_dock': ('Récupère une part des vaisseaux perdus en défense', 'Recovers a share of the ships lost in defense'),
  'terraformer': ('Ajoute des cases à la planète', 'Adds fields to the planet'),
  'missile_silo': ('Stocke les missiles', 'Stores missiles'),
- 'logistics_center': ('Agrandit les entrepôts de 10 % par niveau', 'Enlarges storage by 10% per level'),
+ 'logistics_center': ('Agrandit les entrepôts de 10 % par niveau et ouvre des places de garnison aux alliés', 'Enlarges storage by 10% per level and opens garrison places to allies'),
  'lunar_base': ('Rend la surface de la lune constructible : chaque niveau ouvre 3 cases et en occupe 1', "Makes the moon's surface buildable: each level opens 3 fields and takes 1"),
  'sensor_phalanx': ('Repère les flottes autour d\'une planète', 'Spots fleets around a planet'),
  'jump_gate': ('Saut instantané entre deux lunes', 'Instant jump between two moons'),
@@ -45,8 +45,8 @@ def body(lang):
         if code == 'planetary_base': cost1 = 'donnée à la fondation' if fr else 'given at founding'
         f = '' if fac is None or code=='planetary_base' else (str(fac).replace('.', ',') if fr else str(fac))
         if code == 'repair_dock': f += (' (énergie requise : 2,5)' if fr else ' (required energy: 2.5)')
-        rows.append([img + name, cfr if fr else cen, ROLE[code][0 if fr else 1], cost1, f, (N(mx) if mx else ('aucun' if fr else 'none')), pfr if fr else pen, sc if fr else SCOPE_EN[sc]])
-    hdr = ['Bâtiment','Catégorie','Rôle','Coût du niveau 1 (métal / cristal / hydrogène)','Facteur','Niveau max','Prérequis','Où'] if fr else ['Building','Category','Role','Level 1 cost (metal / crystal / hydrogen)','Factor','Max level','Requirements','Where']
+        rows.append([img + name, cfr if fr else cen, ROLE[code][0 if fr else 1], cost1, f, pfr if fr else pen, sc if fr else SCOPE_EN[sc]])
+    hdr = ['Bâtiment','Catégorie','Rôle','Coût du niveau 1 (métal / cristal / hydrogène)','Facteur','Prérequis','Où'] if fr else ['Building','Category','Role','Level 1 cost (metal / crystal / hydrogen)','Factor','Requirements','Where']
     T = table(hdr, rows)
     pts = (sum(c14)) / 1000
     P = f'{pts:.1f}'.replace('.', ',') if fr else f'{pts:.1f}'
@@ -63,14 +63,14 @@ def body(lang):
 ## Règles
 
 1. Un bâtiment se construit **niveau par niveau**. Le coût du niveau N vaut le coût du niveau 1 × facteur^(N − 1), arrondi à l'inférieur pour chaque ressource (voir [Formules de l'économie](/fr/economy/formulas)).
-2. **Chaque niveau occupe une case** de la planète. Exceptions : la Base planetaire (une case, niveau unique) et la Station de réparation, qui n'en occupe aucune.
+2. **Chaque niveau occupe une case** de la planète. Exceptions : la Base planétaire (une case, niveau unique) et la Station de réparation, qui n'en occupe aucune.
 3. Un ennemi ne peut **jamais détruire vos bâtiments**. Seul leur propriétaire peut les démolir (voir [Démolir un bâtiment](/fr/economy/demolition)) ; seule la destruction d'une lune emporte les bâtiments de cette lune.
 4. Un bâtiment est **payé au lancement** de sa construction, pas à sa mise en file.
 5. **Points** : chaque niveau rapporte 1 point par tranche de 1 000 ressources dépensées (métal, cristal et hydrogène), comptés dans les points d'économie.
-6. Chaque bâtiment a un **niveau maximum**, sauf les bâtiments lunaires, limités par la place sur la lune.
-7. La **Base planetaire** (Base Coloniale sur une colonie) est présente dès la fondation et ne peut pas être démolie.
+6. **Aucun niveau maximal** : depuis le 8 novembre 2026, seul le coût, qui grimpe à chaque niveau, limite la montée d'un bâtiment. Seule exception, la Base planétaire, qui n'a qu'un niveau. Sur une lune, la place disponible limite aussi les constructions.
+7. La **Base planétaire** (Base Coloniale sur une colonie) est présente dès la fondation et ne peut pas être démolie. Elle ne perd pas son niveau quand la planète est abandonnée.
 8. Certains bâtiments demandent une **énergie requise** : la production d'énergie de la planète doit atteindre ce seuil au lancement de la construction, rien n'est consommé.
-9. **Sur une lune** : la Base lunaire, la Phalange de capteur et la Porte de saut, plus la Fabrique d'automates et le Dock orbital, aux mêmes coûts et avec les mêmes prérequis que sur une planète. Une lune démarre avec 1 case ; chaque niveau de Base lunaire en ouvre 3 et en occupe 1, sans dépasser ce que permet le diamètre de la lune.
+9. **Sur une lune** : la Base lunaire, la Phalange de capteurs et la Porte de saut, plus la Fabrique d'automates et le Dock orbital, aux mêmes coûts et avec les mêmes prérequis que sur une planète. Une lune démarre avec 1 case ; chaque niveau de Base lunaire en ouvre 3 et en occupe 1, sans dépasser ce que permet le diamètre de la lune.
 
 ## Exemple chiffré
 
@@ -91,6 +91,7 @@ Le coût du niveau N se calcule avec le facteur : par exemple, le Dock orbital n
 - **Les cases sont limitées** : chaque niveau en occupe une. Pensez au Modulateur planétaire avant de saturer votre planète.
 - **Un ordre en file n'est pas payé** : il ne sera payé qu'au lancement. Si la planète n'a plus les ressources à ce moment-là, l'ordre est abandonné sans frais.
 - **Les facteurs ne sont pas tous égaux** : l'Extracteur cristallin (1,6) et le Réacteur (1,8) renchérissent plus vite que les autres mines.
+- **Sans plafond ne veut pas dire sans limite** : un bâtiment de facteur 2 double de prix à chaque niveau, la Station de réparation quintuple.
 
 ## Pages liées
 
@@ -119,8 +120,8 @@ Le coût du niveau N se calcule avec le facteur : par exemple, le Dock orbital n
 3. An enemy can **never destroy your buildings**. Only their owner can demolish them (see [Demolishing a building](/en/economy/demolition)); only the destruction of a moon takes that moon's buildings with it.
 4. A building is **paid when its construction starts**, not when it is queued.
 5. **Points**: each level earns 1 point per 1,000 resources spent (metal, crystal and hydrogen), counted in economy points.
-6. Each building has a **maximum level**, except the lunar buildings, limited by the room on the moon.
-7. The **Planetary Base** (Colonial Base on a colony) is there from founding and cannot be demolished.
+6. **No maximum level**: since November 8, 2026, only the cost, which climbs at every level, limits how high a building goes. The one exception is the Planetary Base, which has a single level. On a moon, the room available also limits what you build.
+7. The **Planetary Base** (Colonial Base on a colony) is there from founding and cannot be demolished. It keeps its level when the planet is abandoned.
 8. Some buildings need a **required energy**: the planet's energy production must reach that threshold when construction starts; nothing is used up.
 9. **On a moon**: the Lunar base, the Sensor phalanx and the Jump gate, plus the Automaton Factory and the Orbital Dock, at the same costs and with the same requirements as on a planet. A moon starts with 1 field; each Lunar base level opens 3 and takes 1, never beyond what the moon's diameter allows.
 
@@ -143,6 +144,7 @@ Level N cost follows from the factor: for instance, Orbital Dock level 5 costs 4
 - **Fields are limited**: each level takes one. Think of the Planetary Modulator before your planet fills up.
 - **A queued order is not paid**: it is paid when it starts. If the planet no longer has the resources then, the order is dropped at no cost.
 - **Factors are not all equal**: the Crystal Extractor (1.6) and the Reactor (1.8) get pricier faster than the other mines.
+- **No cap does not mean no limit**: a factor 2 building doubles in price at every level, the Repair Station goes up fivefold.
 
 ## Related pages
 
@@ -155,4 +157,5 @@ Level N cost follows from the factor: for instance, Orbital Dock level 5 costs 4
 - [Tech tree](/en/research/tech-tree)
 - [Appendix: buildings level by level](/en/economy/building-levels)
 '''
-for lang in ('fr','en'): write(lang, 'economy/buildings', body(lang))
+DESC = {'fr': 'Tous les bâtiments : rôle, coût, facteur, prérequis.', 'en': 'All buildings: role, cost, factor, requirements.'}
+for lang in ('fr','en'): write(lang, 'economy/buildings', body(lang), description=DESC[lang])

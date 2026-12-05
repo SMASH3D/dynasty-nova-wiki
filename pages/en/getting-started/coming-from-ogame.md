@@ -13,25 +13,20 @@ updated: "2026-11-05T10:48:20.790Z"
 
 # Coming from OGame?
 
-> **In short**: Dynasty Nova builds on the space strategy basics you know, but many rules change: no officers, no dark matter, no alliance combat system, reworked espionage, simpler plunder, more protections and configurable universes. This page lists what stands out.
+> **In short**: Dynasty Nova builds on the space strategy basics you know, but many rules change: no officers, no dark matter, dynasties and classes of the game's own, reworked espionage, simpler plunder, more protections and configurable universes. This page lists what stands out.
 {.is-info}
-
-> Ship names are provisional English translations: the game still shows French names (see the [glossary](/en/getting-started/glossary)).
-{.is-warning}
 
 ## Rules
 
 ### What does not exist
 - **Pay-to-win**: in PvP universes, no purchase gives resources, output or speed-ups. It is a strong choice, the opposite of officers and dark matter.
-- **Grouped attacks (ACS) and allied defense**: no mission carries them, and you cannot station at an ally's.
 - **Officers**: replaced by a single Premium subscription.
 - **Dark matter**: replaced by Stellar Points, which buy no gameplay advantage in PvP universes.
-- **Merchant, marketplace, resource trading**.
-- **Player and alliance classes**.
+- **Paid merchant and player marketplace**: the Stellar Bank trades resources for Credits, which cannot be bought (see [Stellar Bank](/en/economy/stellar-bank)).
+- **OGame-style player and alliance classes**: Dynasty Nova has its own dynasties, classes and talent trees (see below).
 - **Lifeforms, items, boosters, planet relocation**.
 - **Pathfinder, Reaper, Crawler**: the fleet has the 14 classic ships, Battlecruiser and Deathstar included.
 - **Drive switching** with research: every ship keeps its original drive.
-- **Circular map**: distances never wrap around the galaxy edge.
 - **Account deletion for inactivity**: a single threshold, which only lifts beginner protection.
 
 ### What is new
@@ -44,9 +39,11 @@ updated: "2026-11-05T10:48:20.790Z"
 - **Configurable universes**: protection tiers, anti-bashing, debris rates, moon formation, abandonment, queue size, bookmarks.
 - **New player protection**: 7 days on arrival, lost on your first raid, on top of points-based protection.
 - **Repair Station**: recovers a share of the ships destroyed while defending, with no dice roll.
+- **Dynasties, classes and talents**: on arrival in a universe, you choose a dynasty (final) and one of 10 classes; your level and class mastery give talent points (see [Dynasty and talents](/en/dynasty)).
+- **Garrisons and grouped operations**, in universes that open them (closed by default): guard duty at a member of your alliance or of an alliance bound by a pact, calls for help, an attack led by several players that rallies then leaves as a single flight. It is not ACS: no separate fleets joining up on the way.
 - **Voluntary planet abandonment**: the planet stays on the map and decays for 60 days, then disappears.
-- **Richer alliances**: level and experience, 14 talents, shared treasury, alliance missions, pacts, wars declared by vote, automatic succession of an absent founder.
-- **A 102-quest campaign** in 7 grades.
+- **Richer alliances**: level and experience, doctrine tree, shared treasury, alliance missions, pacts, wars declared by vote, automatic succession of an absent founder.
+- **A 90-quest campaign** in 7 grades.
 - **Built-in chat** with three channels (general, alliance, private), annotated bookmarks.
 - **Maintenance = truce**: attacks, espionage and missiles suspended everywhere.
 - **Replayable battles**: every battle is deterministic and can be replayed identically.
@@ -60,10 +57,11 @@ updated: "2026-11-05T10:48:20.790Z"
 - **Build queues**: four queues (buildings, research, ships, defenses) of 2 orders, 5 with Premium. An order is paid only when it starts, and dropped at no cost if the planet cannot pay.
 - **Beginner protection**: configurable, symmetric point tiers (the stronger player is protected too), lifted after an inactivity period set per universe (7 days on Redline).
 - **Espionage**: detail level = Espionage Technology gap + a probe bonus capped at +5, with no squaring. Counter-espionage is a single roll (5 to 25%) for the whole wave, whatever the number of probes.
-- **Sensor phalanx**: 5,000 hydrogen per scan, unchanged range.
+- **Sensor phalanx**: 5,000 hydrogen per scan. The range is scaled to the galaxy's size: each level covers roughly the same share of a galaxy as in OGame with 499 systems (see [Sensor phalanx](/en/espionage/sensor-phalanx)).
 - **Solar satellite** (Solar Collector): output tied to maximum temperature; the solar plant gets a bonus tied to current temperature.
 - **Galaxy size**: the number of systems per galaxy depends on the universe (99 on Redline, against a fixed 499 in OGame).
 - **Position bonus**: colonies only (crystal at positions 1 to 3, metal at positions 6 to 10), never on the mother planet.
+- **Wrapping map**: galaxies and systems wrap around (on Redline, from galaxy 9 to galaxy 1 the gap is 1; from system 99 to system 1 too). Positions do not wrap.
 - **Living temperature**: it swings every month between the planet's minimum and maximum.
 - **Expeditions**: no dark matter or merchant; pirates and aliens fought by the real combat engine; cap set by the universe's best player; areas that wear out; each hour on site beyond the first adds 15% to the find.
 - **Moon formation**: chance and threshold configurable per universe.

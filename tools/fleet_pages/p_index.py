@@ -11,7 +11,7 @@ FR = '''# Flotte
 - [Tirs rapides](/fr/fleet/rapid-fire) : qui tire plusieurs fois sur quoi, et comment.
 - [Dock orbital (chantier)](/fr/fleet/orbital-dock) : files, paiement, livraison et durées de construction.
 - [Déplacements](/fr/fleet/movement) : emplacements de flotte, distance, durée, hydrogène, rappel.
-- [Les missions](/fr/fleet/missions) : les dix missions et leurs règles.
+- [Les missions](/fr/fleet/missions) : les douze missions et leurs règles.
 - [Expéditions](/fr/fleet/expeditions) : l'espace lointain, ses conditions et ses résultats.
 - [Porte de saut](/fr/fleet/jump-gate) : sauts instantanés entre vos lunes.
 '''
@@ -25,7 +25,7 @@ EN = '''# Fleet
 - [Rapid fire](/en/fleet/rapid-fire): who fires several times at what, and how.
 - [Orbital Dock (shipyard)](/en/fleet/orbital-dock): queues, payment, delivery and build times.
 - [Fleet movement](/en/fleet/movement): fleet slots, distance, duration, hydrogen, recall.
-- [Missions](/en/fleet/missions): the ten missions and their rules.
+- [Missions](/en/fleet/missions): the twelve missions and their rules.
 - [Expeditions](/en/fleet/expeditions): deep space, its conditions and outcomes.
 - [Jump gate](/en/fleet/jump-gate): instant jumps between your moons.
 '''

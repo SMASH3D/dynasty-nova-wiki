@@ -15,7 +15,7 @@ updated: "2026-10-15T18:52:36.126Z"
 
 **How battles work and what follows.**
 
-A fleet on an Attack mission fights whatever defends the target planet or moon: ships in orbit and defenses. The battle lasts at most 6 rounds, then come the loot, the debris, the moon chance and the repairs.
+A fleet on an Attack mission fights whatever defends the target planet or moon: ships in orbit and defenses, plus any allied garrisons standing guard there. The battle lasts at most 6 rounds, then come the loot, the debris, the moon chance and the repairs.
 
 ```mermaid
 graph TB

@@ -71,14 +71,14 @@ Full branch: mines **+25%**, buildings **+25%**, ships and defences **+10%**, Pl
 | 2 | **Cartographers** | 5 ranks | Your expeditions spend 25% less time exploring: the exploration time you choose is shortened by as much. | 5 × 5% |
 | 3 | **A · Ark** | choice | Your colony ships cost 25% less and build 50% faster; your colonisations fly 25% faster. | |
 |  | **B · Young Worlds** |  | A founded colony stays young 3 days longer. | |
-| 4 | **Derelict Raiders** | 5 ranks | Against an inactive player, a ruined world or a masterless empire, you plunder 10 pts more resources. | 5 × 2 pts |
+| 4 | **Derelict Raiders** | 5 ranks | Against an inactive player, a ruined world or a masterless base, you plunder 10 pts more resources. | 5 × 2 pts |
 | 5 | **Surveyors** | key | Each of your planets gains 2 buildable fields. |  |
 | 6 | **A · Expeditions** | choice | Your expeditions bring back 20% more. | |
 |  | **B · Astrometry** |  | Your espionage and astrophysics research progresses 15% faster. | |
 | 7 | **Pioneer Outposts** | 5 ranks | While a colony is young, it builds 20% faster and its mines produce 25% more, and it stays young 5 days longer. | 5 × 4% |
 | 8 | **A · Stolen Archives** | choice | Each profitable plunder of an abandoned target advances your current research by 1% of its remaining time (10 times a day). | |
 |  | **B · Prospector's Nose** |  | 33% of your expeditions that find nothing bring back resources instead. | |
-| 9 | **Organised Plunder** | 5 ranks | Against an inactive player, a ruined world or a masterless empire, you plunder 10 pts more resources. | 5 × 2 pts |
+| 9 | **Organised Plunder** | 5 ranks | Against an inactive player, a ruined world or a masterless base, you plunder 10 pts more resources. | 5 × 2 pts |
 | 10 | **Second Innovation Center** | ultimate | Second Innovation Center: you can run two studies at once; the second progresses at 50% of the normal speed. |  |
 
 - **Method** and **Astrometry** share the same 25% cap: with Method full, Tactical Intelligence and Applied Cosmology go 25% faster, not 30%.
@@ -87,8 +87,8 @@ Full branch: mines **+25%**, buildings **+25%**, ships and defences **+10%**, Pl
 - A colony is **young** for 7 days after being founded by a Space Pioneer (never the home planet, a moon or a conquered world). Only **Pioneer Outposts** uses that state: **Young Worlds** only works with it. With both: 15 days of youth.
 - An **abandoned target** is a ruined world, an opponent controlled by the game, or a player inactive in the universe. The base plunder rate is 50%; Derelict Raiders and Organised Plunder add points to that rate.
 - **Stolen Archives** only counts plunders that bring back at least one hour of your home planet's production (the three resources added together). It advances the current study (the first one if two are running), never to completion; the 10 charges are counted over 24 hours from the first one.
-- **Prospector's Nose**: 33% of the chance of finding nothing moves to resources. On a deep-space cell never explored before, "nothing" goes from 33% to 22.11%, "resources" from 33% to 43.89%.
-- **Second Innovation Center**: the second study must differ from the first and only starts while a study is already running. At half speed, a 4 h study takes 8 h.
+- **Prospector's Nose**: 33% of the chance of finding nothing moves to resources. On a deep-space cell never explored before, "nothing" goes from 26% to 17.42%, "resources" from 40% to 48.58%.
+- **Second Innovation Center**: the second study must differ from the first, and only starts while a study is already running and nothing waits in the queue. It keeps half speed to the end: a 4 h study takes 8 h. When the full-speed study ends, the next one takes its place, at full speed. The second centre's study holds no place in the research queue, and the Research page shows how long a study started in the second centre would take. The Empire view calls it "Second laboratory". The Theorist can raise it to 80% ([Twin Innovation Center](/en/dynasty/classes/theorist)).
 
 Full branch: research **+15%** and a second study, expedition stays **25%** shorter, plunder of abandoned targets **70%**, **+2 fields**, young colonies faster and young for up to **12 days** (**15** with Young Worlds).
 

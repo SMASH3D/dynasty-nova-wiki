@@ -26,37 +26,59 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 ## Rules
 
 1. The Station steps in after **any battle in which your planet defends and loses ships**, whether you win or lose the battle.
-2. It recovers part of the destroyed ships: **share = level coefficient × (1 − debris rate)**. The coefficient goes from 45% at level 1 to 54% at level 10; some talents raise it.
+2. It recovers part of the destroyed ships: **share = level coefficient × (1 − debris rate)**. The coefficient goes from 45% at level 1 to 57% from level 18; it no longer rises past level 20. Some talents raise it.
 3. The share applies **to each ship type separately**, rounded down: a few losses may recover nothing.
 4. **There is no roll**: the share is fixed.
-5. **Time**: the Station repairs **10 structure points per second per level**, multiplied by the universe's shipyard speed. The time is between **30 minutes and 12 hours**. All ships from one battle come back together.
-6. During the repair, the ships are **off the planet**: they do not defend, cannot be destroyed or plundered, and count neither in your fleets nor in your points. They come back intact.
-7. A repair **cannot be cancelled**.
-8. Recovered ships appear in the battle report's **losses**, with a note.
-9. The Station **takes no field** and uses no energy while running; energy is only a threshold to build it.
-10. **Defenses** are not concerned: they have their own rebuild (see [Defense rebuild](/en/combat/defense-rebuild)).
+5. **Time**: the Station repairs **10 structure points per second per level**, doubled at each **Molecular Assembler** level and multiplied by the universe's shipyard speed. The time is between **30 minutes and 12 hours**. Some talents speed repairs up and lower the minimum time. All ships from one battle come back together.
+6. During the repair, the ships are **off the planet**: they do not defend, cannot be destroyed or plundered, and do not count in your fleets. They **still count in your points**, since you never lost them. They come back intact.
+7. A repair **cannot be cancelled**. You can, however, **give up** all or part of the ships under repair, from the planet's Fleet page ("Repairs in progress"): they are lost for good, with no resources back and no debris field, and your points drop accordingly.
+8. While one of your Stations is repairing ships, you cannot go into [vacation mode](/en/players/vacation-mode): wait for the repair to end or give the ships up.
+9. Demolishing the Station does not stop a repair in progress.
+10. Recovered ships appear in the battle report's **losses**, with a note.
+11. The Station **takes no field** and uses no energy while running; energy is only a threshold to build it.
+12. **Defenses** are not concerned: they have their own rebuild (see [Defense rebuild](/en/combat/defense-rebuild)).
 
 ## Worked example
 
 You lose **100 Interceptors** in defense, with a Repair Station level 4, on Redline:
 - Recovered share: 50% × (1 − 30%) = **35%**, so **35 Interceptors**.
 - Structure to repair: 35 × 4,000 = 140,000. Speed: 10 × 4 = 40 per second, so 3,500 seconds: about **58 minutes**.
+- With a Molecular Assembler level 1, the speed doubles (80 per second): 1,750 seconds, raised to the **30-minute** minimum (1,800 seconds).
 - Had you lost only 2 Interceptors: 35% of 2 = 0.7, rounded to **0**: nothing is recovered.
 
 ## Detailed data
 
-| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Coefficient | 45% | 48% | 49% | 50% | 51% | 52% | 53% | 53% | 54% | 54% |
-| Recovered share (debris 30%) | 31.5% | 33.6% | 34.3% | 35% | 35.7% | 36.4% | 37.1% | 37.1% | 37.8% | 37.8% |
+| Level | Coefficient | Recovered share (debris 30%) |
+|---|---|---|
+| 1 | 45% | 31.5% |
+| 2 | 48% | 33.6% |
+| 3 | 49% | 34.3% |
+| 4 | 50% | 35% |
+| 5 | 51% | 35.7% |
+| 6 | 52% | 36.4% |
+| 7 | 53% | 37.1% |
+| 8 | 53% | 37.1% |
+| 9 | 54% | 37.8% |
+| 10 | 54% | 37.8% |
+| 11 | 55% | 38.5% |
+| 12 | 55% | 38.5% |
+| 13 | 55% | 38.5% |
+| 14 | 56% | 39.2% |
+| 15 | 56% | 39.2% |
+| 16 | 56% | 39.2% |
+| 17 | 56% | 39.2% |
+| 18 | 57% | 39.9% |
+| 19 | 57% | 39.9% |
+| 20 | 57% | 39.9% |
 
-Requirement: Orbital Dock 2. Level 1 cost: 200 metal, 50 hydrogen, 50 required energy; the cost is multiplied by 5 at each level, the required energy by 2.5.
+Past level 20, the coefficient stays at 57%. Requirement: Orbital Dock 2. Level 1 cost: 200 metal, 50 hydrogen, 50 required energy; the cost is multiplied by 5 at each level, the required energy by 2.5. No maximum level.
 
 ## Common pitfalls
 
 - **Small losses recover nothing**: rounding is done per ship type.
 - **Ships under repair do not defend you**: a new attack meanwhile finds an emptier orbit.
-- **The cost climbs very fast**: ×5 per level.
+- **A repair blocks vacation mode**: giving the ships up is the only way to leave before it ends.
+- **The cost climbs very fast**: ×5 per level, for a coefficient that gains only a few points.
 
 ## Related pages
 
@@ -64,3 +86,4 @@ Requirement: Orbital Dock 2. Level 1 cost: 200 metal, 50 hydrogen, 50 required e
 - [Reading a battle report](/en/combat/battle-report)
 - [Debris fields](/en/combat/debris)
 - [Defense rebuild](/en/combat/defense-rebuild)
+- [Vacation mode](/en/players/vacation-mode)

@@ -22,7 +22,7 @@ def body(lang):
             ['Vitesse de chantier (vaisseaux, défenses, réparations)', f"×{D['speeds']}", f"×{R['speeds']}"],
             ['Vitesse des flottes (durée des vols)', f"×{D['speeds']}", f"×{R['speeds']}"],
             ['Ressources de départ', 'fixées à la création', f"{N(R['start'][0])} métal, {N(R['start'][1])} cristal"],
-            ["Limite d'attaques", f"{D['bashing'][0]} par {D['bashing'][1]} h", f"{R['bashing'][0]} par {R['bashing'][1]} h"],
+            ["Limite d'attaques", f"{D['bashing'][0]} par {D['bashing'][1]} h, doublée entre alliances en guerre", f"{R['bashing'][0]} par {R['bashing'][1]} h, doublée entre alliances en guerre"],
             ['Protection des débutants', tiers(D['beginner_tiers']), tiers(R['beginner_tiers'])],
             ['Inactivité levant la protection', f"{D['beginner_inactivity_days']} jours", f"{R['beginner_inactivity_days']} jours"],
             ['Débris', f"vaisseaux {P(D['debris'][0])}, défenses {P(D['debris'][1])}", f"vaisseaux {P(R['debris'][0])}, défenses {P(R['debris'][1])}"],
@@ -31,6 +31,7 @@ def body(lang):
             ['Files de construction', f"{D['queue'][0]} ordres, {D['queue'][1]} en Premium", f"{R['queue'][0]} ordres, {R['queue'][1]} en Premium"],
             ['Favoris', f"{D['bookmarks'][0]}, {D['bookmarks'][1]} en Premium", f"{R['bookmarks'][0]}, {R['bookmarks'][1]} en Premium"],
             ['Expéditions', 'ouvertes', 'ouvertes'],
+            ['Courant porteur (rattrapage des derniers arrivés)', f"coupé ; une fois activé, {P(UPDRAFT_MAX)} au plus", 'non relevé'],
         ]
         return f'''# Les univers
 
@@ -56,10 +57,11 @@ def body(lang):
 8. Le **nombre maximum de joueurs** est affiché sur la fiche de l'univers. Seul un univers privé refuse les inscriptions au-delà.
 9. Le **type** d'univers (andromeda, orion, quantum, vega) et sa variante visuelle sont tirés au hasard à sa création. Ils ne changent que l'apparence de la carte.
 10. Redline est un univers **JcJ** : les Points stellaires n'y achètent que des objets cosmétiques, jamais un avantage de jeu.
-11. Certaines fonctions s'ouvrent univers par univers : les **expéditions** (ouvertes par défaut), les **missions d'alliance** (fermées par défaut, ouvertes sur Redline) et les **événements cosmiques** (météorites, pluies de comètes, impacts géants), fermés par défaut.
+11. Certaines fonctions s'ouvrent univers par univers : les **expéditions** (ouvertes par défaut), les **missions d'alliance** (fermées par défaut, ouvertes sur Redline) et les **événements cosmiques** (météorites, pluies de comètes, impacts géants), fermés par défaut. D'autres fonctions restent fermées tant que l'équipe ne les a pas ouvertes dans l'univers : garnisons et opérations groupées, trophées, hauts faits, combats de boss, notifications web, musique et effets sonores.
+12. Le **Courant porteur**, coupé par défaut, aide les derniers arrivés : un bonus de production des mines et de vitesse de construction et de recherche, d'autant plus fort que vos points d'économie et de recherche sont loin de la médiane des joueurs installés, et qui s'éteint en l'atteignant. Il s'ajoute aux bonus des talents sans compter dans leurs plafonds. Son plus fort bonus est un réglage de l'univers ({P(UPDRAFT_MAX)} par défaut). Le jeu affiche votre taux et sa baisse à venir.
 
 ### Univers privés
-12. Vous pouvez créer votre propre **univers privé**, avec ses joueurs, ses vitesses et ses règles : il a une date de fin, et un changement de règles y est annoncé 24 heures à l'avance (voir [Univers privés](/fr/misc/private-universes)). Les univers officiels n'ont pas de date de fin.
+13. Vous pouvez créer votre propre **univers privé**, avec ses joueurs, ses vitesses et ses règles : il a une date de fin, et un changement de règles y est annoncé 24 heures à l'avance (voir [Univers privés](/fr/misc/private-universes)). Les univers officiels n'ont pas de date de fin.
 
 ## Exemple chiffré
 
@@ -98,7 +100,7 @@ Un bâtiment demande 2 heures de construction sur Redline, où toutes les vitess
         ['Shipyard speed (ships, defenses, repairs)', f"×{D['speeds']}", f"×{R['speeds']}"],
         ['Fleet speed (flight time)', f"×{D['speeds']}", f"×{R['speeds']}"],
         ['Starting resources', 'set at creation', f"{N(R['start'][0])} metal, {N(R['start'][1])} crystal"],
-        ['Attack limit', f"{D['bashing'][0]} per {D['bashing'][1]} h", f"{R['bashing'][0]} per {R['bashing'][1]} h"],
+        ['Attack limit', f"{D['bashing'][0]} per {D['bashing'][1]} h, doubled between alliances at war", f"{R['bashing'][0]} per {R['bashing'][1]} h, doubled between alliances at war"],
         ['Beginner protection', tiers_en(D['beginner_tiers']), tiers_en(R['beginner_tiers'])],
         ['Inactivity that lifts protection', f"{D['beginner_inactivity_days']} days", f"{R['beginner_inactivity_days']} days"],
         ['Debris', f"ships {P(D['debris'][0])}, defenses {P(D['debris'][1])}", f"ships {P(R['debris'][0])}, defenses {P(R['debris'][1])}"],
@@ -107,6 +109,7 @@ Un bâtiment demande 2 heures de construction sur Redline, où toutes les vitess
         ['Build queues', f"{D['queue'][0]} orders, {D['queue'][1]} with Premium", f"{R['queue'][0]} orders, {R['queue'][1]} with Premium"],
         ['Bookmarks', f"{D['bookmarks'][0]}, {D['bookmarks'][1]} with Premium", f"{R['bookmarks'][0]}, {R['bookmarks'][1]} with Premium"],
         ['Expeditions', 'open', 'open'],
+        ['Updraft (catch-up for late joiners)', f"off; once switched on, {P(UPDRAFT_MAX)} at most", 'not recorded'],
     ]
     return f'''# Universes
 
@@ -132,10 +135,11 @@ Un bâtiment demande 2 heures de construction sur Redline, où toutes les vitess
 8. The **maximum number of players** is shown on the universe card. Only a private universe turns sign-ups away beyond it.
 9. The universe **type** (andromeda, orion, quantum, vega) and its visual variant are drawn at random when it is created. They only change how the map looks.
 10. Redline is a **PvP** universe: Stellar Points only buy cosmetic items there, never a gameplay advantage.
-11. Some features are opened universe by universe: **expeditions** (open by default), **alliance missions** (closed by default, open on Redline) and **cosmic events** (meteorites, comet showers, giant impacts), closed by default.
+11. Some features are opened universe by universe: **expeditions** (open by default), **alliance missions** (closed by default, open on Redline) and **cosmic events** (meteorites, comet showers, giant impacts), closed by default. Other features stay closed until the team opens them in the universe: garrisons and grouped operations, trophies, achievements, boss fights, web notifications, music and sound effects.
+12. The **Updraft**, off by default, helps late joiners: a bonus to mine output and to building and research speed, the stronger the further your economy and research points stand below the median of settled players, fading out as you reach it. It adds to talent bonuses without counting towards their caps. Its strongest bonus is a universe setting ({P(UPDRAFT_MAX)} by default). The game shows your rate and its coming decrease.
 
 ### Private universes
-12. You can create your own **private universe**, with its players, speeds and rules: it has an end date, and a rule change there is announced 24 hours ahead (see [Private universes](/en/misc/private-universes)). Official universes have no end date.
+13. You can create your own **private universe**, with its players, speeds and rules: it has an end date, and a rule change there is announced 24 hours ahead (see [Private universes](/en/misc/private-universes)). Official universes have no end date.
 
 ## Worked example
 

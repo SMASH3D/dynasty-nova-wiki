@@ -32,7 +32,7 @@ FR = {
 - 1 000 d'énergie inutilisée donnent **250 hydrogène par heure** avec [[energist_overdrive_5]], **333** avec [[energist_overdrive_6:1]], à condition que le Condensateur d'hydrogène de la base produise au moins 84 (ou 111) hydrogène par heure : l'électrolyse ne dépasse jamais 3 fois sa production.""",
     'branch_notes': {
         'overdrive': """- **[[energist_overdrive_1]]** : seule une mine réglée à 100 % peut passer en surrégime ; baisser son taux l'arrête. Le surcoût d'énergie s'applique sur la consommation déjà réduite par [[energist_overdrive_7]].
-- **[[energist_overdrive_5]]** : l'énergie restée inutilisée une fois tout servi, surrégime compris. Par heure, l'électrolyse ne donne jamais plus de 3 fois ce que produit le Condensateur d'hydrogène de la base : pas de Condensateur, pas d'hydrogène. Elle s'arrête tant que la réserve de [[energist_continuity_6:1]] se remplit.
+- **[[energist_overdrive_5]]** : l'énergie restée inutilisée une fois tout servi, surrégime compris. Par heure, l'électrolyse ne donne jamais plus de 3 fois ce que produit le Condensateur d'hydrogène de la base : pas de Condensateur, pas d'hydrogène. Elle s'arrête tant que la réserve des [[energist_continuity_6:1]] se remplit.
 - **[[energist_overdrive_6:2]]** se choisit base par base ; il exclut [[energist_overdrive_6:1]], donc il faut 4 d'énergie pour 3 métal ou 2 cristal. Le plafond est alors 3 fois la production de l'Excavateur minéral ou de l'Extracteur cristallin de la base.
 - **[[energist_overdrive_8]]** : si le surrégime devait faire passer la base en déficit, tout le surrégime de la base ([[energist_overdrive_9]] compris) recule de la même part, juste assez pour garder l'énergie à l'équilibre ; il revient seul quand l'énergie le permet.
 - **[[energist_overdrive_9]]** : la mine désignée doit être en surrégime. Chaque point au-delà du taux de surrégime coûte 4 % d'énergie (20 % par tranche de 5 points), ajoutés au surcoût du surrégime : 36 % depuis 131 %, 84 % depuis 119 %.""",
@@ -43,7 +43,7 @@ FR = {
 - **[[energist_plants_6:2]]** s'applique en plus du plafond de 5 % des réductions de coût.
 - **[[energist_plants_8]]** : les Collecteurs bâtis sur leur propre file ne puisent pas dans l'avance du Dock orbital d'un Bâtisseur.
 - **[[energist_plants_9]]** : vous désignez la base, et pouvez en changer.""",
-        'continuity': """- **[[energist_continuity_1]]** : le niveau qui s'achève produit aussitôt ; seule sa consommation attend, celle du niveau précédent restant en vigueur pendant le délai.
+        'continuity': """- **[[energist_continuity_1]]** : le niveau qui s'achève produit aussitôt ; seule sa consommation attend, celle du niveau précédent restant en vigueur pendant le délai. Chaque niveau a son propre délai : une mine montée du niveau 10 au 13 en une heure consomme comme au niveau 10, puis monte d'un cran à la fin du délai de chaque niveau, dans l'ordre où ils se sont achevés. Un niveau perdu (démolition, abandon) emporte son délai avec lui.
 - **[[energist_continuity_3:2]]** : sur une colonie fondée par un Pionnier spatial depuis moins de 30 jours, pas sur la planète mère.
 - **[[energist_continuity_5]]** : la mine désignée tourne à plein tant que la production d'énergie couvre **sa** consommation ; les autres se partagent le reste, avec leur délestage.
 - **[[energist_continuity_6:1]]** : la base garde au plus 12 heures de son surplus du moment. En déficit, la réserve couvre tout le manque, les mines tournant à plein, jusqu'à épuisement.
@@ -61,7 +61,7 @@ Avant la rangée 7 de la branche principale, placez au moins 2 points dans la se
     'pitfalls': [
         "**Le surrégime se paie toujours en énergie** : sans surplus, il fait passer la base en déficit et freine les trois mines. [[energist_overdrive_8]] le fait reculer à temps.",
         "**Une mine en surrégime doit rester à 100 %** : baisser son taux arrête le surrégime.",
-        "**L'électrolyse ne crée rien à partir d'une énergie déjà utilisée**, ni sans Condensateur d'hydrogène sur la base, ni tant que la réserve de [[energist_continuity_6:1]] se remplit.",
+        "**L'électrolyse ne crée rien à partir d'une énergie déjà utilisée**, ni sans Condensateur d'hydrogène sur la base, ni tant que la réserve des [[energist_continuity_6:1]] se remplit.",
         "**Le délestage est borné** : en déficit profond, il ne rend que 15 points de rendement (30 avec [[energist_continuity_7]]).",
         "**Aucun talent de Continuité ne produit de minerai** : la branche retire le frein qui empêche de monter une mine avant sa centrale.",
         "**La rangée 3 des Centrales décide de votre énergie** : les Capteurs photovoltaïques ne brûlent rien mais dépendent de la température, et [[energist_plants_4]] ne sert à rien sur une planète froide ; le Réacteur brûle de l'hydrogène mais monte avec la Science Énergétique.",
@@ -117,7 +117,7 @@ EN = {
 - **[[energist_plants_6:2]]** applies on top of the 5% cap on cost reductions.
 - **[[energist_plants_8]]**: Collectors built on their own lane do not draw on a Builder's Orbital Dock head start.
 - **[[energist_plants_9]]**: you designate the base, and can change it.""",
-        'continuity': """- **[[energist_continuity_1]]**: the completed level produces at once; only its draw waits, the previous level's draw staying in force during the delay.
+        'continuity': """- **[[energist_continuity_1]]**: the completed level produces at once; only its draw waits, the previous level's draw staying in force during the delay. Every level has its own delay: a mine raised from level 10 to 13 within the hour draws as level 10, then steps up once as each level's delay runs out, in the order they were completed. A level lost (demolition, abandonment) takes its delay with it.
 - **[[energist_continuity_3:2]]**: on a colony founded by a Space Pioneer less than 30 days ago, not on the home planet.
 - **[[energist_continuity_5]]**: the designated mine runs full as long as energy production covers **its** draw; the others share the rest, with their load shedding.
 - **[[energist_continuity_6:1]]**: the base stores at most 12 hours of its current surplus. In deficit, the reserve covers the whole shortfall, the mines running full, until it runs out.

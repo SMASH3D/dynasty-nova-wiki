@@ -13,14 +13,16 @@ updated: "2026-10-02T16:38:54.927Z"
 
 # Referral
 
-> **In short**: invite players with your referral link. When a referee reaches 100 points in a universe, you receive 30 Stellar Points.
+> **In short**: invite players with your referral link or code. When a referee reaches 100 points in a universe, you receive 30 Stellar Points.
 {.is-info}
 
 ## Rules
 
-1. Every player has a **referral link** on the Referral page.
-2. When a referee reaches **100 points** in a universe, you receive **30 Stellar Points**.
-3. **Multi-accounting is forbidden**: referring yourself with a second account is not allowed.
+1. Every player has a **referral link** and a **referral code** on the Referral page. Your friend creates their account with either.
+2. When a referee reaches **100 points** in a universe, you receive **30 Stellar Points**, once per referee.
+3. **No cap**: each qualified referee earns you their reward. The referee gets nothing.
+4. The Referral page tracks each referee's progress towards 100 points.
+5. **Multi-accounting is forbidden**: referring yourself with a second account is not allowed.
 
 ## Worked example
 

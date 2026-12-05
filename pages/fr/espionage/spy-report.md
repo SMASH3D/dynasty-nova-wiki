@@ -32,7 +32,7 @@ updated: "2026-10-15T18:54:23.630Z"
 
 5. Chaque section s'ouvre à son palier de **niveau effectif** (voir [Espionner](/fr/espionage/spying)) :
    - **Ressources** dès 1 : métal, cristal et hydrogène sur place à l'arrivée des sondes, production comprise jusqu'à cet instant (dans la limite des entrepôts) ;
-   - **Flotte** dès 3 : les vaisseaux stationnés sur le corps espionné ;
+   - **Flotte** dès 3 : les vaisseaux stationnés sur le corps espionné, puis un bloc « Garnison de … » par allié qui y monte la garde, avec son pseudo et ses vaisseaux : ils combattront aux côtés du propriétaire ;
    - **Défenses** et **Missiles** dès 5 : les missiles sont listés à part, car ils ne combattent pas ;
    - **Bâtiments** dès 7 : le niveau de chaque bâtiment ;
    - **Recherches** dès 9 : le niveau de chaque recherche du joueur.
@@ -67,6 +67,7 @@ Vous envoyez **2 Éclaireurs**. Le rapport montre les ressources et la flotte, m
 - **Le rapport vieillit** : la cible produit, construit et déplace sa flotte. Espionnez juste avant d'attaquer.
 - **Un rapport vide peut signifier des vacances** : vérifiez le statut dans la vue galaxie.
 - **Planète et lune sont deux cibles** : la flotte stationnée sur la lune n'apparaît pas dans le rapport de la planète, et l'inverse.
+- **Comptez les garnisons** : la flotte d'un allié en garnison se défend avec la cible. Elle n'apparaît qu'à partir du palier Flotte, comme celle du propriétaire.
 
 ## Pages liées
 

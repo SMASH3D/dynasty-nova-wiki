@@ -49,6 +49,20 @@ updated: "2026-11-05T12:59:35.804Z"
 - **5 novembre 2026** : [expéditions](/fr/fleet/expeditions) : chaque heure de maintien au-delà de la première ajoute 15 % à la trouvaille ; une zone s'use dès 20 expéditions en 24 h et s'épuise dès 40 ; points d'expédition calculés sur le coût des coques ; chances de chaque résultat publiées.
 - **15 novembre 2026** : renommages repris du jeu : les missiles « Intercepteurs » deviennent les [Contre-ogives](/fr/defense/missiles) (le vaisseau Intercepteur garde son nom), le talent du Vétéran devient « Contre-ogives récupérées » ; « Base planétaire » prend son accent ; « Phalange de capteurs » passe au pluriel.
 
+## Décembre 2026
+
+Le **5 décembre 2026**, tout le wiki a été revu d'après le code du jeu :
+
+- **Économie** : plus aucun bâtiment n'a de niveau maximal, sauf la Base planétaire ; l'[annexe des niveaux](/fr/economy/building-levels) est prolongée. Une seule file de recherche pour toutes vos planètes ; une commande de vaisseaux ou de défenses n'a plus besoin du stock entier. [Station de réparation](/fr/economy/repair-station) : coefficients jusqu'au niveau 20, vitesse doublée par l'Assembleur moléculaire, vaisseaux en réparation comptés dans vos points. Centre logistique : places de garnison.
+- **Recherche** : plus de niveau maximum sauf la Diplomatie Stellaire (8) ; second centre d'innovation précisé ; le Récupérateur passe au Moteur Magnétique au niveau 17 ; onglet Technologies de la vue Empire.
+- **Flotte** : aucun départ d'une base sans Dock orbital ; rappel après un changement de vitesse et heure de retour ; missions Garnison et Opération groupée ; [expéditions](/fr/fleet/expeditions) : bonus de maintien précisé, effet de l'usure, ampleur des rencontres, ressource trouvée, force des pirates et des Inconnus.
+- **Combat et défense** : combats à plusieurs joueurs (garnisons, opérations groupées) ; vitrine publique avec le champ de débris ; butin des opérations ; destruction de lune comptée comme un raid ; champs vides du simulateur ; Arsenal balistique sans niveau maximal.
+- **Espionnage et univers** : portée de la [Phalange de capteurs](/fr/espionage/sensor-phalanx) selon la taille de la galaxie ; garnisons dans les rapports d'espionnage ; jumelles réglables ; Dock orbital requis pour faire partir une flotte d'une colonie ou d'une lune ; Base Coloniale conservée à l'abandon ; ordre des planètes ; Courant porteur.
+- **Alliances** : dissolution différée de 24 h, promotion automatique des recrues, profil public ; aide ouverte 72 h ; [missions d'alliance](/fr/players/alliance-missions) : plafond sur 7 jours de 120 h ou une semaine de revenu, parts livrées en 1 h, deux nouvelles missions, 21 talents de doctrine.
+- **Joueurs** : [pactes et guerres](/fr/players/pacts-and-wars) réécrits (buts de guerre, mise, traités, caution, casier, chronique galactique, dividendes de paix) ; [limite d'attaques](/fr/players/attack-limit) doublée en guerre et budget d'alliance des opérations ; modifier et supprimer ses messages ; classement des hauts faits ; comptes jamais confirmés effacés à 30 jours.
+- **Dynastie et talents** : Coup de maître à 3 % ; Première coulée limitée par les entrepôts ; changement de classe offert après un rééquilibrage ; Banc d'essai et prototype d'étude côte à côte ; talents en opération groupée ; chances de Flair de prospecteur recalculées.
+- **Bien démarrer et divers** : [didacticiel](/fr/getting-started/tutorial-quests) à 90 quêtes avec les récompenses de chaque grade ; [glossaire](/fr/getting-started/glossary) avec les vaisseaux traduits et les nouveaux termes ; carte qui boucle sur les galaxies et les systèmes ; nouveaux prix des packs de Points stellaires et point du jour ; prix et durée fixe des univers privés.
+
 ## Pages liées
 
 - [FAQ](/fr/getting-started/faq)

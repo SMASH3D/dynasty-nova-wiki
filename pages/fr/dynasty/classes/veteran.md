@@ -217,9 +217,9 @@ graph TB
 
 | Rangée | Nœud | Type | Effet (nœud plein) | Par rang |
 |---|---|---|---|---|
-| 1 | **Fosses profondes** | clé | Votre silo à missiles stocke 5 % de missiles en plus. |  |
+| 1 | **Fosses profondes** | clé | Votre Arsenal balistique stocke 5 % de missiles en plus. |  |
 | 2 | **Charge creuse** | 3 rangs | Vos ogives font 9 % de dégâts en plus. | 3 × 3 % |
-| 3 | **A · Casemates** | choix | Votre silo à missiles stocke encore 30 % de missiles en plus. | |
+| 3 | **A · Casemates** | choix | Votre Arsenal balistique stocke encore 30 % de missiles en plus. | |
 |  | **B · Allonge** |  | Vos missiles portent 2 systèmes plus loin. | |
 | 4 | **Contre-ogives récupérées** | 3 rangs | Une contre-ogive qui abat une ogive a 15 % de chances de rester au silo. | 3 × 5 % |
 | 5 | **Contre-salve** | clé | Pendant 24 h, la base qui a frappé une de vos planètes est à portée de vos missiles, même dans une autre galaxie. |  |

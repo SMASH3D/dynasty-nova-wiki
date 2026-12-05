@@ -27,20 +27,21 @@ updated: "2026-10-15T19:28:24.872Z"
 $$C_N = \left\lfloor C_1 \times f^{N-1} \right\rfloor$$
    - $C_1$: level 1 cost; $f$: the building's or research's factor (see [Buildings list](/en/economy/buildings)).
    - Required energy follows the same formula; only the Repair Station has a different energy factor (2.5 instead of 5).
+   - There is no maximum level, except for the Planetary Base (1 level) and the Stellar Diplomacy research (level 8): only this growing cost limits how high you go.
 2. A ship or a defense always costs the same per unit.
 3. **Points**: $P = (M + C + H) / 1{,}000$, where $M$, $C$ and $H$ are the metal, crystal and hydrogen spent. Required energy does not count.
 
 ### Times
 4. **Building**, in hours:
 $$t = \frac{M + C + H}{2{,}500 \times (1 + F) \times 2^{A}} \div v_c \div \left(1 + \frac{b}{100}\right)$$
-   - $M + C + H$: the level's cost; $F$: Automaton Factory level; $A$: Molecular Assembler level; $v_c$: the universe's construction speed; $b$: speed bonuses in %, added up (Associated builders alliance talent, dynasty talents).
+   - $M + C + H$: the level's cost; $F$: Automaton Factory level; $A$: Molecular Assembler level; $v_c$: the universe's construction speed; $b$: speed bonuses in %, added up (Associated builders alliance talent, dynasty talents, Arsenal gear, Updraft when the universe turns it on).
    - The result is rounded to the second. A demolition takes half the construction time of the level removed, without speed bonuses.
 5. **Ship or defense**, in seconds per unit, never under one second:
 $$t = \frac{T}{(1 + D) \times 2^{A}} \div v_{sh}$$
    - $T$: the unit's base time (for instance 5,400 s for a Cargo Shuttle, 2,880 s for a Solar Collector); $D$: Orbital Dock level; $A$: Molecular Assembler level; $v_{sh}$: the universe's shipyard speed. Shipyard speed bonuses (talents) then divide the time as for buildings.
 6. **Research**, in hours:
 $$t = \frac{M + C}{1{,}000 \times (1 + L)} \div v_r$$
-   - $M + C$: the level's metal and crystal, without hydrogen; $L$: effective Innovation Center level, laboratory network included (see [Research](/en/research)); $v_r$: the universe's research speed. Speed bonuses (Networked innovation centers, talents) divide the time as for buildings.
+   - $M + C$: the level's metal and crystal, without hydrogen; $L$: effective Innovation Center level, laboratory network included (see [Research](/en/research)); $v_r$: the universe's research speed. Speed bonuses (Networked innovation centers, talents, Arsenal gear, Updraft) divide the time as for buildings.
 
 ### Production and energy (per hour, at level $N$)
 7. Mineral Excavator: $30 \times N \times 1.1^N$ metal; Crystal Extractor: $20 \times N \times 1.1^N$ crystal; Hydrogen Condenser: $10 \times N \times 1.1^N \times k_H$ hydrogen, with $k_H = 1.44 - 0.004 \times T_{max}$ (never negative). All multiplied by the economy speed.
@@ -48,7 +49,7 @@ $$t = \frac{M + C}{1{,}000 \times (1 + L)} \div v_r$$
 9. Photovoltaic Sensors: $20 \times N \times 1.1^N \times (1 + T / 100)$, with $T$ the current temperature, counted as 0 when negative.
 10. Thermonuclear Reactor: $30 \times N \times (1.05 + 0.01 \times S)^N$ energy, $S$ being the Energy Science level; it burns $10 \times N \times 1.1^N$ hydrogen, multiplied by the economy speed.
 11. Solar Collector: $\lfloor T_{max} / 4 + 20 \rfloor$ energy per unit, never negative.
-12. Production bonuses: Plasma Technology (+1% metal, +0.66% crystal, +0.33% hydrogen per level), Coordinated extraction (+5% per level), the colonies' position bonus, dynasty and talents. Each is computed on the mines' gross output and rounded down, and they add up.
+12. Production bonuses: Plasma Technology (+1% metal, +0.66% crystal, +0.33% hydrogen per level), Coordinated extraction (+5% per level), the colonies' position bonus, dynasty and talents, Arsenal gear, Updraft. Each is computed on the mines' gross output and rounded down, and they add up.
 13. Energy deficit: the mines' output, bonuses included, is multiplied by $\min(1, \text{production} / \text{consumption})$. Then come the Planetary Base's 20 metal and 10 crystal, multiplied by the economy speed.
 
 ### Storage

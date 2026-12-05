@@ -50,7 +50,7 @@ Cela dépend de la Cosmologie Appliquée : 2 planètes au niveau 1, puis une de 
 Vos emplacements de flotte sont pleins : vous en avez 1 + votre niveau de Calcul Quantique, expéditions comprises. Voir [Déplacements](/fr/fleet/movement).
 
 **Puis-je faire une attaque groupée ou défendre un allié ?**
-Non : ces missions n'existent pas. Voir [Les missions](/fr/fleet/missions).
+Oui, dans les univers qui ouvrent les garnisons et les opérations groupées (fermées par défaut). Vous pouvez monter la garde chez un membre de votre alliance, ou d'une alliance liée par un pacte d'alliance (mission **Garnison**), lancer un **appel à l'aide**, ou mener une **opération groupée** avec d'autres joueurs. Voir [Les missions](/fr/fleet/missions).
 
 **Rester plus longtemps en expédition rapporte-t-il plus ?**
 Oui : chaque heure de maintien au-delà de la première ajoute 15 % à la trouvaille, mais la flotte reste absente plus longtemps et brûle plus d'hydrogène sur place. Voir [Expéditions](/fr/fleet/expeditions).
@@ -67,6 +67,9 @@ Activez le mode vacances : personne ne pourra vous attaquer, et votre inactivit�
 
 **Les Points stellaires donnent-ils un avantage ?**
 Dans les univers PvP, la boutique ne vend que des cosmétiques ; les Points stellaires servent aussi au renommage des planètes et au Premium. Voir [Premium, boutique et Points stellaires](/fr/misc/premium).
+
+**Comment gagner des Points stellaires sans payer ?**
+Le **point du jour** de la boutique (1 par jour, 5 le 7e jour d'affilée), le parrainage, les missions d'alliance et les codes cadeaux publiés sur les réseaux du jeu. Voir [Premium, boutique et Points stellaires](/fr/misc/premium#points-stellaires).
 
 ## Pages liées
 

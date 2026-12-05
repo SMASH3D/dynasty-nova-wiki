@@ -70,6 +70,7 @@ Rappel : un élément vaut **1 point par 1 000 ressources** de son coût de cata
 20. Une classe prise en cours de route repart de sa propre maîtrise (0 si vous ne l'avez jamais jouée) et monte avec l'XP gagnée **depuis** que vous l'avez choisie.
 21. La maîtrise ne dépasse **jamais votre niveau**, ni 50.
 22. La maîtrise donne les points de l'arbre de classe : **1 point par 2 niveaux de maîtrise**, arrondi au supérieur, **25 au maximum**. Voir [Les classes](/fr/dynasty/classes#maîtrise-de-classe).
+23. Le jeu affiche la maîtrise de votre classe à côté de votre niveau, avec sa progression vers le niveau de maîtrise suivant. Votre niveau figure aussi sur votre carte et votre profil de joueur, visibles des autres joueurs.
 
 ## Exemple chiffré
 

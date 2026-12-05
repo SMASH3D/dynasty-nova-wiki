@@ -79,7 +79,7 @@ NOTES = {
     'fr': {
         'prosperity': [
             "Les bonus de production s'appliquent à la production brute des trois mines, avant le rapport d'énergie. Ils s'additionnent entre eux, puis sont plafonnés.",
-            "**Entrepôts** s'ajoute au Centre logistique et à toute la capacité de la planète, Base planetaire comprise. **Coffres enterrés** retire 5 points au taux de pillage que vous subissez (50 % → 45 %), jamais sous 30 %.",
+            "**Entrepôts** s'ajoute au Centre logistique et à toute la capacité de la planète, Base planétaire comprise. **Coffres enterrés** retire 5 points au taux de pillage que vous subissez (50 % → 45 %), jamais sous 30 %.",
             "**Fonderie à plasma** : votre niveau de Maîtrise du Plasma compte une fois et demie pour la production. Ce bonus se calcule à part du plafond de production.",
             "**Réseau optimisé** augmente l'énergie produite par les Capteurs photovoltaïques, le Réacteur thermonucléaire et les Collecteurs solaires. **Colonies prospères** touche chaque planète qui n'est ni votre planète mère ni une lune (colonies et mondes conquis), au-delà du plafond de 45 %.",
             "**Pont de ressources** : une fois par 24 heures glissantes pour tout votre empire, vers n'importe quelle autre de vos planètes ou lunes. La limite est de 2 heures de la production actuelle de la planète de départ, les trois ressources additionnées et réparties comme vous le voulez, sans dépasser son stock. La planète d'arrivée peut dépasser ses entrepôts.",
@@ -92,8 +92,8 @@ NOTES = {
             "Une colonie est **jeune** pendant 7 jours après sa fondation par un Pionnier spatial (jamais la planète mère, une lune ou un monde conquis). Seul **Comptoirs pionniers** profite de cet état : **Jeunes mondes** n'a d'effet qu'avec lui. Avec les deux : 15 jours de jeunesse.",
             "Une **cible abandonnée** est un monde en ruine, un adversaire contrôlé par le jeu, ou un joueur inactif dans l'univers. Le taux de pillage de base est 50 % ; Pillards d'abandonnés et Pillage organisé ajoutent des points à ce taux.",
             "**Archives volées** ne compte que les pillages qui rapportent au moins une heure de production de votre planète mère (les trois ressources additionnées). Elle avance la recherche en cours (la première si deux tournent), jamais jusqu'à la fin ; les 10 charges se comptent sur 24 heures à partir de la première.",
-            "**Flair de prospecteur** : 33 % des chances de ne rien trouver passent du côté des ressources. Sur une case d'espace lointain encore jamais explorée, « rien » passe de 33 % à 22,11 %, « ressources » de 33 % à 43,89 %.",
-            "**Second centre d'innovation** : la seconde recherche doit être différente de la première et ne démarre que si une recherche tourne déjà. À mi-vitesse, une recherche de 4 h en dure 8.",
+            "**Flair de prospecteur** : 33 % des chances de ne rien trouver passent du côté des ressources. Sur une case d'espace lointain encore jamais explorée, « rien » passe de 26 % à 17,42 %, « ressources » de 40 % à 48,58 %.",
+            "**Second centre d'innovation** : la seconde recherche doit être différente de la première, et ne démarre que si une recherche tourne déjà et que rien n'attend dans la file. Elle garde la mi-vitesse jusqu'au bout : une recherche de 4 h en dure 8. Quand la recherche à pleine vitesse se termine, la suivante prend sa place, à pleine vitesse. La recherche du second centre n'occupe aucune place de la file de recherche, et la page Recherche affiche la durée qu'aurait une recherche lancée dans le second centre. La vue Empire l'appelle « Second laboratoire ». Le Théoricien peut le pousser à 80 % ([Centre d'innovation jumeau](/fr/dynasty/classes/theorist)).",
         ],
         'logistics': [
             "Les bonus de vitesse **divisent** la durée du vol : +40 % = un vol 1,4 fois plus court. Ils sont lus au départ de la flotte.",
@@ -118,8 +118,8 @@ NOTES = {
             "A colony is **young** for 7 days after being founded by a Space Pioneer (never the home planet, a moon or a conquered world). Only **Pioneer Outposts** uses that state: **Young Worlds** only works with it. With both: 15 days of youth.",
             "An **abandoned target** is a ruined world, an opponent controlled by the game, or a player inactive in the universe. The base plunder rate is 50%; Derelict Raiders and Organised Plunder add points to that rate.",
             "**Stolen Archives** only counts plunders that bring back at least one hour of your home planet's production (the three resources added together). It advances the current study (the first one if two are running), never to completion; the 10 charges are counted over 24 hours from the first one.",
-            "**Prospector's Nose**: 33% of the chance of finding nothing moves to resources. On a deep-space cell never explored before, \"nothing\" goes from 33% to 22.11%, \"resources\" from 33% to 43.89%.",
-            "**Second Innovation Center**: the second study must differ from the first and only starts while a study is already running. At half speed, a 4 h study takes 8 h.",
+            "**Prospector's Nose**: 33% of the chance of finding nothing moves to resources. On a deep-space cell never explored before, \"nothing\" goes from 26% to 17.42%, \"resources\" from 40% to 48.58%.",
+            "**Second Innovation Center**: the second study must differ from the first, and only starts while a study is already running and nothing waits in the queue. It keeps half speed to the end: a 4 h study takes 8 h. When the full-speed study ends, the next one takes its place, at full speed. The second centre's study holds no place in the research queue, and the Research page shows how long a study started in the second centre would take. The Empire view calls it \"Second laboratory\". The Theorist can raise it to 80% ([Twin Innovation Center](/en/dynasty/classes/theorist)).",
         ],
         'logistics': [
             "Speed bonuses **divide** the flight duration: +40% = a flight 1.4 times shorter. They are read when the fleet leaves.",

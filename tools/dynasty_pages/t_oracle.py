@@ -5,7 +5,7 @@ FR = {
     'rules': [
         "La protection générique contre le pillage et la vitesse de retour des flottes viennent de l'[arbre commun](/fr/dynasty/common-tree). L'Oracle n'y ajoute que deux **accents** étroits : [[oracle_omen_7]] (vitesse des attaques, dans l'accent de vitesse de 10 % de la classe) et [[oracle_warning_8]] (protection contre le pillage, 10 points au plus avec [[common_prosperity_3:2]]). Le pistage des espions appartient à l'[Ombre](/fr/dynasty/classes/shadow).",
         "Sans talent, seule une mission **Attaque** est annoncée, **60 s** avant l'impact, ou dès son départ si le vol dure moins. Le délai d'une flotte est fixé **à son départ**, d'après vos talents à ce moment ; une flotte accélérée en vol garde le même délai sur sa nouvelle heure d'impact. Dans le temps gagné avant les 60 s, l'alerte ne donne que la base visée et l'heure d'arrivée à la minute près ; l'heure exacte et l'origine arrivent à 60 s, sauf avec [[oracle_warning_3:2]]. L'alerte ne donne jamais la composition de la flotte.",
-        "La [Phalange de capteur](/fr/espionage/sensor-phalanx) se construit sur une lune et ne vise jamais une lune. Un balayage coûte 5 000 hydrogène, sauf celui de [[oracle_watch_9]], et il est impossible en mode vacances. Il montre seulement les **mouvements** (flottes qui partent de la planète ou y arrivent), jamais les vaisseaux posés, ni les missions d'espionnage et de recyclage. Par défaut, personne n'est prévenu d'un balayage : seule l'Ombre, avec [[shadow_counterlight_5]], l'apprend.",
+        "La [Phalange de capteurs](/fr/espionage/sensor-phalanx) se construit sur une lune et ne vise jamais une lune. Un balayage coûte 5 000 hydrogène, sauf celui de [[oracle_watch_9]], et il est impossible en mode vacances. Il montre seulement les **mouvements** (flottes qui partent de la planète ou y arrivent), jamais les vaisseaux posés, ni les missions d'espionnage et de recyclage. Par défaut, personne n'est prévenu d'un balayage : seule l'Ombre, avec [[shadow_counterlight_5]], l'apprend.",
         "Les lectures de Présage partent de **vos** rapports d'espionnage. La part pillable y est calculée à votre taux de pillage (50 % sur Redline, plus vos talents contre une cible abandonnée), **sans** la protection du défenseur, que le rapport ne montre pas : c'est un maximum.",
     ],
     'example': """**Délai d'alerte selon les talents de [[b:warning]]**
@@ -20,7 +20,7 @@ FR = {
 
 Une attaque dont le vol dure 75 s est annoncée à son départ, 75 s avant l'impact : [[oracle_warning_2]], qui demande 90 s, ne joue pas.
 
-**Phalange de capteur niveau 3 avec [[oracle_watch_1]] et [[oracle_watch_2]] au rang 3**
+**Phalange de capteurs niveau 3 avec [[oracle_watch_1]] et [[oracle_watch_2]] au rang 3**
 - Portée : la Phalange porte comme un niveau 4, soit 4² − 1 = **15 systèmes** de part et d'autre, au lieu de 8.
 - Coût d'un balayage : 5 000 × (1 − 0,24) = **3 800 hydrogène**.
 - Avec [[oracle_watch_8]], un joueur qui a 3 planètes à portée se balaie en entier pour 3 800 hydrogène au lieu de 11 400.
@@ -87,7 +87,7 @@ Avant la rangée 7 de la branche principale, placez au moins 2 points dans la se
     ],
     'related': [
         "[Talents](/fr/dynasty/talents)", "[Classes](/fr/dynasty/classes)", "[Arbre commun](/fr/dynasty/common-tree)",
-        "[Dynasties](/fr/dynasty/dynasties)", "[Phalange de capteur](/fr/espionage/sensor-phalanx)",
+        "[Dynasties](/fr/dynasty/dynasties)", "[Phalange de capteurs](/fr/espionage/sensor-phalanx)",
         "[Lire un rapport d'espionnage](/fr/espionage/spy-report)", "[Pillage](/fr/combat/plunder)",
         "[Simulateur](/fr/combat/simulator)", "[L'Ombre](/fr/dynasty/classes/shadow)",
     ],

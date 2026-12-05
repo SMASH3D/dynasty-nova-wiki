@@ -49,6 +49,10 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 11. Dans un système qui n'a pas 15 positions, la position est lue sur l'échelle de 15 **sans arrondi**, et le bonus est **interpolé** entre les deux positions qui l'encadrent. Le pic (+40 % de cristal, +35 % de métal) reste le même, aucune position n'est doublée ni sautée.
 12. Le bonus s'applique à la production de la mine, arrondi à l'inférieur.
 
+### Ranger vos planètes
+13. Le bouton **« Ordre des planètes »** choisit, univers par univers, comment vos planètes sont rangées dans le sélecteur de planète et dans la vue Empire : **Arrivée** (par défaut : la planète mère d'abord, puis les autres dans l'ordre où elles ont rejoint votre dynastie, une planète reprise comptant du jour de sa reprise), **Galaxie** (par galaxie, puis système, puis position) ou **Personnalisé** (glisser-déposer ou flèches ; la planète mère peut aussi être déplacée).
+14. Chaque lune reste juste après sa planète. L'ordre ne change que l'affichage : rien d'autre dans le jeu n'en dépend.
+
 ## Exemple chiffré
 
 **Hydrogène : position 3 contre position 12**

@@ -74,6 +74,10 @@ def body(lang):
 11. Dans un système qui n'a pas 15 positions, la position est lue sur l'échelle de 15 **sans arrondi**, et le bonus est **interpolé** entre les deux positions qui l'encadrent. Le pic (+40 % de cristal, +35 % de métal) reste le même, aucune position n'est doublée ni sautée.
 12. Le bonus s'applique à la production de la mine, arrondi à l'inférieur.
 
+### Ranger vos planètes
+13. Le bouton **« Ordre des planètes »** choisit, univers par univers, comment vos planètes sont rangées dans le sélecteur de planète et dans la vue Empire : **Arrivée** (par défaut : la planète mère d'abord, puis les autres dans l'ordre où elles ont rejoint votre dynastie, une planète reprise comptant du jour de sa reprise), **Galaxie** (par galaxie, puis système, puis position) ou **Personnalisé** (glisser-déposer ou flèches ; la planète mère peut aussi être déplacée).
+14. Chaque lune reste juste après sa planète. L'ordre ne change que l'affichage : rien d'autre dans le jeu n'en dépend.
+
 ## Exemple chiffré
 
 **Hydrogène : position 3 contre position 12**
@@ -170,6 +174,10 @@ La position lue sur 15 vaut $1 + (p - 1) \\times 14 / (n - 1)$, avec $p$ la posi
 10. The **mother planet has no position bonus**: its slot is drawn at random, and the bonus would hand everyone a different head start by luck. Only a dynasty talent can grant it a share.
 11. In a system without 15 positions, the position is read on the 15-position scale **without rounding**, and the bonus is **interpolated** between the two positions around it. The peak (+40% crystal, +35% metal) stays the same, and no position is doubled or skipped.
 12. The bonus applies to the mine's output, rounded down.
+
+### Ordering your planets
+13. The **"Planet order"** button chooses, universe by universe, how your planets are listed in the planet switcher and in the Empire view: **Arrival** (default: your mother planet first, then the others in the order they joined your dynasty, a planet taken over counting from the day you took it), **Galaxy** (by galaxy, then system, then position) or **Custom** (drag and drop or arrows; the mother planet can be moved too).
+14. Each moon stays right after its planet. The order only changes the display: nothing else in the game depends on it.
 
 ## Worked example
 

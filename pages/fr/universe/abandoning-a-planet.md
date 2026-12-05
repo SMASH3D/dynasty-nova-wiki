@@ -31,15 +31,15 @@ updated: "2026-10-15T18:55:00.934Z"
 4. Vous perdez la planète **définitivement**. Rien n'est remboursé, et ses points sortent de votre score.
 5. Vous récupérez **immédiatement une place de colonie**. Si vous regardiez cette planète, le jeu vous ramène sur votre planète mère.
 6. Les ressources restent sur place, sans jamais se dégrader. La production s'arrête.
-7. Le **premier choc**, sur la planète comme sur sa lune : chaque bâtiment perd **1 niveau**, la flotte perd **30 %** de chaque type de vaisseau et les défenses **35 %** de chaque type (arrondi à l'inférieur). Les Collecteurs solaires sont **tous perdus**.
+7. Le **premier choc**, sur la planète comme sur sa lune : chaque bâtiment perd **1 niveau**, sauf la **Base Coloniale**, qui ne se dégrade jamais, la flotte perd **30 %** de chaque type de vaisseau et les défenses **35 %** de chaque type (arrondi à l'inférieur). Les Collecteurs solaires sont **tous perdus**.
 8. Les vaisseaux détruits par ce choc laissent un **champ de ruines** en orbite, au taux de débris des vaisseaux de l'univers (30 % par défaut). Les défenses et les Collecteurs solaires n'en laissent pas.
-9. La **lune** de la planète, et tout ce qu'elle porte, est abandonnée avec elle.
+9. La **lune** de la planète, et tout ce qu'elle porte, est abandonnée avec elle. Les garnisons d'alliés qui y montaient la garde rentrent chez elles.
 
 ### Ensuite
 10. Les bâtiments perdent 1 niveau **tous les 2 jours**. La flotte restante perd 5 % de ce qui reste tous les 2 jours, les défenses 5 % tous les 3 jours : au moins une unité à chaque fois, tant qu'il en reste.
 11. Les autres joueurs peuvent l'**espionner, l'attaquer, la piller ou la recoloniser**. Personne ne peut y transporter de ressources. La limite d'attaques ne s'applique pas : la planète n'a plus de propriétaire.
-12. Celui qui la recolonise reprend **tout ce qui reste**, lune comprise, et la dégradation s'arrête.
-13. La planète **disparaît** au bout de **60 jours**, ou plus tôt quand il ne reste plus rien sur elle ni sur sa lune (tous les bâtiments à 0, plus aucun vaisseau ni défense). Les ressources disparaissent avec elle ; la position redevient libre, sous son nom d'origine. Les champs de ruines en orbite, eux, restent.
+12. Celui qui la recolonise reprend **tout ce qui reste**, lune comprise, et la dégradation s'arrête. La Base Coloniale étant toujours debout, il peut construire aussitôt.
+13. La planète **disparaît** au bout de **60 jours**, ou plus tôt quand il ne reste plus rien sur elle ni sur sa lune (tous les bâtiments à 0 hormis la Base Coloniale, plus aucun vaisseau ni défense). Les ressources disparaissent avec elle ; la position redevient libre, sous son nom d'origine. Les champs de ruines en orbite, eux, restent.
 14. L'ancien propriétaire ne peut pas la recoloniser pendant **30 jours**.
 
 ## Exemple chiffré
@@ -67,7 +67,7 @@ Si un joueur la recolonise au bout de 6 jours, il récupère l'Excavateur au niv
 
 | Élément | Perte immédiate | Perte ensuite |
 |---|---|---|
-| Bâtiments | −1 niveau | −1 niveau tous les 2 jours |
+| Bâtiments (sauf la Base Coloniale) | −1 niveau | −1 niveau tous les 2 jours |
 | Vaisseaux | −30 % | −5 % de ce qui reste tous les 2 jours |
 | Défenses | −35 % | −5 % de ce qui reste tous les 3 jours |
 | Collecteurs solaires | −100 % |  |

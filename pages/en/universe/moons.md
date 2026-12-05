@@ -43,7 +43,8 @@ updated: "2026-10-21T16:00:38.934Z"
 14. The flight between a planet and its moon has a distance of **5**: a very short trip, but a real flight.
 15. A moon can be spied on, attacked, destroyed by Stellar Colossi (see [Moon destruction](/en/combat/moon-destruction)), and receive transports. It cannot be colonized, and it does not take a colony slot.
 16. A **Sensor phalanx** can never scan a moon: a fleet stationed there stays invisible.
-17. Abandoning a planet also abandons its moon and everything on it; recolonizing that planet hands it back with its moon.
+17. Without an **Orbital Dock** (level 1 at least), a moon can neither take in a fleet on Stationing nor let one leave: a recalled fleet would have nowhere to land. The Orbital Dock requires the Automaton Factory at level 2.
+18. Abandoning a planet also abandons its moon and everything on it; recolonizing that planet hands it back with its moon.
 
 ## Formulas
 
@@ -120,8 +121,8 @@ Cost of level N: level 1 cost × 2^(N − 1). Fields opened are capped by the mo
 | Lunar base | 20,000 / 40,000 / 20,000 | ×2 | none | none (the diameter caps the fields) |
 | Sensor phalanx | 20,000 / 40,000 / 20,000 | ×2 | Lunar base 1 | none |
 | Jump gate | 2,000,000 / 4,000,000 / 2,000,000 | ×2 | Lunar base 1, Hyperspace Technology 7 | none |
-| Automaton Factory | 400 / 120 / 200 | ×2 | Lunar base 1 | 10 |
-| Orbital Dock | 400 / 200 / 100 | ×2 | Lunar base 1, Automaton Factory 2 | 12 |
+| Automaton Factory | 400 / 120 / 200 | ×2 | Lunar base 1 | none |
+| Orbital Dock | 400 / 200 / 100 | ×2 | Lunar base 1, Automaton Factory 2 | none |
 
 ## Common pitfalls
 
@@ -129,6 +130,7 @@ Cost of level N: level 1 cost × 2^(N − 1). Fields opened are capped by the mo
 - **Defenses leave no debris** in a universe with default settings: only destroyed ships feed the moon chance.
 - **A small moon stays small**: its cap is set at birth, and the Lunar base never goes past it.
 - **A moon is not a shelter from everything**: invisible to the phalanx, it can still be attacked or destroyed.
+- **No fleet on the moon without an Orbital Dock**: build the Automaton Factory to level 2, then the Orbital Dock, before sheltering your ships there.
 
 ## Related pages
 

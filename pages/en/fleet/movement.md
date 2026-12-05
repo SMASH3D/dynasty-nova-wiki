@@ -24,7 +24,7 @@ updated: "2026-10-15T18:53:08.419Z"
 
 ### Fleet slots
 1. The number of fleets flying at once is capped: **fleet slots = 1 + Quantum Computing level**, plus up to 3 talent slots (one of them for attacks only, for the Admiral). See [Talents](/en/dynasty/talents).
-2. A fleet takes its slot from departure to return. Expeditions, including during their hold, and Stellar Station deposits take one. Missiles and [Jump gate](/en/fleet/jump-gate) jumps do not. The Navigator also gets shuttles, outside the slots, for transports and stationing between their own bases.
+2. A fleet takes its slot from departure to return. Expeditions, including during their hold, and Stellar Station deposits take one, as do a garrison standing guard at an ally's and a fleet in formation at the rally point of a [grouped operation](/en/fleet/missions). Missiles and [Jump gate](/en/fleet/jump-gate) jumps do not. The Navigator also gets shuttles, outside the slots, for transports and stationing between their own bases.
 
 ### Speed
 3. A ship's speed = its drive's base speed × (1 + bonus × level of that drive's research): **+10%** per level of Combustion Drive, **+20%** of Impulse Drive, **+30%** of Hyperspace Drive. Some ships switch drives with research (see [Ships list](/en/fleet/ships)).
@@ -80,10 +80,14 @@ $$
 13. Speed bonuses (personal talents and the alliance talent Coordinated propulsion, +5% per level) **divide the duration**: +50% = a trip 1.5 times shorter. Together they cap at **+60%**; a few trip talents add on top of the cap (return, trips between your bases, recall).
 14. Consumption cuts (personal talents and the alliance talent Optimised supply, 5% per level) cap together at **45%**, never below 1 per leg.
 
-### Recall and return
+### Departure, recall and return
 15. A fleet can be **recalled** while it is flying out or holding on an expedition, not on its way back. Stellar Station deposits cannot be recalled.
-16. A recalled fleet flies home in as much time as it already spent flying out; an expedition recalled during its hold flies the whole way. A recall **does not refund** hydrogen (except with a Navigator talent). A recalled attack no longer counts towards the [attack limit](/en/players/attack-limit).
+16. A recalled fleet flies home in as much time as it already spent flying out. If a talent changed its speed in flight, that time is counted as if it had flown at the new speed since departure: what counts is the distance covered. An expedition recalled during its hold, or a garrison recalled during its watch, flies the whole way; the garrison gets back the hydrogen of the watch hours it will not stand. A recall **does not refund** hydrogen (except with a Navigator talent). A recalled attack no longer counts towards the [attack limit](/en/players/attack-limit).
 17. On return, the fleet lands at its home base with its cargo, even beyond storage capacity. **That base must still be yours and have an Orbital Dock**: otherwise the fleet is lost.
+18. **No fleet leaves a base without an Orbital Dock** (level 1 at least), not even to deploy: recalled, it would have nowhere to land. The ships escorting a Space Pioneer therefore stay on the new colony until it has its Dock.
+19. A fleet launched in the assault of a [grouped operation](/en/fleet/missions) can only be recalled on its captain's order. Recalled on its way to the rally point, it gets back the hydrogen set aside for the assault.
+20. Before you confirm a recall, the game shows **when the fleet would be back home**. For all your fleets it also shows the planned return time.
+21. Another player's fleet heading for you shows its **arrival time, not its departure time**: you cannot work out its speed or its return time from it.
 
 ## Worked example
 
@@ -121,6 +125,7 @@ Talents add flight orders: changing speed in flight (Relaunch at 100%, Holding p
 - **The way back is paid at departure**: plan the round-trip hydrogen before attacking, and the hold space to carry it.
 - **A recall refunds nothing**: the hydrogen spent is gone.
 - **Do not remove the Orbital Dock of a base expecting a fleet**: with no Dock on arrival, the returning fleet is lost.
+- **A colony without a Dock keeps its ships**: a Space Pioneer's escort cannot leave until an Orbital Dock is built on the new colony.
 - **Mind the edge of the map**: the nearest galaxy is not always the one you think.
 - **Quantum Computing caps your fleets**: at level 2, only 3 fleets in flight, expeditions and deposits included.
 
