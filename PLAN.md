@@ -94,10 +94,10 @@ Chaque page porte un identifiant de page (P-xx). Abréviations : *[B]* = ton bri
 ### `research`, recherche
 | ID | Chemin | Page | Contenu | Sources | Manque |
 |---|---|---|---|---|---|
-| P-30 | `research` | Recherche (index) | En bref et sommaire. Réécrite d'après le code le 15 octobre 2026. | code | |
-| P-31 | `research/technologies` | Liste des technologies | Tableau : effet, coût niv. 1, facteur, max, prérequis ; formule de durée, une étude à la fois, Second centre d'innovation, énergie de Manipulation Gravitationnelle, changements de moteur. Réécrite d'après le code le 15 octobre 2026 (`tools/research_pages/`). | code | `research-03` |
-| P-32 | `research/tech-tree` | Arbre technologique | Schéma Mermaid des prérequis entre technologies, chemins complets calculés pour les 14 vaisseaux, 10 défenses, bâtiments et 17 technologies, déblocages. Réécrite d'après le code le 15 octobre 2026. | code | |
-| P-33 | `research/stellar-collaboration` | Collaboration Stellaire | Réseau de Centres d'innovation (`ResearchNetworkCalculator`), talents du Théoricien, gains et coûts. Réécrite d'après le code le 15 octobre 2026. | code | `research-04` |
+| P-30 | `research` | Recherche (index) | En bref et sommaire. Réécrite d'après le code le 15 octobre 2026, auditée le 5 décembre 2026 (file commune, plus de maximum). | code | |
+| P-31 | `research/technologies` | Liste des technologies | Tableau : effet, coût niv. 1, facteur, max, prérequis ; formule de durée, une étude à la fois, Second centre d'innovation, énergie de Manipulation Gravitationnelle, changements de moteur. Réécrite d'après le code le 15 octobre 2026 (`tools/research_pages/`). Auditée le 5 décembre 2026 : plus de niveau maximum sauf Diplomatie Stellaire (#749), une seule file de recherche par univers (#867), second laboratoire (#859, #914), vue Empire (#821), Récupérateur au Moteur Magnétique 17. | code | `research-05` |
+| P-32 | `research/tech-tree` | Arbre technologique | Schéma Mermaid des prérequis entre technologies, chemins complets calculés pour les 14 vaisseaux, 10 défenses, bâtiments et 17 technologies, déblocages. Réécrite d'après le code le 15 octobre 2026, auditée le 5 décembre 2026 (Centre d'innovation et Dock orbital sans maximum, noms du 15 novembre). | code | |
+| P-33 | `research/stellar-collaboration` | Collaboration Stellaire | Réseau de Centres d'innovation (`ResearchNetworkCalculator`), talents du Théoricien, gains et coûts. Réécrite d'après le code le 15 octobre 2026, auditée le 5 décembre 2026 (sans maximum, un réseau par étude). | code | `research-04` |
 
 ### `fleet`, flotte
 | ID | Chemin | Page | Contenu | Sources | Manque |
@@ -300,8 +300,8 @@ En bref · encart « paramètre d'univers » si besoin · Règles · Exemple chi
 ### Recherche
 - `research-01` ✅ Effets détaillés (DONNEES §11.1). Calcul Quantique : 1 + niveau emplacements de flotte. Cosmologie : bases = 1 + partie entière((N + 1) / 2), ce qui confirme `universe-07`. Confirmé et complété par le code le 15 octobre 2026 (DONNEES §5, « Relevé dans le code ») : Plasma 1 / 0,66 / 0,33 % par niveau, Science Énergétique (Réacteur), portée des missiles, changements de moteur.
 - `research-02` ✅ N meilleurs Centres des autres bases au niveau N, s'ils sont au moins au niveau du Centre local. Confirmé par le code le 15 octobre 2026 (`ResearchNetworkCalculator`) : réseau fixé au lancement, Centre local d'au moins 1, talents du Théoricien en plus.
-- `research-03` ⏳ (code, 15 octobre 2026) Le Récupérateur doit passer au Moteur Magnétique au niveau 17 de cette recherche (`ship.reactor_upgrades`), mais Moteur Magnétique plafonne au niveau 15 : ce changement de moteur est inatteignable. Voulu (seul le passage à la Navigation Transdimensionnelle 15 compte) ou niveau à corriger ? Le wiki ne cite que le passage atteignable.
-- `research-04` ⏳ (texte du jeu, 15 octobre 2026) L'aide du réseau en jeu (`pages.research.network.description`, FR et EN) parle « du Centre d'innovation le plus avancé de votre empire », alors que la Collaboration Stellaire en met jusqu'à N en réseau (N = son niveau). À remonter à l'équipe ; le wiki suit le code.
+- `research-03` ⏳ (code, 15 octobre 2026) Le Récupérateur doit passer au Moteur Magnétique au niveau 17 de cette recherche (`ship.reactor_upgrades`), mais Moteur Magnétique plafonne au niveau 15 : ce changement de moteur est inatteignable. Voulu (seul le passage à la Navigation Transdimensionnelle 15 compte) ou niveau à corriger ? Le wiki ne cite que le passage atteignable. **Tranchée par le code le 5 décembre 2026** ✅ : depuis Backend#749 (8 novembre 2026), Moteur Magnétique n'a plus de niveau maximum, donc le passage du Récupérateur au Moteur Magnétique 17 (vitesse 4 000, consommation 600) est atteignable ; avec Navigation Transdimensionnelle 15, le moteur le plus avancé l'emporte (`ReactorUpgrades::bestReachedWith()`). Les deux passages sont dans la page.
+- `research-04` ⏳ (texte du jeu, 15 octobre 2026) L'aide du réseau en jeu (`pages.research.network.description`, FR et EN) parle « du Centre d'innovation le plus avancé de votre empire », alors que la Collaboration Stellaire en met jusqu'à N en réseau (N = son niveau). À remonter à l'équipe ; le wiki suit le code. Revu le 5 décembre 2026 (front ac2b4b08e) : le texte dit toujours « Le Centre d'innovation le plus avancé de vos bases », toujours ⏳.
 
 ### Flotte
 - `fleet-01` ✅ (corrigé par le code le 15 octobre 2026) Une commande de vaisseaux ou de défenses est vérifiée en entier quand elle est passée, puis chaque unité est payée à son entrée en production (voir `fleet-09`) ; bâtiments et recherches payés au lancement. P-43 et P-41. (Ancienne réponse : payés par unité à la mise en file.)
@@ -451,6 +451,8 @@ Règle : aucune de ces formules ne va dans le wiki avant confirmation. Les pages
 - `dynasty-40` ⏳ Symbiote : libellés de Soleil d'hiver et Sang-froid ; Transplantation garde la taille et prend la température de la nouvelle position. Voulu ?
 - `dynasty-41` ⏳ Amiral : Le maître de cadence ne se cumule pas avec Salves ni Salve de siège ; Ligne de ravitaillement ne peut jouer que sur un match nul (une défaite détruit la flotte). Reformuler les textes du jeu ?
 - `dynasty-42` ⏳ (éditorial) Le Chœur : ses deux classes n'ont ni arbre ni nom affiché par le client ; le wiki ne les nomme plus (« Essaim », « Rémanence » étaient des traductions du wiki).
+- `research-05` ⏳ (code, 5 décembre 2026) Le **Courant porteur** (`UpdraftRule`, Backend#759) accélère aussi les recherches, hors plafond ; coupé par défaut, réglé par univers (jusqu'à +100 % par défaut). Est-il allumé sur Redline, et avec quel maximum ? L'encart de `research/technologies` dit « à confirmer ». Une page dédiée au Courant porteur reste à prévoir (rubrique économie ou joueurs).
+- `research-06` ⏳ (texte du jeu, 5 décembre 2026) Le même talent s'appelle « Second centre d'innovation » dans l'arbre et la file (`talents.json`, `components/constructionQueue.json`) et « Second laboratoire » dans la vue Empire (`pages/empire.json`, `research.labs.secondLab*`, EN « Second laboratory »). À harmoniser côté jeu ; le wiki garde « Second centre d'innovation ».
 
 ## 8. Conventions issues des réponses
 
@@ -510,6 +512,8 @@ Traduction des noms français, à utiliser dans les pages EN (et ES tant que le 
 **Rubrique `dynasty` (6 octobre 2026)** : 15 pages FR et 15 pages EN rédigées en local (P-100 à P-114), **non créées sur le wiki** (pas de clé d'API sur ce poste) et non publiées tant que la fonctionnalité n'est pas en jeu (`dynasty-01`). À la sortie : `create`, application de `edits/2026-10-06-dynasty-release.json` (déplacements, didacticiel, reconstruction des défenses, accueil), ligne d'historique FR et EN, publication.
 
 **Expérience et niveau (24 octobre 2026)** : P-116 rédigée en FR et EN, non publiée, à créer (`create`) après fusion. À sa publication : lien depuis l'index `dynasty` (FR et EN), et la question de la FAQ peut pointer vers elle plutôt que vers Talents et Classes. La FAQ (P-08) reçoit dès maintenant une rubrique « Niveau et talents ».
+
+**Audit Recherche (5 décembre 2026)** : P-30 à P-33, FR et EN, régénérées par `tools/research_pages/` contre le backend `origin/main` b7bdc0cd7 et le front ac2b4b08e. Pages déjà publiées : à pousser (`push`) après fusion. La place hors file du second laboratoire et la durée annoncée au second laboratoire (règle 8 de `research/technologies`) viennent de Backend#914 et Frontend#1659, sur `main` mais pas encore en production (2.62.0) : pousser après la sortie.
 
 **Bloquées** :
 | Page | Bloquée par |

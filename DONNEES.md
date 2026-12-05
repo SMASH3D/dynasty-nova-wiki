@@ -1454,3 +1454,35 @@ Autres textes de ces écrans :
 - « Une flotte de sondes seules est refusée : il faut au moins une autre coque à bord. »
 - « L'hydrogène couvre l'aller, le retour et chaque heure passée sur place. »
 - « Ressources, vaisseaux à récupérer, retards… ou pirates, aliens et trous noirs : le vide ne promet rien. »
+
+## Audit du 5 décembre 2026 : Recherche
+
+Source : backend `astro-nova-backend` `origin/main` **b7bdc0cd7** (5 décembre 2026), production `origin/production` 2.62.0 (4 décembre) ; front `Astro-Nova-React` `origin/main` **ac2b4b08e**. Lecture seule (`git show`, `git grep`), pas de base de données. Pages régénérées par `tools/research_pages/` (constantes dans `research_lib.py`).
+
+Catalogue :
+- Coûts de niveau 1, facteurs et prérequis des 17 recherches : **inchangés** depuis le relevé du 15 octobre (aucune migration postérieure ne touche `research`, `ship.reactor_upgrades` ni les prérequis ; vérifié par `git log --since=2026-10-15 -- migrations` et lecture des migrations qui citent `research`).
+- **Niveaux maximum levés** : Backend#749 (05ecd9aca, 8 novembre 2026, en production), migration `Version20270419090000` : `UPDATE research SET max_level = NULL WHERE code <> 'interstellar_diplomacy'` et `UPDATE building SET max_level = NULL WHERE code <> 'planetary_base'`. Restent : Diplomatie Stellaire 8 (`AllianceCapacity::MAX_DIPLOMACY_LEVEL`, table de 8 paliers), Base planétaire 1. Le Centre d'innovation et le Dock orbital n'ont donc plus de maximum (ancien 12). `Base::checkResearchCanReach()` ne bloque plus qu'au maximum s'il existe.
+- Effets sans plafond propre au-delà : Calcul Quantique (`UserUniverse::getMaxFleets()` = 1 + niveau + talents), Cosmologie Appliquée (`maxBasesForAstrophysics()`, `ExpeditionSlots::forAstrophysics()` = ⌊√N⌋, `HoldDuration::maxHoursFor()` = N), portée des Ogives (`MissileRange::forImpulseDrive()` = 5 × N − 1). Renseignement Tactique garde son plancher de −50 % d'hydrogène (niveau 10). Tableaux de la page arrêtés aux anciens plafonds (Cosmologie 20, Collaboration Stellaire 10 : `ASTRO_TABLE_MAX`, `NETWORK_TABLE_MAX`), avec la mention « pas de maximum ».
+- **Changement de moteur du Récupérateur** (`research-03`) : `ship.reactor_upgrades` (migration `Version20261223100000`, Backend#543) = Moteur Magnétique 17 (vitesse 4 000, conso 600) et Navigation Transdimensionnelle 15 (6 000, 900). Atteignable depuis #749. `ReactorUpgrades::bestReachedWith()` : chaque seuil vaut seul, le moteur de plus haut rang l'emporte.
+
+File et laboratoires :
+- **Une seule file de recherche par univers** : Backend#867 (ccb7d198d, 27 novembre 2026, en production). `Base::startResearchStudy()` compte toutes les études du joueur dans l'univers (`checkQueueHasRoom(orders: …)`), quelle que soit la base qui les a placées. Taille : `ConstructionQueueCapacity` (`DEFAULT_FREE` 2, `DEFAULT_PREMIUM` 5, réglage d'univers ; Redline 2 / 5, §2). Les files de bâtiments, vaisseaux et défenses restent par base.
+- **Laboratoire libre à pleine vitesse** : Backend#859 (ac4480867, 26 novembre 2026, en production). `Constructions::holdsTheFirstLaboratory()` ; `ActivateNextResearchStudyHandler` (`secondLaboratory: $firstLaboratoryBusy`) : quand le premier laboratoire se libère, l'étude suivante y part à pleine vitesse, l'étude du second garde son allure. Lancement à la main : `startsInSecondLaboratory()` (à côté d'une étude qui tient le premier, rien en attente, autre recherche, `hasSecondLaboratoryFor()`).
+- **Second laboratoire hors file, durée annoncée** : Backend#914 (b7bdc0cd7, 5 décembre 2026, **main seulement**). `Constructions::researchQueuePlacesHeld()` = nombre d'études − max(0, en cours − 1) ; `ResearchNextLevelRequestView::secondLaboratoryResearchTime` (`TalentMechanics::atSecondLaboratoryPace()` = ⌈durée × 100 / allure⌉, null si l'étude n'y partirait pas). Front Frontend#1659 (ac2b4b08e, main) : `normalizeResearch.ts` (`secondLaboratoryBuildTime`), `pages/research.json` `secondLab`.
+- Allures : Second centre d'innovation 50 % (`CommonTalents`, `PARALLEL_RESEARCH_SPEED` 50, plafond `TalentMechanics::PARALLEL_RESEARCH_SPEED_CAP_PERCENT`) ; Centre d'innovation jumeau (Théoricien, `TheoristTalents` `THEORIST_METHOD_9`) 80 % avec le Second centre, 40 % seul (`TWIN_LABORATORY`, `TWIN_LABORATORY_ALONE`, `TalentMechanics::secondLaboratoryPace()`). Noms affichés : `talents.json`.
+- Réseau : chaque lancement calcule le réseau de sa base (`ResearchNetworkCalculator::forBase()`, appelé par `ActivateNextResearchStudyHandler` pour chaque étude) ; logique d'éligibilité inchangée (`ResearchLabContributions::eligible()`), refactorisée par #821 (`forBaseAmong()`).
+- Centre d'innovation en travaux : toujours bloqué par le front seulement (`pages/research.json` `unavailable.locked`).
+
+Vitesse de recherche :
+- `PlayerBonuses::researchSpeedPercentFor()` : talents (dont la vitesse des recherches d'exploration, même budget) plafonnés à 25 % (`RESEARCH_SPEED_TALENT_CEILING`), alliance + talents à 45 % (`RESEARCH_SPEED_CEILING`), aucun plafond de classe plus bas (`ClassCaps`) ; puis, hors plafond, l'équipement de l'Arsenal (`GearBonuses::researchSpeedPercent`, `geared()`, DYN-431 ; nom affiché « Arsenal » / « Armory », `pages/armory.json`) et le **Courant porteur** (`updraft`, Backend#759, `UpdraftRule` : coupé par défaut, `DEFAULT_MAX_PERCENT` 100, plafond 300, réglage d'univers ; nom affiché « Courant porteur » / « Updraft », `updraft.json`) ; enfin niveaux connus de l'Archiviste et Leçons de la défaite (`Base::researchTimeOf()`). État du Courant porteur sur Redline non relevé (`research-05`).
+
+Vue Empire :
+- Backend#821 (b8bcee4e1, 14 novembre 2026, en production) : `GET /users/me/empire` sert `researches` (niveaux, valeur pour l'empire au niveau actuel et suivant, niveau suivant depuis chaque base équipée : coût, durée réseau compris, prérequis) et `researchSlots`. Front : onglet « Technologies » / « Technologies » (`pages/empire.json` `research.title`), « File commune », « Réseau de laboratoires ».
+
+Textes du jeu :
+- `pages.research.network.description` (FR « Le Centre d'innovation le plus avancé de vos bases… », EN « The most advanced Innovation Center among your bases… ») : toujours au singulier (`research-04`).
+- « Second laboratoire » (vue Empire) contre « Second centre d'innovation » (arbre, file) : `research-06`.
+
+Noms (générateur) : « Base planétaire », « Phalange de capteurs », « Contre-ogives » / « Anti-Ballistic Missiles » repris dans `research_lib.py` (le générateur gardait les anciens noms du 15 octobre et les aurait réécrits à la régénération).
+
+Hors rubrique, signalé : `economy/build-queue` (FR et EN) dit encore « Chaque planète garde sa propre file » de recherche (faux depuis #867) ; `dynasty/classes/theorist` règle 7 « sans dépasser son niveau maximum » (plus de maximum depuis #749) et prototypes d'étude et de banc d'essai désormais côte à côte (Backend#864, b4b87572d, 27 novembre, en production : `ResearchPrototypes`, la recherche compte le meilleur des deux).
