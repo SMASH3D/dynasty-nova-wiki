@@ -26,7 +26,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 ## Rules
 
-1. Ships are built at the **Orbital Dock**, on a planet or a moon. An order is only accepted if the base can pay for all of it; each unit is then paid when it enters production (see [Orbital Dock](/en/fleet/orbital-dock)).
+1. Ships are built at the **Orbital Dock**, on a planet or a moon. Each unit is paid when it enters production: you only need the first one in stock, and an order queued behind another may wait for the resources to arrive (see [Orbital Dock](/en/fleet/orbital-dock)).
 2. A ship **always costs the same**, however many you already built.
 3. The game sorts them into three families: **Civil Ships**, **Combat Ships** and **Special Ships**.
 4. Every ship has a **built-in drive**. The Cargo Shuttle, the Salvager and the Orbital Striker **switch to a better drive on their own** once that drive's research reaches a given level: their base speed and consumption change with it (table below). If several goals are met, the most advanced drive wins.

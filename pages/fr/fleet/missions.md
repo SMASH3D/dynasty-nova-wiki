@@ -4,7 +4,7 @@ locale: "fr"
 path: "fleet/missions"
 url: "https://wiki.dynastynova.com/fr/fleet/missions"
 title: "Les missions"
-description: "Les dix missions de flotte et leurs règles."
+description: "Les douze missions de flotte et leurs règles."
 tags: ["fleet"]
 published: true
 created: "2026-10-02T13:08:54.462Z"
@@ -13,19 +13,23 @@ updated: "2026-10-15T18:54:31.127Z"
 
 # Les missions
 
-> **En bref** : une flotte part toujours avec une mission. Il en existe dix : Attaque, Transport, Stationnement, Colonisation, Espionnage, Recyclage, Expédition et Destruction de lune, plus deux dépôts à la Station stellaire du système, Dépôt à la banque et Don à l'alliance. Chacune a sa cible, ses vaisseaux autorisés et ses règles.
+> **En bref** : une flotte part toujours avec une mission. Il en existe douze : Attaque, Transport, Stationnement, Colonisation, Espionnage, Recyclage, Expédition et Destruction de lune, deux dépôts à la Station stellaire du système (Dépôt à la banque et Don à l'alliance), et deux missions entre alliés (Garnison et Opération groupée). Chacune a sa cible, ses vaisseaux autorisés et ses règles.
+{.is-info}
+
+> **Paramètre d'univers** : les garnisons et les opérations groupées peuvent être ouvertes ou fermées selon l'univers.
+> Par défaut : **fermées** · Redline : **ouvertes**
 {.is-info}
 
 ## Règles
 
-1. Chaque flotte occupe un **emplacement de flotte** jusqu'à son retour (voir [Déplacements](/fr/fleet/movement)).
+1. Chaque flotte occupe un **emplacement de flotte** jusqu'à son retour (voir [Déplacements](/fr/fleet/movement)). Elle part toujours d'une base dotée d'un Dock orbital.
 2. L'hydrogène du **retour est payé au départ**, sauf pour la Colonisation et le Stationnement, qui sont des allers simples. Les deux dépôts à la Station stellaire ne consomment pas d'hydrogène : 1 h à l'aller, 1 h au retour, quelle que soit la distance.
-3. Une flotte peut être **rappelée** tant qu'elle est à l'aller ou en maintien d'expédition, sans remboursement d'hydrogène. Les dépôts à la Station stellaire ne se rappellent pas.
+3. Une flotte peut être **rappelée** tant qu'elle est à l'aller, en maintien d'expédition ou en faction de garnison, sans remboursement de l'hydrogène du vol. Les dépôts à la Station stellaire ne se rappellent pas ; l'assaut d'une opération groupée, seulement sur ordre du capitaine.
 4. **Composition** : l'Espionnage n'emporte que des Éclaireurs, le Recyclage que des Récupérateurs, la Destruction de lune que des Colossus stellaires, les dépôts que des Navettes de fret et des Cargos stellaires. La Colonisation exige au moins un Pionnier spatial. Le Collecteur solaire ne vole jamais.
 5. Une flotte ne peut pas viser la base dont elle part, sauf pour recycler le champ de ruines de sa propre position. Une planète et sa lune sont deux bases distinctes.
-6. **Vacances** : en mode vacances, vous ne pouvez envoyer aucune flotte. Un joueur en vacances ne peut recevoir ni Attaque, ni Destruction de lune, ni Transport ; l'Espionnage passe, et son rapport indique seulement que le joueur est absent.
+6. **Vacances** : en mode vacances, vous ne pouvez envoyer aucune flotte. Un joueur en vacances ne peut recevoir ni Attaque, ni Destruction de lune, ni Transport, ni Garnison ; l'Espionnage passe, et son rapport indique seulement que le joueur est absent.
 7. **Maintenance** : pendant une maintenance, l'Attaque, l'Espionnage et la Destruction de lune ne peuvent pas partir ; les flottes déjà en vol arrivent normalement.
-8. **Il n'existe ni attaque groupée, ni défense alliée** : le Stationnement ne vise que vos propres bases.
+8. **Entre alliés** : le Stationnement ne vise que vos propres bases. Pour défendre un allié, envoyez une **Garnison** ; pour attaquer à plusieurs, rejoignez une **Opération groupée**. Les règles complètes (appel à l'aide, capitaine, butin, places) sont sur la page [Alliances](/fr/players/alliances).
 9. Le joueur attaqué reçoit une **alerte 1 minute avant l'impact** d'une Attaque, jusqu'à 6 minutes avec les talents de l'[Oracle](/fr/dynasty/classes/oracle).
 10. **Retour** : la flotte rentre sur sa base de départ, qui doit encore vous appartenir et avoir un Dock orbital ; sinon elle est perdue. Ce qu'elle rapporte est déchargé même au-delà de la capacité des entrepôts.
 
@@ -43,6 +47,8 @@ updated: "2026-10-15T18:54:31.127Z"
 | **Destruction de lune** | Lune d'un autre joueur | Combat, puis tentative de destruction | Colossus stellaires seulement. Voir [Destruction de lune](/fr/combat/moon-destruction) |
 | **Dépôt à la banque** | La Station stellaire du système | Les ressources sont vendues contre des Crédits ; la flotte rentre à vide | Navettes de fret et Cargos stellaires seulement, depuis une base avec un Dock orbital. 1 h aller, 1 h retour, sans hydrogène, sans rappel. Voir [Banque stellaire](/fr/economy/stellar-bank) |
 | **Don à l'alliance** | La Station stellaire du système | La trésorerie prend ce que son plafond permet, le reste rentre avec la flotte | Mêmes conditions que le dépôt à la banque. Voir [Missions et station d'alliance](/fr/players/alliance-missions) |
+| **Garnison** | Planète ou lune d'un allié : membre de votre alliance, ou d'une alliance liée par un pacte d'alliance | La flotte monte la garde pendant 1, 2, 4, 8, 12 ou 24 h et combat aux côtés de l'hôte s'il est attaqué, puis rentre | L'hydrogène de la faction est payé au départ, comme le maintien d'une expédition. L'hôte doit accepter les garnisons et avoir une place libre (Centre logistique) ; son alliance doit avoir le palier de station qui les ouvre. Impossible vers un joueur en vacances. Voir [Alliances](/fr/players/alliances) |
+| **Opération groupée** | Le point de ralliement d'une opération de votre alliance (ou d'une alliance alliée) | La flotte se met en formation et attend ; le capitaine lance l'assaut, et toutes les flottes de l'opération attaquent ensemble | L'hydrogène de l'assaut est mis de côté à l'arrivée au point de ralliement. Soumise aux mêmes protections qu'une attaque. Voir [Alliances](/fr/players/alliances) |
 
 ## Exemple chiffré
 
@@ -55,10 +61,10 @@ Trente Éclaireurs envoyés de [2:40:8] vers [4:12:3] (distance 2 × 20 000) ave
 
 ## Pièges fréquents
 
-- **Stationnement ≠ transport** : le Stationnement ne vise que vos propres bases dotées d'un Dock orbital. Pour livrer un allié, utilisez le Transport.
+- **Stationnement ≠ transport ≠ garnison** : le Stationnement ne vise que vos propres bases dotées d'un Dock orbital. Pour livrer un allié, utilisez le Transport ; pour le défendre, la Garnison.
 - **Une attaque coûte votre protection** : la première attaque lancée met fin à vos 7 jours de protection de nouveau joueur. L'espionnage et le transport ne la retirent pas.
 - **Espionnez avant de recycler ou de coloniser** : une position jamais espionnée refuse le Recyclage et la Colonisation.
-- **Les emplacements sont limités** : chaque mission, expéditions et dépôts compris, occupe un emplacement jusqu'au retour de la flotte.
+- **Les emplacements sont limités** : chaque mission, expéditions, dépôts, garnisons et opérations compris, occupe un emplacement jusqu'au retour de la flotte.
 - **Un pacte n'empêche pas l'attaque** : contre une alliance sous pacte, l'attaque part, mais elle coûte des points de fair-play à votre alliance (voir [Pactes, fair-play et guerres](/fr/players/pacts-and-wars)).
 
 ## Pages liées
@@ -70,3 +76,4 @@ Trente Éclaireurs envoyés de [2:40:8] vers [4:12:3] (distance 2 × 20 000) ave
 - [Espionner](/fr/espionage/spying)
 - [Banque stellaire](/fr/economy/stellar-bank)
 - [Missions et station d'alliance](/fr/players/alliance-missions)
+- [Alliances](/fr/players/alliances)

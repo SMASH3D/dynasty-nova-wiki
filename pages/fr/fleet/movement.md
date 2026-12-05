@@ -24,7 +24,7 @@ updated: "2026-10-15T18:54:32.924Z"
 
 ### Emplacements de flotte
 1. Le nombre de flottes en vol en même temps est limité : **emplacements de flotte = 1 + niveau de Calcul Quantique**, plus jusqu'à 3 emplacements de talents (dont un réservé aux attaques pour l'Amiral). Voir [Les talents](/fr/dynasty/talents).
-2. Une flotte occupe son emplacement de son départ à son retour. Les expéditions, y compris pendant leur maintien, et les dépôts à la Station stellaire en occupent un. Les missiles et les sauts par [Porte de saut](/fr/fleet/jump-gate) n'en occupent pas. Le Navigateur dispose en plus de navettes, hors emplacements, pour les transports et stationnements entre ses propres bases.
+2. Une flotte occupe son emplacement de son départ à son retour. Les expéditions, y compris pendant leur maintien, et les dépôts à la Station stellaire en occupent un, comme une garnison en faction chez un allié et une flotte en formation au point de ralliement d'une [opération groupée](/fr/fleet/missions). Les missiles et les sauts par [Porte de saut](/fr/fleet/jump-gate) n'en occupent pas. Le Navigateur dispose en plus de navettes, hors emplacements, pour les transports et stationnements entre ses propres bases.
 
 ### Vitesse
 3. Vitesse d'un vaisseau = vitesse de base de son moteur × (1 + bonus × niveau de la recherche de ce moteur) : **+10 %** par niveau de Propulseur Chimique, **+20 %** de Moteur Magnétique, **+30 %** de Navigation Transdimensionnelle. Certains vaisseaux changent de moteur avec la recherche (voir [Liste des vaisseaux](/fr/fleet/ships)).
@@ -80,10 +80,14 @@ $$
 13. Les bonus de vitesse (talents personnels et talent d'alliance Propulsion coordonnée, +5 % par niveau) **divisent la durée** : +50 % = un trajet 1,5 fois plus court. Ensemble, ils plafonnent à **+60 %** ; quelques talents de trajet s'ajoutent hors plafond (retour, trajets entre vos bases, rappel).
 14. Les baisses de consommation (talents personnels et talent d'alliance Ravitaillement optimisé, 5 % par niveau) plafonnent ensemble à **45 %**, sans jamais descendre sous 1 par trajet.
 
-### Rappel et retour
+### Départ, rappel et retour
 15. Une flotte peut être **rappelée** tant qu'elle est à l'aller ou en maintien d'expédition, pas sur le chemin du retour. Les dépôts à la Station stellaire ne se rappellent pas.
-16. Une flotte rappelée rentre en autant de temps qu'elle en a déjà passé à l'aller ; une expédition rappelée pendant son maintien refait tout le trajet. Le rappel **ne rembourse pas** l'hydrogène (sauf talent du Navigateur). Une attaque rappelée ne compte plus dans la [limite d'attaques](/fr/players/attack-limit).
+16. Une flotte rappelée rentre en autant de temps qu'elle en a déjà passé à l'aller. Si un talent a changé sa vitesse en vol, ce temps est compté comme si elle avait volé à la nouvelle vitesse depuis son départ : c'est la distance parcourue qui compte. Une expédition rappelée pendant son maintien, ou une garnison rappelée pendant sa faction, refait tout le trajet ; la garnison récupère l'hydrogène des heures de faction qu'elle ne fera pas. Le rappel **ne rembourse pas** l'hydrogène (sauf talent du Navigateur). Une attaque rappelée ne compte plus dans la [limite d'attaques](/fr/players/attack-limit).
 17. Au retour, la flotte se pose sur sa base de départ, avec sa cargaison, même au-delà de la capacité des entrepôts. **Il faut que cette base vous appartienne encore et ait un Dock orbital** : sinon, la flotte est perdue.
+18. **Aucune flotte ne part d'une base sans Dock orbital** (niveau 1 au moins), pas même pour un Stationnement : rappelée, elle n'aurait nulle part où se poser. Les vaisseaux qui accompagnent un Pionnier spatial restent donc sur la nouvelle colonie jusqu'à ce qu'elle ait son Dock.
+19. Une flotte lancée dans l'assaut d'une [opération groupée](/fr/fleet/missions) ne se rappelle que sur ordre de son capitaine. Rappelée en route vers le point de ralliement, elle récupère l'hydrogène mis de côté pour l'assaut.
+20. Avant que vous confirmiez un rappel, le jeu indique **l'heure à laquelle la flotte serait de retour**. Pour toutes vos flottes, il affiche aussi l'heure de retour prévue.
+21. Une flotte d'un autre joueur qui arrive chez vous montre son **heure d'arrivée, pas son heure de départ** : vous ne pouvez pas en déduire sa vitesse ni son heure de retour.
 
 ## Exemple chiffré
 
@@ -121,6 +125,7 @@ Des talents ajoutent des ordres de vol : changer de vitesse en vol (Relance à 1
 - **Le retour se paie au départ** : prévoyez l'hydrogène de l'aller-retour avant d'attaquer, et la place dans les soutes pour le transporter.
 - **Rappeler ne rembourse rien** : l'hydrogène dépensé est perdu.
 - **Ne retirez pas le Dock orbital d'une base qui attend une flotte** : sans Dock à l'arrivée, la flotte qui rentre est perdue.
+- **Une colonie sans Dock garde ses vaisseaux** : l'escorte d'un Pionnier spatial ne peut pas repartir avant la construction d'un Dock orbital sur la nouvelle colonie.
 - **Pensez au bord de la carte** : la galaxie la plus proche n'est pas toujours celle qu'on croit.
 - **Calcul Quantique limite vos flottes** : au niveau 2, seulement 3 flottes en vol, expéditions et dépôts compris.
 
