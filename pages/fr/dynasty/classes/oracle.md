@@ -8,7 +8,7 @@ description: "La classe de l'information anticipée, exclusive à L'Accord : Vei
 tags: ["dynasty"]
 published: true
 created: "2026-10-06T10:29:46.872Z"
-updated: "2026-10-15T18:57:26.611Z"
+updated: "2026-12-05T17:07:53.867Z"
 ---
 
 # L'Oracle

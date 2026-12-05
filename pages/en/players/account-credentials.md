@@ -8,7 +8,7 @@ description: "Changing your pseudo, email address or password: where, on what co
 tags: ["players"]
 published: false
 created: "2026-10-30T20:31:13.710Z"
-updated: "2026-10-30T20:31:15.516Z"
+updated: "2026-12-05T17:06:37.126Z"
 ---
 
 # Pseudo, email and password

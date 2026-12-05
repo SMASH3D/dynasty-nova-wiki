@@ -8,7 +8,7 @@ description: "Tous les bâtiments : rôle, coût, facteur, prérequis."
 tags: ["economy"]
 published: true
 created: "2026-10-02T13:08:26.048Z"
-updated: "2026-10-15T18:54:08.675Z"
+updated: "2026-12-05T17:08:18.574Z"
 game_version: "Serveur 2.1.0 · Client 3.1.0"
 ---
 

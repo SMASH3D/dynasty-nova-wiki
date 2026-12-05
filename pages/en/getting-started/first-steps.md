@@ -8,7 +8,7 @@ description: "The first things to do on your planet."
 tags: ["getting-started"]
 published: true
 created: "2026-10-02T13:10:06.643Z"
-updated: "2026-10-02T16:37:25.500Z"
+updated: "2026-12-05T17:06:17.577Z"
 ---
 
 # First steps

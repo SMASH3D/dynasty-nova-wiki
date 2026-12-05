@@ -8,7 +8,7 @@ description: "Inviter des joueurs et être récompensé."
 tags: ["misc"]
 published: true
 created: "2026-10-02T13:10:00.213Z"
-updated: "2026-10-02T16:37:21.181Z"
+updated: "2026-12-05T17:09:24.236Z"
 ---
 
 # Parrainage

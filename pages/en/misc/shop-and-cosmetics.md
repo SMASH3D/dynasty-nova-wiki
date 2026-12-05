@@ -1,10 +1,14 @@
 ---
+wiki_id: 190
 locale: "en"
 path: "misc/shop-and-cosmetics"
 title: "Shop and cosmetics"
 description: "What the shop sells, where each cosmetic is worn, the showcase rotation, the Atelier and codes."
 tags: ["misc"]
 published: false
+url: "https://wiki.dynastynova.com/en/misc/shop-and-cosmetics"
+updated: "2026-12-05T17:10:25.228Z"
+created: "2026-12-05T17:10:23.755Z"
 ---
 
 # Shop and cosmetics

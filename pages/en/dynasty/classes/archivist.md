@@ -8,7 +8,7 @@ description: "The Archivist's class tree: Memory, Wreck, Registry."
 tags: ["dynasty"]
 published: true
 created: "2026-10-06T10:30:11.381Z"
-updated: "2026-10-15T18:56:53.227Z"
+updated: "2026-12-05T17:05:11.042Z"
 ---
 
 # The Archivist

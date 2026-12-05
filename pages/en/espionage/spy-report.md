@@ -8,7 +8,7 @@ description: "The report sections, what unlocks them, and the intrusion alert."
 tags: ["espionage"]
 published: true
 created: "2026-10-02T13:11:46.231Z"
-updated: "2026-10-15T18:52:59.332Z"
+updated: "2026-12-05T17:05:57.331Z"
 ---
 
 # Reading a spy report

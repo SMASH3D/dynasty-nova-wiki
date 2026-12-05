@@ -8,7 +8,7 @@ description: "Cost, energy and output of every building, level by level."
 tags: ["economy"]
 published: true
 created: "2026-10-15T16:14:31.297Z"
-updated: "2026-10-15T16:27:25.311Z"
+updated: "2026-12-05T17:05:37.368Z"
 ---
 
 # Appendix: buildings level by level

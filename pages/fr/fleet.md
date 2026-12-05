@@ -8,7 +8,7 @@ description: "Vaisseaux, déplacements et missions."
 tags: ["fleet"]
 published: true
 created: "2026-10-02T13:08:44.894Z"
-updated: "2026-10-15T18:54:38.930Z"
+updated: "2026-12-05T17:08:59.343Z"
 ---
 
 # Flotte

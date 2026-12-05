@@ -8,7 +8,7 @@ description: "Inviting players and earning rewards."
 tags: ["misc"]
 published: true
 created: "2026-10-02T13:12:20.386Z"
-updated: "2026-10-02T16:38:54.927Z"
+updated: "2026-12-05T17:06:35.091Z"
 ---
 
 # Referral

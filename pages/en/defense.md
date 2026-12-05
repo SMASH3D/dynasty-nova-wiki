@@ -8,7 +8,7 @@ description: "Planetary defenses and missiles."
 tags: ["defense"]
 published: true
 created: "2026-10-02T13:11:17.597Z"
-updated: "2026-10-15T18:52:42.079Z"
+updated: "2026-12-05T17:05:06.668Z"
 ---
 
 # Defense

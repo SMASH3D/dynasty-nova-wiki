@@ -8,7 +8,7 @@ description: "La classe de l'environnement, exclusive à L'Accord : Thermie, Cro
 tags: ["dynasty"]
 published: true
 created: "2026-10-06T10:29:51.224Z"
-updated: "2026-10-21T16:00:45.624Z"
+updated: "2026-12-05T17:07:58.473Z"
 ---
 
 # Le Symbiote

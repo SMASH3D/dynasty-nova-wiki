@@ -8,7 +8,7 @@ description: "Changer de pseudo, d'adresse e-mail ou de mot de passe : où, à q
 tags: ["players"]
 published: false
 created: "2026-10-30T20:31:32.436Z"
-updated: "2026-10-30T20:31:33.918Z"
+updated: "2026-12-05T17:09:26.033Z"
 ---
 
 # Pseudo, e-mail et mot de passe

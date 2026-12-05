@@ -8,7 +8,7 @@ description: "What sets Dynasty Nova apart from OGame."
 tags: ["getting-started"]
 published: true
 created: "2026-10-02T13:10:14.677Z"
-updated: "2026-11-05T10:48:20.790Z"
+updated: "2026-12-05T17:06:13.512Z"
 ---
 
 # Coming from OGame?

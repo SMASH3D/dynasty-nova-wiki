@@ -8,7 +8,7 @@ description: "Réponses courtes aux questions fréquentes."
 tags: ["getting-started"]
 published: true
 created: "2026-10-02T13:08:00.798Z"
-updated: "2026-11-05T10:48:11.472Z"
+updated: "2026-12-05T17:09:04.383Z"
 ---
 
 # FAQ

@@ -8,7 +8,7 @@ description: "The environment class, exclusive to The Accord: Thermal, Growth an
 tags: ["dynasty"]
 published: true
 created: "2026-10-06T10:30:25.107Z"
-updated: "2026-10-21T16:00:25.330Z"
+updated: "2026-12-05T17:05:19.387Z"
 ---
 
 # The Symbiote

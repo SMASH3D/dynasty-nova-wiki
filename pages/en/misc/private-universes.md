@@ -8,7 +8,7 @@ description: "Creating and running your own Dynasty Nova universe."
 tags: ["misc"]
 published: true
 created: "2026-10-02T17:41:41.426Z"
-updated: "2026-10-06T08:08:34.230Z"
+updated: "2026-12-05T17:06:33.032Z"
 ---
 
 # Private universes

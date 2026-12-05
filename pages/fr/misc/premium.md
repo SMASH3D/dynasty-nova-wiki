@@ -8,7 +8,7 @@ description: "Ce que le Premium et les Points stellaires apportent, et leurs pri
 tags: ["misc"]
 published: true
 created: "2026-10-02T13:09:56.364Z"
-updated: "2026-10-06T08:08:42.589Z"
+updated: "2026-12-05T17:09:20.608Z"
 game_version: "Serveur 2.1.0 · Client 3.1.0"
 ---
 

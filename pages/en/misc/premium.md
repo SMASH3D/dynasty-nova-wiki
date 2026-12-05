@@ -8,7 +8,7 @@ description: "What Premium and Stellar Points provide, and their prices."
 tags: ["misc"]
 published: true
 created: "2026-10-02T13:12:16.095Z"
-updated: "2026-10-06T08:08:32.910Z"
+updated: "2026-12-05T17:06:30.929Z"
 game_version: "Serveur 2.1.0 · Client 3.1.0"
 ---
 

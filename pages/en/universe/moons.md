@@ -8,7 +8,7 @@ description: "Moon formation, Lunar base and fields."
 tags: ["universe"]
 published: true
 created: "2026-10-02T13:10:32.724Z"
-updated: "2026-10-21T16:00:38.934Z"
+updated: "2026-12-05T17:07:14.002Z"
 ---
 
 # Moons

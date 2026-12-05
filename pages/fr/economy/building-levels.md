@@ -8,7 +8,7 @@ description: "Coût, énergie et production de chaque bâtiment, niveau par nive
 tags: ["economy"]
 published: true
 created: "2026-10-15T16:14:28.366Z"
-updated: "2026-10-15T16:27:39.188Z"
+updated: "2026-12-05T17:08:16.729Z"
 ---
 
 # Annexe : les bâtiments niveau par niveau

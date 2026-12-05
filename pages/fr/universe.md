@@ -8,7 +8,7 @@ description: "Univers, coordonnées, planètes et lunes."
 tags: ["universe"]
 published: true
 created: "2026-10-02T13:08:02.806Z"
-updated: "2026-10-15T18:55:12.435Z"
+updated: "2026-12-05T17:10:08.944Z"
 ---
 
 # Univers et planètes

@@ -8,7 +8,7 @@ description: "Building ships and defenses: queues, payment, delivery, build time
 tags: ["fleet"]
 published: true
 created: "2026-10-02T13:11:07.986Z"
-updated: "2026-10-15T19:28:26.518Z"
+updated: "2026-12-05T17:06:07.687Z"
 ---
 
 # Orbital Dock (shipyard)

@@ -1,4 +1,5 @@
 ---
+wiki_id: 193
 locale: "fr"
 path: "economy/updraft"
 url: "https://wiki.dynastynova.com/fr/economy/updraft"
@@ -6,6 +7,8 @@ title: "Courant porteur"
 description: "Le bonus de rattrapage des joueurs arrivés tard : production, construction et recherche plus rapides jusqu'à la médiane de l'univers."
 tags: ["economy"]
 published: false
+updated: "2026-12-05T17:10:32.576Z"
+created: "2026-12-05T17:10:31.181Z"
 ---
 
 # Courant porteur

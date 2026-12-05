@@ -8,7 +8,7 @@ description: "Les douze missions de flotte et leurs règles."
 tags: ["fleet"]
 published: true
 created: "2026-10-02T13:08:54.462Z"
-updated: "2026-10-15T18:54:31.127Z"
+updated: "2026-12-05T17:08:50.505Z"
 ---
 
 # Les missions

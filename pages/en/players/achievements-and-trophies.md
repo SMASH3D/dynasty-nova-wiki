@@ -1,4 +1,5 @@
 ---
+wiki_id: 191
 locale: "en"
 path: "players/achievements-and-trophies"
 url: "https://wiki.dynastynova.com/en/players/achievements-and-trophies"
@@ -6,6 +7,8 @@ title: "Achievements, trophies and titles"
 description: "Achievements and their ranking, career trophies and their tiers, the badge showcase and the title worn."
 tags: ["players"]
 published: false
+updated: "2026-12-05T17:10:27.608Z"
+created: "2026-12-05T17:10:26.274Z"
 ---
 
 # Achievements, trophies and titles

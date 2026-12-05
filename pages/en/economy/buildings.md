@@ -8,7 +8,7 @@ description: "All buildings: role, cost, factor, requirements."
 tags: ["economy"]
 published: true
 created: "2026-10-02T13:10:42.469Z"
-updated: "2026-10-15T18:52:44.907Z"
+updated: "2026-12-05T17:05:39.268Z"
 game_version: "Serveur 2.1.0 · Client 3.1.0"
 ---
 

@@ -8,7 +8,7 @@ description: "The Navigator's class tree: Thrust, Lines and Freight."
 tags: ["dynasty"]
 published: true
 created: "2026-10-06T10:30:18.119Z"
-updated: "2026-10-15T18:56:58.088Z"
+updated: "2026-12-05T17:05:17.083Z"
 ---
 
 # The Navigator

@@ -1,4 +1,5 @@
 ---
+wiki_id: 187
 locale: "en"
 path: "combat/garrisons-and-operations"
 url: "https://wiki.dynastynova.com/en/combat/garrisons-and-operations"
@@ -6,6 +7,8 @@ title: "Garrisons and grouped operations"
 description: "Defend an ally with a garrison, attack together with a grouped operation."
 tags: ["combat"]
 published: false
+updated: "2026-12-05T17:10:17.113Z"
+created: "2026-12-05T17:10:15.365Z"
 ---
 
 # Garrisons and grouped operations

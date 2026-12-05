@@ -8,7 +8,7 @@ description: "The 7 quest grades, their goals and rewards."
 tags: ["getting-started"]
 published: true
 created: "2026-10-02T13:10:08.766Z"
-updated: "2026-10-06T10:30:54.904Z"
+updated: "2026-12-05T17:06:22.032Z"
 ---
 
 # The tutorial (quests)

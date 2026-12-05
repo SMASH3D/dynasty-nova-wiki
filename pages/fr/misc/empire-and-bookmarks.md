@@ -8,7 +8,7 @@ description: "Suivre toutes ses planètes et ses positions favorites."
 tags: ["misc"]
 published: true
 created: "2026-10-02T13:09:58.273Z"
-updated: "2026-10-02T16:37:19.622Z"
+updated: "2026-12-05T17:09:16.837Z"
 ---
 
 # Vue Empire et favoris

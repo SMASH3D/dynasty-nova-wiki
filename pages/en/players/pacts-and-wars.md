@@ -8,7 +8,7 @@ description: "Relations between alliances."
 tags: ["players"]
 published: true
 created: "2026-10-02T13:12:04.063Z"
-updated: "2026-10-15T18:53:25.275Z"
+updated: "2026-12-05T17:06:51.168Z"
 ---
 
 # Pacts, fair play and wars

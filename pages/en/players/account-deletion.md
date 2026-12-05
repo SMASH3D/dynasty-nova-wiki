@@ -8,7 +8,7 @@ description: "Asking for your account to be deleted, cancelling it, and what it 
 tags: ["players"]
 published: true
 created: "2026-10-21T16:00:31.842Z"
-updated: "2026-10-21T16:00:33.172Z"
+updated: "2026-12-05T17:06:39.290Z"
 ---
 
 # Deleting your account

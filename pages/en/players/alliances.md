@@ -8,7 +8,7 @@ description: "Founding, joining and running an alliance."
 tags: ["players"]
 published: true
 created: "2026-10-02T13:12:02.204Z"
-updated: "2026-10-15T18:53:17.924Z"
+updated: "2026-12-05T17:06:43.480Z"
 game_version: "Serveur 2.1.0 · Client 3.1.0"
 ---
 

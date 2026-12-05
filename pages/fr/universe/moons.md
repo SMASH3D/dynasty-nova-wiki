@@ -8,7 +8,7 @@ description: "Formation des lunes, Base lunaire et cases."
 tags: ["universe"]
 published: true
 created: "2026-10-02T13:08:16.183Z"
-updated: "2026-10-21T16:00:58.903Z"
+updated: "2026-12-05T17:10:02.472Z"
 ---
 
 # Les lunes

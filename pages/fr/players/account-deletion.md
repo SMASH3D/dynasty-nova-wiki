@@ -8,7 +8,7 @@ description: "Demander la suppression de son compte, l'annuler, et ce qu'elle em
 tags: ["players"]
 published: true
 created: "2026-10-21T16:00:52.017Z"
-updated: "2026-10-21T16:00:53.277Z"
+updated: "2026-12-05T17:09:27.817Z"
 ---
 
 # Supprimer son compte

@@ -8,7 +8,7 @@ description: "Costs, durations, production and points."
 tags: ["economy"]
 published: true
 created: "2026-10-02T13:10:44.388Z"
-updated: "2026-10-15T19:28:24.872Z"
+updated: "2026-12-05T17:05:43.334Z"
 ---
 
 # Economy formulas

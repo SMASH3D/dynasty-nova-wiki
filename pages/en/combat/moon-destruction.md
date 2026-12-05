@@ -8,7 +8,7 @@ description: "Destroying a moon with Stellar Colossi."
 tags: ["combat"]
 published: true
 created: "2026-10-02T13:11:40.153Z"
-updated: "2026-10-15T18:52:31.608Z"
+updated: "2026-12-05T17:04:53.391Z"
 game_version: "Serveur 2.1.0 · Client 3.1.0"
 ---
 

@@ -8,7 +8,7 @@ description: "Noms des unités en français, anglais et espagnol, et équivalent
 tags: ["getting-started", "glossaire"]
 published: true
 created: "2026-10-02T13:07:57.028Z"
-updated: "2026-10-02T16:35:54.289Z"
+updated: "2026-12-05T17:09:09.184Z"
 ---
 
 # Glossaire et nomenclature

@@ -8,7 +8,7 @@ description: "Planning an attack with the simulator."
 tags: ["combat"]
 published: true
 created: "2026-10-02T13:11:38.050Z"
-updated: "2026-10-15T18:52:34.412Z"
+updated: "2026-12-05T17:04:56.834Z"
 ---
 
 # Battle simulator

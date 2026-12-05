@@ -8,7 +8,7 @@ description: "Construire vaisseaux et défenses : files, paiement, livraison, du
 tags: ["fleet"]
 published: true
 created: "2026-10-02T13:08:50.428Z"
-updated: "2026-10-15T19:28:18.335Z"
+updated: "2026-12-05T17:08:54.883Z"
 ---
 
 # Dock orbital (chantier)

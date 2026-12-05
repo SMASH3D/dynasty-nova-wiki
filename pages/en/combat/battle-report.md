@@ -8,7 +8,7 @@ description: "Understanding each part of the battle report."
 tags: ["combat"]
 published: true
 created: "2026-10-02T13:11:30.068Z"
-updated: "2026-10-15T18:52:25.027Z"
+updated: "2026-12-05T17:04:49.208Z"
 ---
 
 # Reading a battle report

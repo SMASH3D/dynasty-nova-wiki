@@ -8,7 +8,7 @@ description: "Les 7 grades de quêtes, leurs objectifs et leurs récompenses."
 tags: ["getting-started"]
 published: true
 created: "2026-10-02T13:07:53.225Z"
-updated: "2026-10-06T10:31:08.930Z"
+updated: "2026-12-05T17:09:11.090Z"
 ---
 
 # Le didacticiel (quêtes)

@@ -8,7 +8,7 @@ description: "Classements, protections, alliances et règlement."
 tags: ["players"]
 published: true
 created: "2026-10-02T13:09:31.166Z"
-updated: "2026-10-21T16:00:56.948Z"
+updated: "2026-12-05T17:09:45.478Z"
 ---
 
 # Joueurs et règles

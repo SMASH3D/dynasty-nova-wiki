@@ -8,7 +8,7 @@ description: "Arbre de classe du Navigateur : Poussée, Lignes et Fret."
 tags: ["dynasty"]
 published: true
 created: "2026-10-06T10:29:44.757Z"
-updated: "2026-10-15T18:57:24.923Z"
+updated: "2026-12-05T17:07:51.636Z"
 ---
 
 # Le Navigateur

@@ -8,7 +8,7 @@ description: "Rounds, shots, shields, explosions and outcome."
 tags: ["combat"]
 published: true
 created: "2026-10-02T13:11:27.663Z"
-updated: "2026-10-15T18:52:29.924Z"
+updated: "2026-12-05T17:04:51.373Z"
 ---
 
 # How combat works

@@ -8,7 +8,7 @@ description: "Les prérequis de chaque bâtiment, recherche et unité."
 tags: ["research"]
 published: true
 created: "2026-10-02T13:08:41.100Z"
-updated: "2026-10-15T18:54:56.113Z"
+updated: "2026-12-05T17:09:49.515Z"
 ---
 
 # Arbre technologique

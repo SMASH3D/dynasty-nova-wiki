@@ -8,7 +8,7 @@ description: "What a universe is and its settings."
 tags: ["universe"]
 published: true
 created: "2026-10-02T13:10:20.972Z"
-updated: "2026-10-15T18:53:46.623Z"
+updated: "2026-12-05T17:07:17.992Z"
 ---
 
 # Universes

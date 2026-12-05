@@ -8,7 +8,7 @@ description: "Tracking all your planets and favourite positions."
 tags: ["misc"]
 published: true
 created: "2026-10-02T13:12:18.422Z"
-updated: "2026-10-02T16:38:53.469Z"
+updated: "2026-12-05T17:06:27.371Z"
 ---
 
 # Empire view and bookmarks

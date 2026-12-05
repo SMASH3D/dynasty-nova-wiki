@@ -8,7 +8,7 @@ description: "The Energetician's class tree: Overdrive, Plants, Continuity."
 tags: ["dynasty"]
 published: true
 created: "2026-10-06T10:30:15.907Z"
-updated: "2026-10-30T20:31:02.506Z"
+updated: "2026-12-05T17:05:15.018Z"
 ---
 
 # The Energetician

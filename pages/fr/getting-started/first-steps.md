@@ -8,7 +8,7 @@ description: "Les premières actions à faire sur votre planète."
 tags: ["getting-started"]
 published: true
 created: "2026-10-02T13:07:51.378Z"
-updated: "2026-10-02T16:35:51.128Z"
+updated: "2026-12-05T17:09:06.901Z"
 ---
 
 # Premiers pas

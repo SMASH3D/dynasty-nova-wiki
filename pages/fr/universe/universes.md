@@ -8,7 +8,7 @@ description: "Ce qu'est un univers et ses réglages."
 tags: ["universe"]
 published: true
 created: "2026-10-02T13:08:04.689Z"
-updated: "2026-10-15T18:55:11.117Z"
+updated: "2026-12-05T17:10:07.168Z"
 ---
 
 # Les univers

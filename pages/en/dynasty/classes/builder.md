@@ -8,7 +8,7 @@ description: "The Builder's class tree: Lode, Yard, Foundry."
 tags: ["dynasty"]
 published: true
 created: "2026-10-06T10:30:13.759Z"
-updated: "2026-10-21T16:00:23.609Z"
+updated: "2026-12-05T17:05:13.112Z"
 ---
 
 # The Builder

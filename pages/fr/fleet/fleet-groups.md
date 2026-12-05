@@ -1,4 +1,5 @@
 ---
+wiki_id: 194
 locale: "fr"
 path: "fleet/fleet-groups"
 url: "https://wiki.dynastynova.com/fr/fleet/fleet-groups"
@@ -6,6 +7,8 @@ title: "Groupes de flotte"
 description: "Enregistrer une composition, sa mission et sa cible, puis la lancer en un clic."
 tags: ["fleet"]
 published: false
+updated: "2026-12-05T17:10:35.029Z"
+created: "2026-12-05T17:10:33.704Z"
 ---
 
 # Groupes de flotte

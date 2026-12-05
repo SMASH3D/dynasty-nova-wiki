@@ -8,7 +8,7 @@ description: "La classe défensive de L'Héritage : Muraille, Relève et Silo."
 tags: ["dynasty"]
 published: true
 created: "2026-10-06T10:29:55.451Z"
-updated: "2026-10-15T18:57:33.704Z"
+updated: "2026-12-05T17:08:03.448Z"
 ---
 
 # Le Vétéran

@@ -8,7 +8,7 @@ description: "Where experience comes from, and how it raises your level and your
 tags: ["dynasty"]
 published: true
 created: "2026-10-30T20:31:02.778Z"
-updated: "2026-10-30T20:31:04.774Z"
+updated: "2026-12-05T17:05:30.484Z"
 ---
 
 # Experience and level

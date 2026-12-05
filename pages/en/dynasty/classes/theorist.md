@@ -8,7 +8,7 @@ description: "The Theorist's class tree: Method, Network, Prototypes."
 tags: ["dynasty"]
 published: true
 created: "2026-10-06T10:30:27.452Z"
-updated: "2026-10-21T16:00:26.928Z"
+updated: "2026-12-05T17:05:21.700Z"
 ---
 
 # The Theorist

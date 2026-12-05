@@ -8,7 +8,7 @@ description: "Technologies et arbre technologique."
 tags: ["research"]
 published: true
 created: "2026-10-02T13:08:37.421Z"
-updated: "2026-10-15T18:54:59.334Z"
+updated: "2026-12-05T17:09:53.335Z"
 ---
 
 # Recherche

@@ -8,7 +8,7 @@ description: "Unit names in English, French and Spanish, with OGame equivalents.
 tags: ["getting-started", "glossary"]
 published: true
 created: "2026-10-02T13:10:12.762Z"
-updated: "2026-10-02T16:37:28.623Z"
+updated: "2026-12-05T17:06:19.931Z"
 ---
 
 # Glossary and naming

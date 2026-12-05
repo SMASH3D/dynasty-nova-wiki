@@ -8,7 +8,7 @@ description: "D'où vient l'expérience, comment elle fait monter votre niveau e
 tags: ["dynasty"]
 published: true
 created: "2026-10-30T20:31:21.434Z"
-updated: "2026-10-30T20:31:23.812Z"
+updated: "2026-12-05T17:08:09.932Z"
 ---
 
 # Expérience et niveau

@@ -1,4 +1,5 @@
 ---
+wiki_id: 196
 locale: "fr"
 path: "players/achievements-and-trophies"
 url: "https://wiki.dynastynova.com/fr/players/achievements-and-trophies"
@@ -6,6 +7,8 @@ title: "Hauts faits, trophées et titres"
 description: "Les hauts faits et leur classement, les trophées de carrière et leurs paliers, la vitrine d'insignes et le titre porté."
 tags: ["players"]
 published: false
+updated: "2026-12-05T17:10:40.303Z"
+created: "2026-12-05T17:10:38.668Z"
 ---
 
 # Hauts faits, trophées et titres

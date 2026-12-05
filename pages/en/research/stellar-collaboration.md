@@ -8,7 +8,7 @@ description: "Networking your Innovation Centers."
 tags: ["research"]
 published: true
 created: "2026-10-02T13:10:59.894Z"
-updated: "2026-10-15T18:53:31.021Z"
+updated: "2026-12-05T17:06:59.512Z"
 game_version: "Serveur 2.1.0 · Client 3.1.0"
 ---
 

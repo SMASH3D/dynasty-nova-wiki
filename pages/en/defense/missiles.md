@@ -8,7 +8,7 @@ description: "Ballistic Arsenal, Anti-Ballistic Missiles and Long-Range Warheads
 tags: ["defense", "missiles"]
 published: true
 created: "2026-10-02T13:11:23.628Z"
-updated: "2026-10-15T18:52:39.425Z"
+updated: "2026-12-05T17:05:02.972Z"
 game_version: "Serveur 2.1.0 · Client 3.1.0"
 ---
 
