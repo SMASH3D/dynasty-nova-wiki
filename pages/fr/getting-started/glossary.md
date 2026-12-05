@@ -18,9 +18,9 @@ updated: "2026-10-02T16:35:54.289Z"
 
 ## Règles
 
-1. Les noms ci-dessous sont **ceux qu'affiche le jeu**, relevés le 2 octobre 2026. Le wiki les reprend tels quels, même quand ils diffèrent d'une langue à l'autre (exemple : « Systèmes Photoniques » en français, « Laser Technology » en anglais).
+1. Les noms ci-dessous sont **ceux qu'affiche le jeu**, relevés le 2 octobre 2026 et revus le 5 décembre 2026. Le wiki les reprend tels quels, même quand ils diffèrent d'une langue à l'autre (exemple : « Systèmes Photoniques » en français, « Laser Technology » en anglais).
 2. Le **code** est l'identifiant technique de l'unité. Il ne change pas avec la langue. Il est utile pour s'y retrouver entre les langues ou dans le simulateur.
-3. **Les vaisseaux ne sont pas encore traduits** : le jeu affiche leur nom français dans toutes les langues. Le wiki anglais utilise en attendant une traduction provisoire, indiquée en italique.
+3. **Les vaisseaux sont traduits** depuis le 24 octobre 2026 : le jeu affiche leur nom dans chaque langue. Les noms anglais sont ceux que le wiki utilisait déjà à titre provisoire.
 
 ## Données détaillées
 
@@ -46,7 +46,27 @@ updated: "2026-10-02T16:35:54.289Z"
 | Abandonnée | Abandoned | Abandonada | Planète abandonnée par son propriétaire |
 | Déficit d'énergie | Energy shortage | Déficit de energía | Production ralentie faute d'énergie |
 | Bonus de position | Position bonus | Bonificación de posición | Bonus de production des colonies selon leur position |
-| Doctrine d'alliance | Alliance doctrine | Doctrina de alianza | Bonus de production lié à l'alliance |
+| Doctrine d'alliance | Alliance doctrine | Doctrina de alianza | Bonus de l'arbre de doctrine de votre alliance, payé en points de doctrine gagnés avec ses niveaux |
+| Dynastie | Dynasty | Dinastía | Peuple choisi à l'arrivée dans un univers, définitif |
+| Classe | Class | Clase | Métier choisi dans sa dynastie, porte l'arbre de talents |
+| Maîtrise de classe | Class mastery | Maestría de clase | Progression dans sa classe, donne les points de classe |
+| Talents | Talents | Talentos | Bonus achetés avec les points de talent |
+| Crédits | Credits | Créditos | Monnaie de la Banque stellaire, propre à chaque univers, ne s'achète pas |
+| Station stellaire | Stellar Station | Estación estelar | Dernière ligne de chaque système : banque et trésorerie d'alliance |
+| Garnison | Garrison | Guarnición | Flotte qui monte la garde chez un allié (univers qui l'ouvrent) |
+| Appels à l'aide | Calls for help | Llamadas de auxilio | Demande de renforts adressée à l'alliance (univers qui l'ouvrent) |
+| Opération groupée | Grouped operation | Operación conjunta | Attaque menée à plusieurs (univers qui l'ouvrent) |
+| Groupes de flotte | Fleet groups | Grupos de flota | Compositions enregistrées, lancées en un clic |
+| Courant porteur | Updraft | Corriente favorable | Bonus de rattrapage sous la médiane de l'univers (univers qui l'ouvrent) |
+| Trophées | Trophies | Trofeos | Récompenses de carrière par univers (univers qui les ouvrent) |
+| Titres | Titles | Títulos | Titre porté sous son nom, gagné ou acheté |
+| Point du jour | Daily point | Punto del día | Point stellaire à récupérer chaque jour en boutique |
+| Codes cadeaux | Gift codes | Códigos de regalo | Codes publiés sur les réseaux, qui donnent des Points stellaires |
+| Code promo | Promo code | Código promocional | Réduction en pourcentage sur un achat en euros |
+| Atelier | Atelier | Taller | Cosmétiques proposés par les joueurs, ou faits sur mesure |
+| Thèmes | Themes | Temas | Couleurs de l'interface, achetées en boutique |
+| Vue Empire | Empire | Imperio | Toutes ses bases sur une page (Premium) |
+| Favoris | Bookmarks | Favoritos | Positions marquées d'une étoile, avec une note |
 
 ### Bâtiments
 
@@ -98,26 +118,22 @@ updated: "2026-10-02T16:35:54.289Z"
 
 ### Vaisseaux
 
-Le jeu affiche le nom français dans toutes les langues. Les noms anglais sont provisoires et servent aussi au wiki espagnol en attendant la traduction officielle.
-
-| Français (jeu) | Anglais (provisoire) | Code |
-|---|---|---|
-| Navette de fret | *Cargo Shuttle* | small_cargo |
-| Cargo stellaire | *Stellar Freighter* | large_cargo |
-| Pionnier spatial | *Space Pioneer* | colony_ship |
-| Récupérateur | *Salvager* | recycler |
-| Éclaireur | *Scout* | espionage_probe |
-| Collecteur solaire | *Solar Collector* | solar_satellite |
-| Intercepteur | *Interceptor* | light_fighter |
-| Assaillant | *Assailant* | heavy_fighter |
-| Corvette | *Corvette* | cruiser |
-| Cuirassé | *Battleship* | battleship |
-| Frappe-orbital | *Orbital Striker* | bomber |
-| Prédateur | *Predator* | predator |
-| Annihilateur | *Annihilator* | destroyer |
-| Colossus stellaire | Stellar Colossus | battle_cruiser |
-
-« Stellar Colossus » est déjà utilisé par les textes anglais du jeu.
+| Français | Anglais | Espagnol | Code |
+|---|---|---|---|
+| Navette de fret | Cargo Shuttle | Lanzadera de carga | small_cargo |
+| Cargo stellaire | Stellar Freighter | Carguero estelar | large_cargo |
+| Pionnier spatial | Space Pioneer | Pionero espacial | colony_ship |
+| Récupérateur | Salvager | Recuperador | recycler |
+| Éclaireur | Scout | Explorador | espionage_probe |
+| Collecteur solaire | Solar Collector | Colector solar | solar_satellite |
+| Intercepteur | Interceptor | Interceptor | light_fighter |
+| Assaillant | Assailant | Asaltante | heavy_fighter |
+| Corvette | Corvette | Corbeta | cruiser |
+| Cuirassé | Battleship | Acorazado | battleship |
+| Frappe-orbital | Orbital Striker | Bombardero orbital | bomber |
+| Prédateur | Predator | Depredador | predator |
+| Annihilateur | Annihilator | Aniquilador | destroyer |
+| Colossus stellaire | Stellar Colossus | Coloso estelar | battle_cruiser |
 
 ### Défenses et missiles
 
@@ -146,6 +162,10 @@ Le jeu affiche le nom français dans toutes les langues. Les noms anglais sont p
 | Expédition | Expedition | Expedición | expedition |
 | Recyclage | Recycling | Reciclaje | recycle |
 | Destruction de lune | Moon destruction | Destrucción de luna | destroy |
+| Dépôt à la banque | Bank deposit | Depósito en el banco | bank_deposit |
+| Don à l'alliance | Alliance donation | Donación a la alianza | alliance_deposit |
+| Garnison | Garrison | Guarnición | station |
+| Opération groupée | Grouped operation | Operación conjunta | operation |
 
 ## Pièges fréquents
 
@@ -153,6 +173,8 @@ Le jeu affiche le nom français dans toutes les langues. Les noms anglais sont p
 - **Les codes ne suivent pas les noms** : `battle_cruiser` désigne le Colossus stellaire, pas un croiseur ; `shipyard` est le Dock orbital.
 - **Les noms anglais des recherches** ne sont pas la traduction des noms français. Pour passer d'une langue à l'autre, fiez-vous au code.
 - **Champ de ruines** : c'est le nom que le jeu donne, en français, aux débris laissés par un combat.
+- **Stationnement ou Garnison ?** Le Stationnement (`deploy`) déplace vos vaisseaux vers une autre de vos planètes. La Garnison (`station`) les envoie monter la garde chez un allié, puis ils rentrent.
+- **Crédits ou Points stellaires ?** Les Crédits de la Banque stellaire se gagnent en vendant des ressources et ne s'achètent pas. Les Points stellaires sont la monnaie de la boutique.
 
 ## Pages liées
 

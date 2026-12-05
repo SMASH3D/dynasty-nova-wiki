@@ -22,7 +22,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 ## Rules
 
 ### No pay-to-win
-This is a strong choice in Dynasty Nova: in PvP universes, **no purchase gives a gameplay advantage**. You cannot buy resources, production bonuses, or speed-ups for construction, research or military production. What you buy is for looks (avatars, frames, username colours, emblems, planet skins), planet renaming and Premium, which adds comfort.
+This is a strong choice in Dynasty Nova: in PvP universes, **no purchase gives a gameplay advantage**. You cannot buy resources, production bonuses, or speed-ups for construction, research or military production. What you buy is for looks (avatars, frames, username colours, emblems, banners, chat bubbles, planet and moon skins, themes, titles), planet renaming and Premium, which adds comfort.
 
 ### Premium
 1. Premium gives:
@@ -30,25 +30,29 @@ This is a strong choice in Dynasty Nova: in PvP universes, **no purchase gives a
    - **200 bookmarks** instead of 10;
    - the **Empire view**;
    - a **monthly set**: two avatars, a planet skin and 30 Stellar Points.
-2. Price: **€4.99 per month**, **€13.99 for 3 months**, **€25.99 for 6 months**.
+2. Price: **€4.99 per month**, **€13.99 for 3 months**, **€25.99 for 6 months**. Premium belongs to the account: it applies in all your universes. The game's Premium page lists everything it includes.
 3. It can also be obtained for **350 Stellar Points** for one month, from the Premium page, **without renewal**: at the end of the month, the account goes back to standard.
-4. If a payment fails, Premium stays active until the end of the paid period.
+4. If a payment fails, Premium stays active until the end of the paid period. When Premium ends, the sets and Stellar Points you received stay yours.
 
 ### Stellar Points
-5. You can **buy** them: 25 for €0.49, 200 for €3.99, 500 for €9.99.
-6. You can **earn** them: through [referral](/en/misc/referral) and alliance missions.
-7. They buy **cosmetics** (avatar, profile frame, username colour, emblem, planet skin), **planet renaming** (the first rename is free, later ones cost 20 Stellar Points) and **Premium**.
+5. You can **buy** them in packs: **100 for €1.99** (Discovery Pack), **275 for €4.99** (Expansion Pack), **600 for €9.99** (Conquest Pack).
+6. You can **earn** them:
+   - the **daily point**, collected in the shop: 1 point a day, **5 on the 7th day in a row**, then the cycle starts again; a missed day sends you back to day 1. It turns over at midnight, Paris time. It belongs to the account, not to a universe, and requires a planet in at least one universe;
+   - the **gift codes** posted on the game's social networks (the shop's "I have a code" button), valid for a few days, once per account;
+   - [referral](/en/misc/referral), alliance missions and the Premium monthly set.
+7. They buy **cosmetics**, **planet renaming** (the first rename of each planet is free, later ones cost 20 Stellar Points, at most once a day) and **Premium**.
 8. In PvP universes, the shop sells **no resources, no production bonuses and no construction speed-ups**.
 
 ### Planet skins
 A skin replaces your planet's look in the game. You get it from the shop, or in the Premium monthly set. It changes nothing else: neither output, size nor temperature.
 
-- Four rarities: **Common** (50 Stellar Points), **Rare** (75), **Epic** (100) and **Legendary** (125).
+- Four rarities: **Common**, **Rare**, **Epic** and **Legendary**. The price depends on the rarity and is shown on the item's sheet.
+- **Moon skins** work the same way, but only apply to a moon.
 - A skin can be previewed in 3D on its globe before you buy it. Some have their own ring system.
 - A skin you buy is applied from the "Appearance" panel of any of your planets.
 
 ### Rotating shop
-9. The cosmetics shop opens on **showcases**: the **daily shop** (avatars and skins, renewed every day at midnight, Paris time) and **Featured** (one avatar and one skin, renewed every Monday).
+9. The cosmetics shop opens on **showcases**: the **daily shop** (renewed every day at midnight, Paris time) and **Featured** (the large tiles at the top, renewed every Monday at midnight).
 10. **A cosmetic can only be bought while it is on show.** What you already own stays yours and is equipped as before.
 11. The **Collection** shows the whole catalogue. A greyed-out item is not on show today; its sheet shows when it was last on show.
 12. **My wishlist**: tap an item's heart to be notified on the day it returns to the shop. The return date is never announced in advance.
@@ -56,7 +60,7 @@ A skin replaces your planet's look in the game. You get it from the shop, or in 
 
 ## Worked example
 
-One month of Premium in Stellar Points: 350 points. Buying those points takes the 200 pack (€3.99) plus the 500 pack or several 25 packs: a month paid directly in euros (€4.99) costs less than 350 bought points.
+One month of Premium in Stellar Points: 350 points. When buying the points, the cheapest way is one 275 pack and one 100 pack: €4.99 + €1.99 = **€6.98** for 375 points. A month paid directly in euros (€4.99) therefore costs less. Without buying anything, 350 points take for example 32 weeks of daily points without missing a day (32 × 11 = 352).
 
 ## Detailed data
 
@@ -65,10 +69,11 @@ One month of Premium in Stellar Points: 350 points. Buying those points takes th
 | Premium 1 month | €4.99 or 350 Stellar Points |
 | Premium 3 months | €13.99 |
 | Premium 6 months | €25.99 |
-| 25 Stellar Points | €0.49 |
-| 200 Stellar Points | €3.99 |
-| 500 Stellar Points | €9.99 |
-| Planet skin Common, Rare, Epic, Legendary | 50, 75, 100, 125 Stellar Points |
+| 100 Stellar Points | €1.99 |
+| 275 Stellar Points | €4.99 |
+| 600 Stellar Points | €9.99 |
+| Daily point | 1 a day, 5 on the 7th day (11 per full week) |
+| Planet rename | 1st time free, then 20 Stellar Points |
 
 | | Standard account | Premium |
 |---|---|---|
@@ -82,6 +87,8 @@ One month of Premium in Stellar Points: 350 points. Buying those points takes th
 - **Premium bought with Stellar Points does not renew**: remember to take it again at the end of the month.
 - **An item you like may take a while to return**: off the showcase, it cannot be bought. Add it to your wishlist to be notified.
 - **The first rename is free**: pick the next name carefully, it will cost 20 Stellar Points.
+- **A missed day breaks the daily point streak**: you go back to day 1, and the 5-point bonus waits 7 more days.
+- **Gift code or promo code?** A gift code is entered with "I have a code" and gives Stellar Points. A promo code is entered when paying in euros and lowers the price.
 - **Queued orders are paid only when they start**: with 5 orders, plan each one's resources for the moment it starts.
 
 ## Related pages

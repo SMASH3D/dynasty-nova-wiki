@@ -13,14 +13,16 @@ updated: "2026-10-02T16:37:21.181Z"
 
 # Parrainage
 
-> **En bref** : invitez des joueurs avec votre lien de parrainage. Quand un filleul atteint 100 points dans un univers, vous recevez 30 Points stellaires.
+> **En bref** : invitez des joueurs avec votre lien ou votre code de parrainage. Quand un filleul atteint 100 points dans un univers, vous recevez 30 Points stellaires.
 {.is-info}
 
 ## Règles
 
-1. Chaque joueur dispose d'un **lien de parrainage** sur la page Parrainage.
-2. Quand un filleul atteint **100 points** dans un univers, vous recevez **30 Points stellaires**.
-3. Le **multi-compte est interdit** : vous parrainer vous-même avec un second compte n'est pas permis.
+1. Chaque joueur dispose d'un **lien** et d'un **code de parrainage** sur la page Parrainage. Votre ami crée son compte avec l'un ou l'autre.
+2. Quand un filleul atteint **100 points** dans un univers, vous recevez **30 Points stellaires**, une seule fois par filleul.
+3. **Aucune limite** : chaque filleul qualifié rapporte sa récompense. Le filleul, lui, ne reçoit rien.
+4. La page Parrainage suit la progression de chaque filleul vers les 100 points.
+5. Le **multi-compte est interdit** : vous parrainer vous-même avec un second compte n'est pas permis.
 
 ## Exemple chiffré
 

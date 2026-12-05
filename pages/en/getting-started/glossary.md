@@ -18,9 +18,9 @@ updated: "2026-10-02T16:37:28.623Z"
 
 ## Rules
 
-1. The names below are **the ones the game displays**, recorded on 2 October 2026. The wiki uses them as they are, even when they differ between languages (for example "Laser Technology" in English, "Systèmes Photoniques" in French).
+1. The names below are **the ones the game displays**, recorded on 2 October 2026 and reviewed on 5 December 2026. The wiki uses them as they are, even when they differ between languages (for example "Laser Technology" in English, "Systèmes Photoniques" in French).
 2. The **code** is the unit's technical identifier. It does not change with the language, which makes it handy to match names across languages or in the simulator.
-3. **Ships are not translated yet**: the game shows their French name in every language. Until official names exist, the English wiki uses provisional translations, shown in italics.
+3. **Ships are translated** since 24 October 2026: the game shows their name in each language. The English names are the ones the wiki already used as provisional names.
 
 ## Detailed data
 
@@ -46,7 +46,27 @@ updated: "2026-10-02T16:37:28.623Z"
 | Abandoned | Abandonnée | Abandonada | Planet left by its owner |
 | Energy shortage | Déficit d'énergie | Déficit de energía | Output throttled for lack of energy |
 | Position bonus | Bonus de position | Bonificación de posición | Colony output bonus depending on position |
-| Alliance doctrine | Doctrine d'alliance | Doctrina de alianza | Output bonus from your alliance |
+| Alliance doctrine | Doctrine d'alliance | Doctrina de alianza | Bonus from your alliance's doctrine tree, paid with doctrine points earned from its levels |
+| Dynasty | Dynastie | Dinastía | People chosen on arrival in a universe, final |
+| Class | Classe | Clase | Calling chosen within your dynasty, carries the talent tree |
+| Class mastery | Maîtrise de classe | Maestría de clase | Progress in your class, gives class points |
+| Talents | Talents | Talentos | Bonuses bought with talent points |
+| Credits | Crédits | Créditos | Stellar Bank currency, per universe, cannot be bought |
+| Stellar Station | Station stellaire | Estación estelar | Last row of each system: bank and alliance treasury |
+| Garrison | Garnison | Guarnición | Fleet standing guard at an ally's (universes that open it) |
+| Calls for help | Appels à l'aide | Llamadas de auxilio | Request for reinforcements sent to the alliance (universes that open it) |
+| Grouped operation | Opération groupée | Operación conjunta | Attack led by several players (universes that open it) |
+| Fleet groups | Groupes de flotte | Grupos de flota | Saved compositions, launched in one click |
+| Updraft | Courant porteur | Corriente favorable | Catch-up bonus below the universe's median (universes that open it) |
+| Trophies | Trophées | Trofeos | Career rewards per universe (universes that open them) |
+| Titles | Titres | Títulos | Title worn under your name, earned or bought |
+| Daily point | Point du jour | Punto del día | Stellar point to collect every day in the shop |
+| Gift codes | Codes cadeaux | Códigos de regalo | Codes posted on social networks, giving Stellar Points |
+| Promo code | Code promo | Código promocional | Percentage discount on a purchase in euros |
+| Atelier | Atelier | Taller | Cosmetics suggested by players, or made to order |
+| Themes | Thèmes | Temas | Interface colours, bought in the shop |
+| Empire | Vue Empire | Imperio | All your bases on one page (Premium) |
+| Bookmarks | Favoris | Favoritos | Positions marked with a star, with a note |
 
 ### Buildings
 
@@ -98,26 +118,22 @@ updated: "2026-10-02T16:37:28.623Z"
 
 ### Ships
 
-The game shows the French name in every language. The English names are provisional and also serve the Spanish wiki until official translations are released.
-
-| English (provisional) | French (in game) | Code |
-|---|---|---|
-| *Cargo Shuttle* | Navette de fret | small_cargo |
-| *Stellar Freighter* | Cargo stellaire | large_cargo |
-| *Space Pioneer* | Pionnier spatial | colony_ship |
-| *Salvager* | Récupérateur | recycler |
-| *Scout* | Éclaireur | espionage_probe |
-| *Solar Collector* | Collecteur solaire | solar_satellite |
-| *Interceptor* | Intercepteur | light_fighter |
-| *Assailant* | Assaillant | heavy_fighter |
-| *Corvette* | Corvette | cruiser |
-| *Battleship* | Cuirassé | battleship |
-| *Orbital Striker* | Frappe-orbital | bomber |
-| *Predator* | Prédateur | predator |
-| *Annihilator* | Annihilateur | destroyer |
-| Stellar Colossus | Colossus stellaire | battle_cruiser |
-
-"Stellar Colossus" is already used by the game's English texts.
+| English | French | Spanish | Code |
+|---|---|---|---|
+| Cargo Shuttle | Navette de fret | Lanzadera de carga | small_cargo |
+| Stellar Freighter | Cargo stellaire | Carguero estelar | large_cargo |
+| Space Pioneer | Pionnier spatial | Pionero espacial | colony_ship |
+| Salvager | Récupérateur | Recuperador | recycler |
+| Scout | Éclaireur | Explorador | espionage_probe |
+| Solar Collector | Collecteur solaire | Colector solar | solar_satellite |
+| Interceptor | Intercepteur | Interceptor | light_fighter |
+| Assailant | Assaillant | Asaltante | heavy_fighter |
+| Corvette | Corvette | Corbeta | cruiser |
+| Battleship | Cuirassé | Acorazado | battleship |
+| Orbital Striker | Frappe-orbital | Bombardero orbital | bomber |
+| Predator | Prédateur | Depredador | predator |
+| Annihilator | Annihilateur | Aniquilador | destroyer |
+| Stellar Colossus | Colossus stellaire | Coloso estelar | battle_cruiser |
 
 ### Defenses and missiles
 
@@ -146,6 +162,10 @@ The game shows the French name in every language. The English names are provisio
 | Expedition | Expédition | Expedición | expedition |
 | Recycling | Recyclage | Reciclaje | recycle |
 | Moon destruction | Destruction de lune | Destrucción de luna | destroy |
+| Bank deposit | Dépôt à la banque | Depósito en el banco | bank_deposit |
+| Alliance donation | Don à l'alliance | Donación a la alianza | alliance_deposit |
+| Garrison | Garnison | Guarnición | station |
+| Grouped operation | Opération groupée | Operación conjunta | operation |
 
 ## Common pitfalls
 

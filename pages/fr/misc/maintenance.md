@@ -19,8 +19,8 @@ updated: "2026-10-02T16:37:16.839Z"
 ## Règles
 
 1. Une maintenance est **annoncée** à l'avance par un bandeau.
-2. Pendant la fenêtre de maintenance, **l'espionnage, les attaques et les frappes de missiles sont suspendus** pour tout le monde, sur tous les univers.
-3. **Le reste du jeu continue** : production, constructions, recherches, transports.
+2. Pendant la fenêtre de maintenance, **l'espionnage, les attaques et les frappes de missiles sont suspendus** pour tout le monde, sur tous les univers. C'est aussi le cas des départs en destruction de lune, des lancements d'opération groupée et de l'ouverture d'un vote de déclaration de guerre.
+3. **Le reste du jeu continue** : production, constructions, recherches, transports, stationnements, recyclages et colonisations.
 4. Les **flottes en vol** arrivent normalement, y compris les attaques lancées avant le début de la maintenance : le combat a bien lieu. Seuls les nouveaux départs sont bloqués.
 
 ## Exemple chiffré

@@ -58,7 +58,7 @@ Chaque page porte un identifiant de page (P-xx). Abréviations : *[B]* = ton bri
 |---|---|---|---|---|---|
 | P-01 | `getting-started` | Bien démarrer (index) | Sommaire de la rubrique. | | |
 | P-02 | `getting-started/first-steps` | Premiers pas | Les premières actions, appuyées sur le didacticiel et la FAQ du jeu. | Quêtes, FAQ [J] | `start-01` |
-| P-03 | `getting-started/tutorial-quests` | Le didacticiel (quêtes) | Les 7 paliers, objectifs, récompenses, expérience. | Quêtes [J] | `start-02`, `start-03` |
+| P-03 | `getting-started/tutorial-quests` | Le didacticiel (quêtes) | Les 7 paliers, objectifs, récompenses, expérience. 90 quêtes depuis la fusion des quêtes de niveaux consécutifs (Backend #835, 15 novembre 2026), réalignée le 5 décembre 2026. | Quêtes [J] | `start-02`, `start-03` |
 | P-04 | `getting-started/interface` | L'interface | Menus, barre de ressources, cartes de bâtiments. | Textes d'aide [J] | captures d'écran |
 | P-05 | `getting-started/glossary` | Glossaire et nomenclature | Table FR / EN / ES / code / OGame. **Rédigée FR + EN le 2 octobre, à valider.** | [J] complet | |
 | P-06 | `getting-started/coming-from-ogame` | Vous venez d'OGame ? | Toutes les différences, tenues à jour. | [B] + [J] | `ogame-01` |
@@ -175,6 +175,7 @@ Nouvelle page (16 octobre 2026, non publiée jusqu'à la mise en production de l
 | P-93 | `misc/premium` | Premium, boutique, Points stellaires | PvP = cosmétique seulement. | [J] | `misc-02` |
 | P-94 | `misc/empire-and-bookmarks` | Vue Empire et favoris | Favoris avec note, page Favoris, envoi de flotte vers un favori. | [J] + note de version | |
 | P-95 | `misc/referral` | Parrainage | | [J] | `misc-03` |
+| P-118 | `misc/shop-and-cosmetics` | Boutique et cosmétiques | Ce qui se vend, où se porte chaque cosmétique (par univers, par compte), vitrines et Collection, Atelier, codes cadeaux et codes promo. Rédigée d'après le code le 5 décembre 2026, non publiée, sans lien depuis les index. | code | `misc-08` |
 | P-97 | `misc/changelog` | Historique du wiki | | | |
 
 ### `dynasty`, dynastie et talents (ajoutée le 6 octobre 2026, non publiée jusqu'à la sortie)
@@ -266,9 +267,10 @@ En bref · encart « paramètre d'univers » si besoin · Règles · Exemple chi
 - `start-01` ✅ Conseil officiel : se laisser guider par les quêtes.
 - `start-02` ✅ L'expérience servira à la progression du personnage (fonctionnalité à venir).
 - `start-03` ✅ Pas de palier après le 7e. Les quêtes ne rapportent de Points stellaires dans aucun univers.
+- `start-04` ⏳ (5 décembre 2026) Quelles fonctions coupées par défaut sont ouvertes sur Redline : garnisons et opérations groupées (`grouped-operations`), Courant porteur (`updraft`), trophées, titres, musique, effets sonores, notifications web ? Les pages FAQ, glossaire et « Vous venez d'OGame ? » disent « dans les univers qui les ouvrent (fermées par défaut) » faute de connaître la valeur Redline, au lieu de l'encart d'univers.
 
 ### Glossaire
-- `glossary-01` ✅ Les vaisseaux seront traduits. En attendant, le wiki utilise une traduction anglaise des noms français (§8).
+- `glossary-01` ✅ Les vaisseaux seront traduits. En attendant, le wiki utilise une traduction anglaise des noms français (§8). **5 décembre 2026** : Les vaisseaux sont traduits dans le jeu depuis Frontend #1366 (24 octobre 2026), avec exactement les noms anglais provisoires du §8 ; le glossaire est corrigé. Reste à retirer l'avertissement « noms provisoires » des pages EN des autres rubriques (vaisseaux, flotte, combat…), hors de ce lot.
 - `glossary-02` ✅ On reprend les noms du jeu tels quels, même incohérents entre langues.
 
 ### Vous venez d'OGame
@@ -349,7 +351,7 @@ En bref · encart « paramètre d'univers » si besoin · Règles · Exemple chi
 
 ### Note de version du 2 octobre 2026
 - `patch-01` ✅ (code, 15 octobre 2026) ~~Les 7 jours sont un paramètre d'univers.~~ Non : 7 jours en dur (`NewcomerProtection::DURATION_DAYS`), identiques dans tous les univers. ✅ Les deux protections se cumulent : une attaque doit passer l'une et l'autre (puis la limite d'attaques).
-- `patch-02` ⏳ (remonté à l'équipe) Le Premium (files de 5 ordres au lieu de 2) s'obtient avec 350 Points stellaires. Or l'aide du jeu dit qu'en PvP les Points stellaires ne servent qu'au cosmétique, « sans aucun avantage de jeu ». Le Premium est-il disponible dans les univers PvP ? Faut-il corriger le texte de l'aide ?
+- `patch-02` ⏳ (remonté à l'équipe ; 5 décembre 2026 : le code attache le Premium au compte, valable dans tous les univers, PvP compris, et l'échange de 350 points ne vérifie pas le mode de l'univers ; l'aide du jeu, `pages/help.json` `pvpLongDescription`, dit toujours « aucun avantage de jeu ») Le Premium (files de 5 ordres au lieu de 2) s'obtient avec 350 Points stellaires. Or l'aide du jeu dit qu'en PvP les Points stellaires ne servent qu'au cosmétique, « sans aucun avantage de jeu ». Le Premium est-il disponible dans les univers PvP ? Faut-il corriger le texte de l'aide ?
 - `patch-03` ✅ L'Éclaireur n'est pas perdu. Cosmologie Appliquée est requise. Durée sur place, nombre d'expéditions simultanées et coût en hydrogène connus (DONNEES §10).
 - `patch-04` ⏳ La note 3.5.0 annonce « Premium : une expédition simultanée de plus pour les abonnés ». C'est un avantage de jeu, alors que le wiki présente le Premium comme du confort et affirme qu'aucun achat ne donne d'avantage de jeu en PvP. L'avantage s'applique-t-il aux univers PvP ? Faut-il nuancer la section « Aucun pay to win » ? (Non reporté dans le wiki en attendant.)
 
@@ -394,7 +396,11 @@ Règle : aucune de ces formules ne va dans le wiki avant confirmation. Les pages
 - `misc-02` ✅ Prix et contenu du Premium connus (DONNEES §13).
 - `misc-03` ✅ 30 Points stellaires quand le filleul atteint 100 points.
 - `misc-04` ✅ Consigne levée le 2 octobre au soir : page P-96 `misc/private-universes` créée et publiée.
-- `misc-06` ⏳ En partie répondue par les actualités du jeu : formules Escouade (25), Flotte (75), Armada (200), à partir de 4,99 € la semaine. Reste : prix de chaque formule à la semaine et au mois, et de la durée fixe (minimum de jours, remise) ?
+- `misc-06` ✅ (code, 5 décembre 2026) Semaine : Escouade 4,99 €, Flotte 6,99 €, Armada 12,99 € ; mois : 9,99 €, 19,99 €, 39,99 € (`PlanTier::weeklyPrice()`, `monthlyPrice()`). Durée fixe : 7 jours au moins (`FixedTerm::MINIMUM_DAYS`), jour commencé compté, prix du mois / 30 par jour, −10 % dès 90 jours (`PlanTier::fixedTermPrice()`). Écrit dans P-96. (Question : En partie répondue par les actualités du jeu : formules Escouade (25), Flotte (75), Armada (200), à partir de 4,99 € la semaine. Reste : prix de chaque formule à la semaine et au mois, et de la durée fixe (minimum de jours, remise) ?)
+- `misc-07` ⚠️ (5 décembre 2026) Prix des packs de Points stellaires : le wiki disait 25 pour 0,49 €, 200 pour 3,99 €, 500 pour 9,99 € (réponse de l'équipe du 2 octobre) ; les migrations du 5 et 6 septembre 2026 (DYN-301, DYN-302) les ont passés à 100 pour 1,99 €, 275 pour 4,99 €, 600 pour 9,99 €, et les textes de la boutique annoncent 100, 275 et 600 points. P-93 est corrigée d'après le code : à confirmer par l'équipe (une table modifiée à la main en production différerait).
+- `misc-08` ⚠️ (5 décembre 2026) Prix des cosmétiques : la grille par défaut du code (`ShopPriceGrid::defaults()`) met les skins de planète à 50, 75, 125, 150 Points stellaires, alors que l'actualité du 3 octobre annonçait 50, 75, 100, 125 ; chaque objet porte son propre prix, réglable par l'équipe. P-93 et P-118 disent seulement « le prix dépend de la rareté et s'affiche sur la fiche ». Faut-il publier une grille de prix, et laquelle ?
+- `misc-09` ⏳ (commercial, 5 décembre 2026, à ne pas trancher) Un univers privé en durée fixe se paie au prix du mois / 30 par jour : 7 jours d'Escouade coûtent 2,33 €, moins que la semaine en abonnement (4,99 €). Voulu ? P-96 donne la règle et un exemple à 90 jours, sans comparer.
+- `patch-05` ⏳ (éditorial et commercial, 5 décembre 2026, à ne pas trancher) La page Premium du jeu liste aujourd'hui, en plus de ce que dit P-93 : 12 groupes de flotte au lieu de 1 (`FleetGroupQuota`, Backend #826, en production), une expédition simultanée de plus (`fleet-15`, `patch-04`), l'enregistrement et l'application des builds de talents (`dynasty-21`), l'onglet Technologies de la vue Empire (#821), la couronne et le liseré doré (cosmétique), l'export Excel des rapports, du classement, de la compta d'alliance et du bilan (Backend #910, sur `main` seulement). P-93 renvoie à la page Premium du jeu sans les énumérer. Lesquels publier, et comment, au regard de « pas de pay to win » ?
 
 ---
 
@@ -526,3 +532,5 @@ Traduction des noms français, à utiliser dans les pages EN (et ES tant que le 
 2. `python3 tools/apply_edits.py edits/<fichier>.json` (pages locales) ;
 3. rejouer la même liste sur le wiki (GraphQL `pages.update`) ;
 4. comparer les empreintes (`tools/body_hash.py` en local, SHA-256 du contenu distant) et reporter `updated` dans le front matter.
+
+**Audit Bien démarrer et Divers (5 décembre 2026, backend `origin/main` b7bdc0cd7, front ac2b4b08e)** : P-02, P-03, P-06, P-07, P-05 (glossaire), P-92, P-93, P-94, P-95, P-96 réalignées en FR et EN, toujours publiées (à pousser après fusion). P-118 `misc/shop-and-cosmetics` créée, non publiée. P-00 (accueil) non touchée (PR #26), P-04 toujours bloquée (captures), P-97 laissée au coordinateur. Seul le bouton « Ouvrir les packs » de P-03 dépend d'une PR absente de la production (Backend #909).
