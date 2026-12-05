@@ -6,8 +6,8 @@ url: "https://wiki.dynastynova.com/en/fleet/fleet-groups"
 title: "Fleet groups"
 description: "Save a composition, its mission and its target, then launch it in one click."
 tags: ["fleet"]
-published: false
-updated: "2026-12-05T17:10:22.723Z"
+published: true
+updated: "2026-12-05T18:01:28.492Z"
 created: "2026-12-05T17:10:21.474Z"
 ---
 

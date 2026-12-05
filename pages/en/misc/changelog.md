@@ -8,7 +8,7 @@ description: "Wiki changes, date by date."
 tags: ["misc"]
 published: true
 created: "2026-10-02T13:12:22.294Z"
-updated: "2026-12-05T17:06:25.630Z"
+updated: "2026-12-05T18:00:52.268Z"
 ---
 
 # Wiki changelog
@@ -62,6 +62,7 @@ On **5 December 2026**, the whole wiki was reviewed against the game code:
 - **Players**: [pacts and wars](/en/players/pacts-and-wars) rewritten (war goals, stake, treaties, deposit, record, galactic chronicle, peace dividends); [attack limit](/en/players/attack-limit) doubled at war and alliance budget for operations; editing and deleting your messages; achievements ranking; never-confirmed accounts wiped after 30 days.
 - **Dynasty and talents**: Master stroke at 3%; First pour capped by storage; free class change after a rebalance; Test Bench and study prototype side by side; talents in grouped operations; Prospector's Nose odds recalculated.
 - **Getting started and miscellaneous**: [tutorial](/en/getting-started/tutorial-quests) down to 90 quests with each grade's rewards; [glossary](/en/getting-started/glossary) with translated ships and new terms; map that wraps around galaxies and systems; new Stellar Point pack prices and the daily point; private universe prices and fixed terms.
+- **New pages**: [Garrisons and grouped operations](/en/combat/garrisons-and-operations), [Updraft](/en/economy/updraft), [Fleet groups](/en/fleet/fleet-groups), [Shop and cosmetics](/en/misc/shop-and-cosmetics), [Achievements, trophies and titles](/en/players/achievements-and-trophies).
 
 ## Related pages
 

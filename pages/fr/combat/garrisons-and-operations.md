@@ -6,8 +6,8 @@ url: "https://wiki.dynastynova.com/fr/combat/garrisons-and-operations"
 title: "Garnisons et opérations groupées"
 description: "Défendre un allié avec une garnison, attaquer à plusieurs avec une opération groupée."
 tags: ["combat"]
-published: false
-updated: "2026-12-05T17:10:30.115Z"
+published: true
+updated: "2026-12-05T18:01:15.629Z"
 created: "2026-12-05T17:10:28.616Z"
 ---
 

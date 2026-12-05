@@ -5,9 +5,9 @@ path: "misc/shop-and-cosmetics"
 title: "Boutique et cosmétiques"
 description: "Ce que vend la boutique, où se porte chaque cosmétique, la rotation des vitrines, l'Atelier et les codes."
 tags: ["misc"]
-published: false
+published: true
 url: "https://wiki.dynastynova.com/fr/misc/shop-and-cosmetics"
-updated: "2026-12-05T17:10:37.571Z"
+updated: "2026-12-05T18:01:21.082Z"
 created: "2026-12-05T17:10:36.077Z"
 ---
 

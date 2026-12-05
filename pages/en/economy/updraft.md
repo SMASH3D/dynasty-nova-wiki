@@ -6,8 +6,8 @@ url: "https://wiki.dynastynova.com/en/economy/updraft"
 title: "Updraft"
 description: "The catch-up bonus for late joiners: more production, faster buildings and research up to the universe's median."
 tags: ["economy"]
-published: false
-updated: "2026-12-05T17:10:20.380Z"
+published: true
+updated: "2026-12-05T18:01:26.844Z"
 created: "2026-12-05T17:10:18.657Z"
 ---
 

@@ -8,7 +8,7 @@ description: "Les modifications du wiki, date par date."
 tags: ["misc"]
 published: true
 created: "2026-10-02T13:10:02.305Z"
-updated: "2026-12-05T17:09:14.906Z"
+updated: "2026-12-05T18:00:50.512Z"
 ---
 
 # Historique du wiki
@@ -62,6 +62,7 @@ Le **5 décembre 2026**, tout le wiki a été revu d'après le code du jeu :
 - **Joueurs** : [pactes et guerres](/fr/players/pacts-and-wars) réécrits (buts de guerre, mise, traités, caution, casier, chronique galactique, dividendes de paix) ; [limite d'attaques](/fr/players/attack-limit) doublée en guerre et budget d'alliance des opérations ; modifier et supprimer ses messages ; classement des hauts faits ; comptes jamais confirmés effacés à 30 jours.
 - **Dynastie et talents** : Coup de maître à 3 % ; Première coulée limitée par les entrepôts ; changement de classe offert après un rééquilibrage ; Banc d'essai et prototype d'étude côte à côte ; talents en opération groupée ; chances de Flair de prospecteur recalculées.
 - **Bien démarrer et divers** : [didacticiel](/fr/getting-started/tutorial-quests) à 90 quêtes avec les récompenses de chaque grade ; [glossaire](/fr/getting-started/glossary) avec les vaisseaux traduits et les nouveaux termes ; carte qui boucle sur les galaxies et les systèmes ; nouveaux prix des packs de Points stellaires et point du jour ; prix et durée fixe des univers privés.
+- **Nouvelles pages** : [Garnisons et opérations groupées](/fr/combat/garrisons-and-operations), [Courant porteur](/fr/economy/updraft), [Groupes de flotte](/fr/fleet/fleet-groups), [Boutique et cosmétiques](/fr/misc/shop-and-cosmetics), [Hauts faits, trophées et titres](/fr/players/achievements-and-trophies).
 
 ## Pages liées
 

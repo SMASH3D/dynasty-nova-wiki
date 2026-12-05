@@ -90,7 +90,7 @@ Chaque page porte un identifiant de page (P-xx). Abréviations : *[B]* = ton bri
 | P-27 | `economy/demolition` | Démolir un bâtiment | Retour au niveau précédent, case libérée. | [J] | `economy-07` |
 | P-28 | `economy/repair-station` | Station de réparation | Part récupérée par niveau. | [J] complet | `economy-08` |
 | P-29 | `economy/terraformer-and-logistics` | Modulateur planétaire et Centre logistique | Effets, places de garnison du Centre logistique (audit du 5 décembre 2026). | [J] coûts | `economy-09`, `economy-10`, `economy-13` |
-| P-118 | `economy/updraft` | Courant porteur | Bonus de rattrapage (Backend#759) : référence médiane des joueurs installés, formule, taux du jour, production, construction, recherche. Rédigée d'après le code le 5 décembre 2026, non publiée. | code | `economy-12` |
+| P-118 | `economy/updraft` | Courant porteur | Bonus de rattrapage (Backend#759) : référence médiane des joueurs installés, formule, taux du jour, production, construction, recherche. Rédigée d'après le code le 5 décembre 2026, publiée le 5 décembre 2026 sur décision du responsable. | code | `economy-12` |
 
 ### `research`, recherche
 | ID | Chemin | Page | Contenu | Sources | Manque |
@@ -110,7 +110,7 @@ Chaque page porte un identifiant de page (P-xx). Abréviations : *[B]* = ton bri
 | P-44 | `fleet/movement` | Déplacements | Emplacements, vitesse 1 à 100 %, carte circulaire, durée, hydrogène dans les soutes, bonus, rappel, retour. Réécrite d'après le code le 15 octobre 2026. | code | `fleet-02`, `fleet-03`, `fleet-04` |
 | P-45 | `fleet/missions` | Les missions | Les 8 missions, les 2 dépôts à la Station stellaire (banque, don à l'alliance) et, depuis le 5 décembre 2026, Garnison et Opération groupée (renvoi vers la page des opérations de la rubrique Alliances). Réécrite d'après le code le 15 octobre 2026. | code | `fleet-05` |
 | P-46 | `fleet/expeditions` | Expéditions | Espace lointain, conditions, résultats et leurs chances (affichées en jeu, publiées le 5 novembre 2026 ; tailles et usure à republier, `fleet-12`), taille des trouvailles, bonus de durée (+15 % par heure), zone usée à 20 et épuisée à 40 (5 novembre 2026). Réécrite d'après le code le 15 octobre 2026. | code | `fleet-06`, `patch-03`, `patch-04` |
-| P-148 | `fleet/fleet-groups` | Groupes de flotte | Compositions enregistrées avec mission, vitesse, cargaison, cible, lancement en un clic, quota 1 / 12 avec Premium. Rédigée d'après le code le 5 décembre 2026, **non publiée** (aspect Premium à arbitrer, `fleet-19`). | code | `fleet-19` |
+| P-148 | `fleet/fleet-groups` | Groupes de flotte | Compositions enregistrées avec mission, vitesse, cargaison, cible, lancement en un clic, quota 1 / 12 avec Premium. Rédigée d'après le code le 5 décembre 2026, publiée le 5 décembre 2026 sur décision du responsable (aspect Premium à arbitrer, `fleet-19` ; question toujours ouverte). | code | `fleet-19` |
 | P-47 | `fleet/jump-gate` | Porte de saut | Recharge, coût, lunes du joueur seulement, talents. Réécrite d'après le code le 15 octobre 2026. | code | `fleet-07` |
 
 ### `defense`, défense
@@ -132,7 +132,7 @@ Chaque page porte un identifiant de page (P-xx). Abréviations : *[B]* = ton bri
 | P-65 | `combat/defense-rebuild` | Reconstruction des défenses | Tirage à 70 % par unité, L'Héritage, plafond 85 %. Réécrite d'après le code le 15 octobre 2026. | code | |
 | P-66 | `combat/simulator` | Simulateur | Import de rapport, hypothèses, 50 combats, limites. Réécrite d'après le code le 15 octobre 2026. | code | |
 | P-67 | `combat/moon-destruction` | Destruction de lune | Colossus, deux tirages, talents. Réécrite d'après le code le 15 octobre 2026. | code | |
-| P-68 | `combat/garrisons-and-operations` | Garnisons et opérations groupées | Garnison, places, accueil, combat à plusieurs, récupération par la Station de l'hôte, appel à l'aide, opération groupée (rassemblement, rendez-vous, places, butin, limite d'attaques), talents de doctrine. **Rédigée d'après le code le 5 décembre 2026, non publiée** (fonction fermée par défaut, ouverte sur Redline, réglage d'univers `grouped-operations`). | code | |
+| P-68 | `combat/garrisons-and-operations` | Garnisons et opérations groupées | Garnison, places, accueil, combat à plusieurs, récupération par la Station de l'hôte, appel à l'aide, opération groupée (rassemblement, rendez-vous, places, butin, limite d'attaques), talents de doctrine. Rédigée d'après le code le 5 décembre 2026, publiée le 5 décembre 2026 sur décision du responsable (fonction fermée par défaut, ouverte sur Redline, réglage d'univers `grouped-operations`). | code | |
 
 ### `espionage`, espionnage
 | ID | Chemin | Page | Contenu | Sources | Manque |
@@ -174,7 +174,7 @@ Nouvelle page (5 décembre 2026, non publiée) :
 
 | ID | Chemin | Page | Contenu | Sources | Manque |
 |---|---|---|---|---|---|
-| P-161 | `players/achievements-and-trophies` | Hauts faits, trophées et titres | Hauts faits et leur classement, trophées de carrière (paliers, points stellaires une fois par compte, décroissance sur une même cible), 3 insignes et un titre par univers, accord des titres. Fonctions d'univers fermées par défaut. | code | `players-15` |
+| P-161 | `players/achievements-and-trophies` | Hauts faits, trophées et titres | Hauts faits et leur classement, trophées de carrière (paliers, points stellaires une fois par compte, décroissance sur une même cible), 3 insignes et un titre par univers, accord des titres. Fonctions d'univers fermées par défaut. Rédigée d'après le code le 5 décembre 2026, publiée le 5 décembre 2026 sur décision du responsable. | code | `players-15` |
 
 ### `misc`, divers
 | ID | Chemin | Page | Contenu | Sources | Manque |
@@ -184,7 +184,7 @@ Nouvelle page (5 décembre 2026, non publiée) :
 | P-93 | `misc/premium` | Premium, boutique, Points stellaires | PvP = cosmétique seulement. | [J] | `misc-02` |
 | P-94 | `misc/empire-and-bookmarks` | Vue Empire et favoris | Favoris avec note, page Favoris, envoi de flotte vers un favori. | [J] + note de version | |
 | P-95 | `misc/referral` | Parrainage | | [J] | `misc-03` |
-| P-160 | `misc/shop-and-cosmetics` | Boutique et cosmétiques | Ce qui se vend, où se porte chaque cosmétique (par univers, par compte), vitrines et Collection, Atelier, codes cadeaux et codes promo. Rédigée d'après le code le 5 décembre 2026, non publiée, sans lien depuis les index. | code | `misc-08` |
+| P-160 | `misc/shop-and-cosmetics` | Boutique et cosmétiques | Ce qui se vend, où se porte chaque cosmétique (par univers, par compte), vitrines et Collection, Atelier, codes cadeaux et codes promo. Rédigée d'après le code le 5 décembre 2026, publiée le 5 décembre 2026 sur décision du responsable, sans lien depuis les index. | code | `misc-08` |
 | P-97 | `misc/changelog` | Historique du wiki | | | |
 
 ### `dynasty`, dynastie et talents (ajoutée le 6 octobre 2026, non publiée jusqu'à la sortie)
