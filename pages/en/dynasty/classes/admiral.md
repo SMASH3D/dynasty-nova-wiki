@@ -230,7 +230,7 @@ graph TB
 | 9 | **Raptors** | ultimate | After a won attack, your combat ships load 30% of the debris into their free holds, after the loot. |  |
 
 - **Towing**: the Repair Station of the departure planet does the towing. A moon has no Station: a fleet leaving from a moon tows nothing. Towing uses **probabilistic rounding**: the decimal part becomes a chance of one more ship.
-- **Share of the Spoils**: the points add to a victory's plunder rate (50%), together with the common tree's abandoned-target points; the defender's shelters are taken off afterwards, and your holds still cap what you carry.
+- **Share of the Spoils**: the points add to a victory's plunder rate (50%), together with the common tree's abandoned-target points; the defender's shelters are taken off afterwards, and your holds still cap what you carry. In an alliance grouped operation, the formation plunders at a single rate: the average of its participants' Share of the Spoils points (and abandoned-target points), weighted by the point value of the ships each one commits. Two fleets of equal value, one at +15 points, the other without the node, plunder at 50 + 7.5 = 57.5%.
 - **Breakthrough**: 30% of a victory's plunder rate, Share of the Spoils included, the defender's shelters deducted.
 - **Dry Dock** speeds up every Station repair; a repair stays between 30 min (15 min with Emergency Repair) and 12 h.
 - **Combat Recycling**: the attack fleet's Salvagers collect this battle's debris, after plunder.

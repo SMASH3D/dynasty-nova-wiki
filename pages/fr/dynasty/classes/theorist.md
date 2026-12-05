@@ -24,7 +24,7 @@ updated: "2026-10-21T16:00:47.301Z"
 4. La vitesse de recherche générique et la seconde étude en parallèle (Second centre d'innovation) sont dans l'[arbre commun](/fr/dynasty/common-tree). L'arbre du Théoricien ne contient que des mécaniques qui lui sont propres. Ses deux **accents** sont la vitesse de construction des Centres d'innovation (Paillasses en kit) et le coût des niveaux de recherche à partir du 11e (Brevets).
 5. **Avances au départ.** Une étude peut partir avec une partie de son temps déjà écoulée. Fil continu ou Départ lancé, plus Veille de nuit et Partage des résultats, ne dépassent jamais **10 %** de l'étude à eux tous. Symposium, Brouillon conservé et l'Élan de l'Archiviste s'ajoutent au-delà. Aucune avance n'achève une étude.
 6. **Réseau d'étude.** Sans talent, [Collaboration Stellaire](/fr/research/stellar-collaboration) niveau N met en commun les N meilleurs Centres d'innovation de vos autres planètes, s'ils sont au moins aussi avancés que celui qui étudie. Le réseau raccourcit l'étude, jamais son coût.
-7. **Prototype.** Un prototype fait valoir une recherche des niveaux de plus pendant un temps, partout où le jeu lit son niveau (emplacements de flotte, nombre de planètes, Centres du réseau, combat...), sans dépasser son niveau maximum. Il ne s'applique qu'à une recherche étudiée au moins une fois. Les trois **technologies de combat** (Systèmes Offensifs, Champs de Protection, Métallurgie Avancée) n'ont de prototype d'étude qu'avec Prototype de combat.
+7. **Prototype.** Un prototype fait valoir une recherche des niveaux de plus pendant un temps, partout où le jeu lit son niveau (emplacements de flotte, nombre de planètes, Centres du réseau, combat...), sans dépasser le niveau maximal des rares recherches qui en ont un (Diplomatie Stellaire, 8). Il ne s'applique qu'à une recherche étudiée au moins une fois. Les trois **technologies de combat** (Systèmes Offensifs, Champs de Protection, Métallurgie Avancée) n'ont de prototype d'étude qu'avec Prototype de combat.
 8. Prototype, Spécialité et Révolution **ne s'additionnent pas** sur une même recherche : elle prend le plus grand des trois bonus.
 9. Les réductions de coût des recherches (Protocoles, Brevets, Ingénierie inverse) s'additionnent, puis chaque ressource est arrondie à l'unité supérieure. Elles ne raccourcissent pas l'étude, dont la durée se calcule sur le prix normal.
 
@@ -183,7 +183,7 @@ graph TB
 - **Brouillon conservé** : seule une étude en cours peut être annulée avec sa progression. Elle la retrouve si vous relancez le même niveau de la même recherche, au-delà du plafond de 10 %. Un brouillon par recherche, le dernier.
 - **Éclair de génie** : 6 h au plus, même avec Coup de génie, qui n'apporte donc rien au-delà de 31 h 35 min d'étude. La recharge se compte depuis l'usage, pour tout l'empire. Si l'avance achevait l'étude, le bouton est refusé et reste disponible ; Réflexe attend lui aussi une étude assez longue.
 - **Inspiration** raccourcit la recharge de 20 % de la durée de chaque étude achevée, seulement pendant que l'Éclair recharge.
-- **Centre d'innovation jumeau** : la seconde étude doit porter sur une autre recherche, et rien ne doit attendre dans la file. Elle ne reçoit ni Fil continu, ni Départ lancé, ni Veille de nuit, ni Partage des résultats.
+- **Centre d'innovation jumeau** : la seconde étude doit porter sur une autre recherche, et rien ne doit attendre dans la file. Elle ne reçoit ni Fil continu, ni Départ lancé, ni Veille de nuit, ni Partage des résultats. Elle garde son allure jusqu'au bout et n'occupe aucune place de la file de recherche. La vue Empire appelle ce second centre « Second laboratoire ».
 
 ### Réseau
 
@@ -229,11 +229,11 @@ graph TB
 | 8 | **Spécialité** | clé | Choisissez une recherche : son prototype ne s'arrête jamais. Vous pouvez en changer une fois par semaine. Calcul Quantique et Cosmologie Appliquée sont exclues. |  |
 | 9 | **Révolution** | ultime | Une fois par semaine, d'un bouton : pendant 12 h, toutes vos recherches valent 1 niveau de plus. Gardez-la pour la grande offensive ou la nuit de défense. |  |
 
-- **Prototype** : toute recherche sauf Systèmes Offensifs, Champs de Protection et Métallurgie Avancée. Un nouveau prototype de la même recherche arrête le précédent.
+- **Prototype** : toute recherche sauf Systèmes Offensifs, Champs de Protection et Métallurgie Avancée. Un nouveau prototype d'étude de la même recherche arrête le précédent.
 - **Feu vert** : les prérequis de recherche se lisent au niveau atteint avec un prototype, la Spécialité ou la Révolution. Les prérequis de bâtiment ne changent pas.
 - **Ingénierie inverse** se déclenche sur une attaque de planète, que vous soyez attaquant ou défenseur, pour chaque technologie de combat où l'adversaire était plus haut que vous. La réduction vise votre niveau suivant, une fois.
 - **Double prototype** : jamais sur les technologies de combat.
-- **Banc d'essai** fonctionne aussi sur les technologies de combat, sans Prototype de combat. Il arrête le prototype d'étude en cours sur cette recherche et ne rapporte pas de Retombées.
+- **Banc d'essai** fonctionne aussi sur les technologies de combat, sans Prototype de combat. Il n'arrête pas le prototype d'étude en cours sur cette recherche : les deux tournent côte à côte et la recherche compte le meilleur des deux. Un nouveau Banc d'essai arrête seulement le précédent. Il ne rapporte pas de Retombées.
 - **Retombées** : la part est prise sur ce que l'étude a payé, et versée quand son prototype prend fin, même coupé par un nouveau, si la planète vous appartient encore.
 - **Spécialité** : une recherche déjà étudiée, +1 niveau en permanence. Une technologie de combat seulement avec Prototype de combat. Le délai de changement part du dernier changement.
 - **Révolution** : toutes vos recherches déjà étudiées, technologies de combat comprises.

@@ -1,4 +1,4 @@
-"""L'Archiviste : textes vérifiés sur le code (note du 15 octobre 2026, backend 7b255c83)."""
+"""L'Archiviste : textes vérifiés sur le code (note du 15 octobre 2026, backend 7b255c83 ; Bibliothèque d'alliance revue sur b7bdc0cd7 le 5 décembre 2026)."""
 
 FR = {
     'brief': "« Rien ne se perd ». L'Archiviste récupère ce que les autres laissent derrière eux : un savoir que d'autres ont déjà trouvé ([[b:memory]]), les épaves des batailles ([[b:wreck]]), et sa propre flotte quand elle tombe ([[b:registry]]).",
@@ -27,7 +27,7 @@ FR = {
 - [[archivist_registry_2]] au rang 3 (−12 %) : 4 000 000 → **3 520 000** métal ; avec [[archivist_registry_6:2]] (−20 % au total), **3 200 000**.
 - Une reconstruction qui prend 10 h sans talent : **8 h 41 min 45 s** avec [[archivist_registry_1]] (+15 %), **7 h 41 min 33 s** avec [[archivist_registry_4]] au rang 3 (+30 %), **6 h 40 min** avec [[archivist_registry_6:1]] (+50 %). Avec [[archivist_registry_3:1]] en plus, dans les 24 h qui suivent la perte (+70 %) : **5 h 52 min 57 s**.""",
     'branch_notes': {
-        'memory': """- **[[archivist_memory_3:1]]** : un niveau qu'un autre membre de votre alliance détient, à ce niveau ou plus haut. **[[archivist_memory_6:2]]** : le joueur classé juste au-dessus de vous au classement général. Ces deux listes sont relevées une fois par jour.
+        'memory': """- **[[archivist_memory_3:1]]** : un niveau qu'un autre membre de votre alliance détient, à ce niveau ou plus haut. **[[archivist_memory_6:2]]** : le joueur classé juste au-dessus de vous au classement général. Les niveaux de votre alliance sont relus aussitôt : quand vous validez vos talents ou appliquez un build, quand un membre arrive ou part, quand un allié termine une recherche. Le joueur classé au-dessus de vous est relevé une fois par jour.
 - **[[archivist_memory_5]]** : le niveau achevé doit être connu, et le suivant connu au moment où vous le lancez. L'avance est une part de la durée réelle de l'étude et s'ajoute au-delà du plafond des avances du Théoricien. Un seul élan à la fois : achever un autre niveau connu le remplace.
 - **[[archivist_memory_6:1]]** : le niveau le plus répandu est celui que le plus de joueurs comptés détiennent exactement (le plus bas en cas d'égalité). Seule la part de [[archivist_memory_4]] compte double : 10 + 15 × 2 = 40 %.
 - **[[archivist_memory_8]]** lève seulement le niveau de Centre d'innovation demandé : la planète doit tout de même avoir un Centre d'innovation.
@@ -97,7 +97,7 @@ EN = {
 - [[archivist_registry_2]] at rank 3 (−12%): 4,000,000 → **3,520,000** metal; with [[archivist_registry_6:2]] (−20% in total), **3,200,000**.
 - A rebuild taking 10 h with no talent: **8 h 41 min 45 s** with [[archivist_registry_1]] (+15%), **7 h 41 min 33 s** with [[archivist_registry_4]] at rank 3 (+30%), **6 h 40 min** with [[archivist_registry_6:1]] (+50%). With [[archivist_registry_3:1]] on top, within 24 h of the loss (+70%): **5 h 52 min 57 s**.""",
     'branch_notes': {
-        'memory': """- **[[archivist_memory_3:1]]**: a level another member of your alliance holds, at that level or higher. **[[archivist_memory_6:2]]**: the player ranked just above you in the general ranking. Both lists are read again once a day.
+        'memory': """- **[[archivist_memory_3:1]]**: a level another member of your alliance holds, at that level or higher. **[[archivist_memory_6:2]]**: the player ranked just above you in the general ranking. Your alliance's levels are read again at once: when you commit your talents or apply a build, when a member joins or leaves, when an ally finishes a research. The player ranked above you is read again once a day.
 - **[[archivist_memory_5]]**: the completed level must be known, and the next one known when you start it. The head start is a share of the study's real duration and adds past the Theorist's head start ceiling. One momentum at a time: completing another known level replaces it.
 - **[[archivist_memory_6:1]]**: the most common level is the one the most counted players hold exactly (the lowest on a tie). Only the [[archivist_memory_4]] share counts double: 10 + 15 × 2 = 40%.
 - **[[archivist_memory_8]]** only waives the required Innovation Center level: the planet must still have an Innovation Center.

@@ -88,7 +88,7 @@ Full branch: mines **+25%**, buildings **+25%**, ships and defences **+10%**, Pl
 - An **abandoned target** is a ruined world, an opponent controlled by the game, or a player inactive in the universe. The base plunder rate is 50%; Derelict Raiders and Organised Plunder add points to that rate.
 - **Stolen Archives** only counts plunders that bring back at least one hour of your home planet's production (the three resources added together). It advances the current study (the first one if two are running), never to completion; the 10 charges are counted over 24 hours from the first one.
 - **Prospector's Nose**: 33% of the chance of finding nothing moves to resources. On a deep-space cell never explored before, "nothing" goes from 33% to 22.11%, "resources" from 33% to 43.89%.
-- **Second Innovation Center**: the second study must differ from the first and only starts while a study is already running. At half speed, a 4 h study takes 8 h.
+- **Second Innovation Center**: the second study must differ from the first, and only starts while a study is already running and nothing waits in the queue. It keeps half speed to the end: a 4 h study takes 8 h. When the full-speed study ends, the next one takes its place, at full speed. The second centre's study holds no place in the research queue, and the Research page shows how long a study started in the second centre would take. The Empire view calls it "Second laboratory". The Theorist can raise it to 80% ([Twin Innovation Center](/en/dynasty/classes/theorist)).
 
 Full branch: research **+15%** and a second study, expedition stays **25%** shorter, plunder of abandoned targets **70%**, **+2 fields**, young colonies faster and young for up to **12 days** (**15** with Young Worlds).
 

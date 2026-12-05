@@ -32,7 +32,7 @@ Univers à vitesse 1. Un Excavateur minéral produit 30 × N × 1,1^N métal par
 
 **Filon complet sur la planète mère (Puits maître, l'Excavateur étant la mine du jour)**
 - L'Excavateur passe au niveau 21. Il produit comme un niveau 24 (21 + 1 par Puits maître + 1 par Veine mère + 1 par Galeries, seuil abaissé à 15) : 30 × 24 × 1,1^24 = **7 091 métal par heure**, pour l'énergie d'un niveau 21 (1 554). Le lendemain, s'il n'est plus la mine du jour, il produit comme un niveau 22 : 5 372.
-- Première coulée et Grandes coulées (4 h) : 4 × 7 091 = **28 364 métal** versés à la fin du niveau.
+- Première coulée et Grandes coulées (4 h) : 4 × 7 091 = **28 364 métal** versés à la fin du niveau, s'il reste assez de place dans l'entrepôt de métal.
 - Prospection au rang 3 : 7 091 × 15 % = 1 063 (arrondi inférieur) de plus par heure, soit **25 512 métal** sur les 24 h, à pleine énergie.
 - Carottage (production doublée) : 7 091 × 4 = **28 364 métal** de plus en 4 h, à pleine énergie.
 
@@ -183,9 +183,9 @@ graph TB
 | 8 | **Rien ne déborde** | clé | Quand un hangar est plein, 50 pts de la valeur de la production qui déborde est convertie dans la ressource de votre choix, à valeur égale : trois métal valent deux cristal ou un hydrogène. |  |
 | 9 | **Carottage** | ultime | Une fois par jour, la mine de votre choix produit deux fois plus pendant 4 h. Vous choisissez la mine et le moment. |  |
 
-- **Première coulée** : chaque niveau terminé d'une mine verse ses heures de production, y compris le niveau offert par Coup de maître. Le versement va directement dans le stock de la planète.
+- **Première coulée** : chaque niveau terminé d'une mine verse ses heures de production, y compris le niveau offert par Coup de maître. Le versement va directement dans le stock de la planète, sans dépasser la capacité des entrepôts : ce qui n'y tient pas est perdu.
 - **Puits maître** vaut pour la planète mère, **Mines jumelles** pour chaque colonie, dès le niveau 1 de la mine.
-- **Prospection** : le tirage se fait parmi toutes les mines debout de toutes vos planètes (pas les lunes), chacune avec la même chance quel que soit son niveau. Une nouvelle mine du jour est tirée peu après la fin des 24 h.
+- **Prospection** : le tirage se fait parmi toutes les mines debout de toutes vos planètes (pas les lunes), chacune avec la même chance quel que soit son niveau. Une nouvelle mine du jour est tirée peu après la fin des 24 h. Une notification vous dit quelle mine a été tirée, sur quelle planète et jusqu'à quand ; une mine que vous avez choisie (Filon choisi) n'est pas annoncée.
 - **Veine mère** ne vaut que pour la mine du jour, sur sa planète, tant que son jour court ; les autres mines n'en tirent rien.
 - **Filon choisi** : votre choix remplace la mine tirée et part pour 24 h ; vous rechoisissez à la fin de ces 24 h. Sans choix, le tirage continue.
 - **Double filon** : la baisse s'additionne aux autres réductions de bâtiment (Plans connus, Devis serré…) et compte au moment où vous lancez l'amélioration ; la mine doit être la mine du jour à cet instant.
@@ -239,7 +239,7 @@ graph TB
 
 - **Plans connus** : le niveau doit être atteint sur une **autre** de vos planètes ou lunes. Les réductions de bâtiment s'additionnent (Plans connus, Archives de chantier, Devis serré : 30 % au plus, 45 % sur la mine du jour avec Double filon) ; le prix est arrondi à l'unité supérieure.
 - **Achats groupés** : 10 % sur toutes les défenses, hors plafond de coût de la classe ; les vaisseaux ne sont plus concernés.
-- **Coup de maître** : seulement après une amélioration (pas une démolition), et si le niveau suivant est possible (niveau maximal, case libre).
+- **Coup de maître** : seulement après une amélioration (pas une démolition), et si le niveau suivant est possible (case libre, niveau maximal pour les rares bâtiments qui en ont un). Une notification annonce le niveau offert, le bâtiment et la planète. Une mine montée ainsi verse aussi Première coulée.
 - **Acompte** : l'ordre protégé est le premier ordre **en attente** dans la file de la planète, pas celui en cours (déjà payé), ni une démolition. La part abritée, au plus le stock, est retirée de ce qui peut être pillé ; le taux de pillage s'applique ensuite au reste.
 - **Crédit de chantier** : il faut au moins 90 % de **chaque** ressource. Tout le stock disponible part, le manque devient une dette prélevée sur le stock dès qu'il se remplit, avant toute autre dépense. Pas de nouveau crédit tant qu'une dette court. **Paiement en métal** paie en métal le cristal et l'hydrogène qui manquent, s'il y a assez de métal. Les deux ne valent que pour les bâtiments.
 - **Commande d'État** : vous désignez sur une planète le prochain niveau d'un bâtiment ; le prix baisse dès la désignation, que vous pouvez changer tant que l'ordre n'est pas payé. La remise porte sur le prix déjà réduit par les autres talents.
@@ -263,7 +263,7 @@ Ce que les talents des deux arbres peuvent apporter au plus à cette classe, lev
 
 | Build | Répartition | Ce qu'il obtient |
 |---|---|---|
-| Mineur | Filon 15 · Fonderie 10 | Carottage, la mine du jour à 3 niveaux de plus dès le niveau 15, 4 h de production à chaque niveau de mine, Prospection à 15 % sur une mine choisie (Filon choisi) ou −15 % sur son amélioration (Double filon), Rien ne déborde ; niveaux connus −25 % (−30 % avec Devis serré), Coup de maître 6 %, Acompte 30 % |
+| Mineur | Filon 15 · Fonderie 10 | Carottage, la mine du jour à 3 niveaux de plus dès le niveau 15, 4 h de production à chaque niveau de mine, Prospection à 15 % sur une mine choisie (Filon choisi) ou −15 % sur son amélioration (Double filon), Rien ne déborde ; niveaux connus −25 % (−30 % avec Devis serré), Coup de maître 3 %, Acompte 30 % |
 | Contremaître absent | Chantier 15 · Filon 10 | réserve de 80 % du temps vide, 5 h (Relais automatique) ou 8 h (Banque d'heures) par planète, Dock orbital compris, Rattrapage 15 %, Avance partagée, Coup de collier ; 4 h de production à chaque niveau de mine, Prospection 15 %, Veine mère sur la mine du jour |
 | Colonisateur | Fonderie 15 · Chantier 10 | Commande d'État, Plans d'alliance, Acompte jusqu'à 60 %, niveaux connus −25 % ; réserve de 50 % du temps vide jusqu'à 5 h ou 8 h, Rattrapage 15 % sur les colonies, Chantier spatial de nuit |
 
@@ -279,6 +279,7 @@ Avant la rangée 7 de la branche principale, placez au moins 2 points dans la se
 - **Plans connus ne vaut que pour un niveau déjà atteint** sur une autre de vos planètes (ou chez un membre de votre alliance avec Plans d'alliance) : la planète la plus avancée paie plein tarif.
 - **Acompte protège l'ordre en attente** : gardez un ordre en file derrière celui en cours. Au plus 60 % de son coût, jamais plus que le stock ; le pillard prend son taux sur le reste.
 - **Les réductions de coût ne changent pas les points** : points et expérience se calculent sur le prix du catalogue.
+- **Première coulée ne remplit pas un entrepôt plein** : le versement s'arrête à la capacité, le reste est perdu. Videz ou agrandissez l'entrepôt avant la fin d'un gros niveau de mine.
 
 ## Pages liées
 

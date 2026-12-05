@@ -181,7 +181,7 @@ graph TB
 | 8 | **Working Memory** | key | A known level starts without the innovation center level it requires: the other requirements are enough. |  |
 | 9 | **Universal Library** | ultimate | A level counts as known as soon as a single player of the universe holds it. Only the first to reach it gains nothing on that research. |  |
 
-- **Alliance Library**: a level another member of your alliance holds, at that level or higher. **Neck and Neck**: the player ranked just above you in the general ranking. Both lists are read again once a day.
+- **Alliance Library**: a level another member of your alliance holds, at that level or higher. **Neck and Neck**: the player ranked just above you in the general ranking. Your alliance's levels are read again at once: when you commit your talents or apply a build, when a member joins or leaves, when an ally finishes a research. The player ranked above you is read again once a day.
 - **Momentum**: the completed level must be known, and the next one known when you start it. The head start is a share of the study's real duration and adds past the Theorist's head start ceiling. One momentum at a time: completing another known level replaces it.
 - **Catching Up**: the most common level is the one the most counted players hold exactly (the lowest on a tie). Only the Archive Holdings share counts double: 10 + 15 × 2 = 40%.
 - **Working Memory** only waives the required Innovation Center level: the planet must still have an Innovation Center.

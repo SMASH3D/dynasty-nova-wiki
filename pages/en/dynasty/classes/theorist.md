@@ -27,7 +27,7 @@ updated: "2026-10-21T16:00:26.928Z"
 4. Generic research speed and the second parallel study (Second Innovation Center) are in the [common tree](/en/dynasty/common-tree). The Theorist's tree only holds mechanics of its own. Its two **accents** are the Innovation Centers' build speed (Flat-Pack Benches) and the cost of research levels from the 11th on (Patents).
 5. **Head starts.** A study may start with part of its time already elapsed. Unbroken Thread or Flying Start, plus Night Watch and Shared Results, never exceed **10%** of the study all together. Symposium, Kept Draft and the Archivist's momentum add on top. No head start ever completes a study.
 6. **Research network.** With no talent, [Stellar Collaboration](/en/research/stellar-collaboration) level N pools the N best Innovation Centers of your other planets, if they are at least as advanced as the studying one. The network shortens the study, never its cost.
-7. **Prototype.** A prototype makes a research count some levels higher for a while, wherever the game reads its level (fleet slots, number of planets, network Centers, combat...), never past its maximum level. It only applies to a research studied at least once. The three **combat technologies** (Weapon Systems, Shielding Technology, Armor Technology) only get a study prototype with Combat Prototype.
+7. **Prototype.** A prototype makes a research count some levels higher for a while, wherever the game reads its level (fleet slots, number of planets, network Centers, combat...), never past the maximum level of the few researches that have one (Stellar Diplomacy, 8). It only applies to a research studied at least once. The three **combat technologies** (Weapon Systems, Shielding Technology, Armor Technology) only get a study prototype with Combat Prototype.
 8. Prototype, Specialty and Revolution **do not add up** on the same research: it takes the largest of the three bonuses.
 9. Research cost reductions (Protocols, Patents, Reverse Engineering) add up, then each resource is rounded up. They do not shorten the study, whose duration is computed on the normal price.
 
@@ -186,7 +186,7 @@ graph TB
 - **Kept Draft**: only a running study can be cancelled with its progress. It gets it back when you start the same level of the same research again, past the 10% ceiling. One draft per research, the latest.
 - **Flash of Genius**: 6 h at most, even with Stroke of Genius, which therefore adds nothing past 31 h 35 min of study. The recharge counts from use, for the whole empire. If the advance would complete the study, the button is refused and stays available; Reflex also waits for a long enough study.
 - **Inspiration** shortens the recharge by 20% of each completed study's duration, only while the burst is recharging.
-- **Twin Innovation Center**: the second study must be another research, and nothing may wait in the queue. It gets neither Unbroken Thread, Flying Start, Night Watch nor Shared Results.
+- **Twin Innovation Center**: the second study must be another research, and nothing may wait in the queue. It gets neither Unbroken Thread, Flying Start, Night Watch nor Shared Results. It keeps its pace to the end and holds no place in the research queue. The Empire view calls this second centre "Second laboratory".
 
 ### Network
 
@@ -232,11 +232,11 @@ graph TB
 | 8 | **Specialty** | key | Choose a research: its prototype never ends. You can change it once a week. Quantum Computing and Astrophysics are excluded. |  |
 | 9 | **Revolution** | ultimate | Once a week, at the press of a button: for 12 h, all your researches count 1 level higher. Keep it for the big offensive or the night of defense. |  |
 
-- **Prototype**: every research except Weapon Systems, Shielding Technology and Armor Technology. A new prototype of the same research ends the previous one.
+- **Prototype**: every research except Weapon Systems, Shielding Technology and Armor Technology. A new study prototype of the same research ends the previous one.
 - **Green Light**: research requirements are read at the level reached with a prototype, Specialty or Revolution. Building requirements do not change.
 - **Reverse Engineering** triggers on a planet attack, whether you attack or defend, for each combat technology where the opponent was higher than you. The discount targets your next level, once.
 - **Double Prototype**: never on combat technologies.
-- **Test Bench** also works on combat technologies, without Combat Prototype. It ends the running study prototype of that research and gives no Spin-offs.
+- **Test Bench** also works on combat technologies, without Combat Prototype. It does not end the running study prototype of that research: both run side by side and the research counts the better of the two. A new Test Bench only ends the previous one. It gives no Spin-offs.
 - **Spin-offs**: the share is taken on what the study paid, and paid when its prototype ends, even cut short by a new one, if the planet is still yours.
 - **Specialty**: a research already studied, +1 level for good. A combat technology only with Combat Prototype. The change delay counts from the last change.
 - **Revolution**: all your researches already studied, combat technologies included.
