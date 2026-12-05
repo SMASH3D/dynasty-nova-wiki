@@ -37,7 +37,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 ### Rangs et fonctions
 11. Chaque membre a un **rang** : Fondateur, Vice-président, Officier, Membre ou Recrue. On n'agit que sur un membre de rang inférieur au sien.
-12. Un membre peut aussi recevoir une ou plusieurs **fonctions** : Diplomate, Stratège, Intendant, Recruteur, Coordinateur. Rangs et fonctions donnent des droits (voir « Qui peut quoi »). Voter n'est pas un droit : tous les membres votent. Mener une opération groupée non plus : tout membre peut en ouvrir une, et la fonction Stratège ne donne aujourd'hui aucun droit de plus.
+12. Un membre peut aussi recevoir une ou plusieurs **fonctions** : Diplomate, Stratège, Intendant, Recruteur, Coordinateur. Rangs et fonctions donnent des droits (voir « Qui peut quoi »). Voter n'est pas un droit : tous les membres votent. Mener une [opération groupée](/fr/combat/garrisons-and-operations) non plus : tout membre peut en ouvrir une, et la fonction Stratège ne donne aujourd'hui aucun droit de plus.
 
 ### Le fondateur
 13. Le fondateur **ne peut pas quitter** son alliance : il doit d'abord céder sa place à un membre présent et membre depuis au moins 24 heures, et devient alors vice-président. Ce choix est définitif.
@@ -110,5 +110,6 @@ Un Officier n'agit que sur les membres de rang inférieur au sien. Membre et Rec
 
 - [Pactes, fair-play et guerres](/fr/players/pacts-and-wars)
 - [Missions et station d'alliance](/fr/players/alliance-missions)
+- [Garnisons et opérations groupées](/fr/combat/garrisons-and-operations)
 - [Messagerie et rapports](/fr/players/messages-and-reports)
 - [Liste des technologies](/fr/research/technologies)

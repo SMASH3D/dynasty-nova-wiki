@@ -250,6 +250,7 @@ Total : 58 points de doctrine pour tout l'arbre, quand les niveaux en donnent 50
 ## Pages liées
 
 - [Alliances](/fr/players/alliances)
+- [Garnisons et opérations groupées](/fr/combat/garrisons-and-operations)
 - [Pactes, fair-play et guerres](/fr/players/pacts-and-wars)
 - [Messagerie et rapports](/fr/players/messages-and-reports)
 - [La vue galaxie](/fr/universe/galaxy-view)

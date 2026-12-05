@@ -167,12 +167,6 @@ Nouvelle page (16 octobre 2026, non publiée jusqu'à la mise en production de l
 | P-115 | `players/account-deletion` | Supprimer son compte | Demande depuis les Paramètres, 7 jours sous protection, annulation (lien du mail, 48 h, 30 jours), alliances, ce qui disparaît, abonnements. | code, publiée le 21 octobre 2026 | |
 | P-117 | `players/account-credentials` | Pseudo, e-mail et mot de passe | Onglet Compte des Paramètres, mot de passe actuel exigé, pseudo gratuit tous les 7 jours (identifiant de connexion, « Anciennement » et réservation 30 jours, anciens liens), adresse par code de 6 chiffres valable 30 minutes, ancienne adresse prévenue, 24 h entre deux changements, autres sessions fermées au changement de mot de passe, rien pendant une suppression. Rédigée d'après le code le 27 octobre 2026 (CRD-402), non publiée, à publier après la fusion de Backend#666 et Frontend#1395. | code | |
 
-Nouvelle page (5 décembre 2026, non publiée) :
-
-| ID | Chemin | Page | Contenu | Sources | Manque |
-|---|---|---|---|---|---|
-| P-131 | `players/grouped-operations` | Garnisons et opérations groupées | Garnison (durées, hydrogène de garde, places, réglage d'accueil, combat, Station de réparation, retours), appel à l'aide (3 par 24 h, garde de 2 h, retrait), opération groupée (modes « On y va ensemble » et « Rendez-vous sur la cible », places, rassemblement, réserve d'hydrogène, butin au mérite), alliés d'un pacte d'alliance, budget d'attaques d'alliance. Rédigée d'après le code le 5 décembre 2026 (Backend#657 à #865), non publiée. | code | |
-
 ### `misc`, divers
 | ID | Chemin | Page | Contenu | Sources | Manque |
 |---|---|---|---|---|---|
@@ -459,7 +453,7 @@ Règle : aucune de ces formules ne va dans le wiki avant confirmation. Les pages
 - `dynasty-42` ⏳ (éditorial) Le Chœur : ses deux classes n'ont ni arbre ni nom affiché par le client ; le wiki ne les nomme plus (« Essaim », « Rémanence » étaient des traductions du wiki).
 
 ### Alliances, audit du 5 décembre 2026
-- `fleet-05` ✅ (code, 5 décembre 2026) Les attaques groupées existent : opérations groupées (deux modes) et garnisons, réservées aux membres d'une alliance et aux alliés d'un pacte d'alliance, derrière un interrupteur d'univers (ouvert sur Redline). Page P-131, non publiée.
+- `fleet-05` ✅ (code, 5 décembre 2026) Les attaques groupées existent : opérations groupées (deux modes) et garnisons, réservées aux membres d'une alliance et aux alliés d'un pacte d'alliance, derrière un interrupteur d'univers (ouvert sur Redline). Page P-68 `combat/garrisons-and-operations` (lot Combat), non publiée.
 - `alliance-01` ⚠️ (code, 5 décembre 2026) L'arbre de doctrine compte 21 talents pour 58 points (Backend#657, migration `Version20270203094517`), mais les niveaux ne donnent que 50 points (`AllianceExperience::LAST_REWARDED_LEVEL = 45`). `AllianceStanding::of()` ne trouve donc aucun niveau qui paie l'arbre (`firstLevelGranting(58)` = null) : l'arbre ne peut jamais être complet et le prestige est inatteignable, avec les cosmétiques qui en dépendent (emblèmes Épée, Diamant, Trophée, Flamme ; bannières Constellation, Pulsar, Singularité). Le backlog (GROUPED_ATTACKS_BACKLOG.md §3) prévoyait « niveau 53 pour le finir ». Voulu ? Le wiki écrit seulement que l'arbre coûte 58 points pour 50 donnés, sans parler du prestige.
 - `alliance-02` ⏳ (5 décembre 2026) Les chiffres des missions (objectifs, récompenses, plafonds, bases des missions) sont réglables par univers (`AllianceMissionEconomies::for()`, `tunedBy()`). Quelles valeurs sont en vigueur sur Redline ? Le wiki donne les défauts de `config/services.yaml` et un encart sans valeur Redline.
 - `alliance-03` ⚠️ (éditoriale, 5 décembre 2026) La fonction Stratège donne le droit `MANAGE_GROUPED_ATTACKS`, que rien ne lit : tout membre ouvre une opération. Le jeu la décrit « Opérations groupées autorisées ». Le wiki (P-86, règle 12) dit qu'elle ne donne aucun droit de plus. Faut-il corriger le libellé du jeu ou donner un rôle à la fonction ?
@@ -524,7 +518,7 @@ Traduction des noms français, à utiliser dans les pages EN (et ES tant que le 
 
 **Expérience et niveau (24 octobre 2026)** : P-116 rédigée en FR et EN, non publiée, à créer (`create`) après fusion. À sa publication : lien depuis l'index `dynasty` (FR et EN), et la question de la FAQ peut pointer vers elle plutôt que vers Talents et Classes. La FAQ (P-08) reçoit dès maintenant une rubrique « Niveau et talents ».
 
-**Audit Alliances (5 décembre 2026)** : P-86 et P-88 réécrites (FR et EN, publiées, à pousser après fusion) ; P-131 `players/grouped-operations` créée en FR et EN, non publiée, sans lien depuis les index (à `create` après fusion). Touche-à-tout (Backend#905) n'est que sur `main` : la règle du tableau des missions attend la sortie.
+**Audit Alliances (5 décembre 2026)** : P-86 et P-88 réécrites (FR et EN, publiées, à pousser après fusion) ; elles renvoient vers P-68 `combat/garrisons-and-operations` (lot Combat) pour les garnisons et opérations groupées. Touche-à-tout (Backend#905) n'est que sur `main` : la règle du tableau des missions attend la sortie.
 
 **Bloquées** :
 | Page | Bloquée par |

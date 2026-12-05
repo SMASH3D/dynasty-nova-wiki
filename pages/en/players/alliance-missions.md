@@ -250,6 +250,7 @@ Total: 58 doctrine points for the whole tree, while levels give 50 at most.
 ## Related pages
 
 - [Alliances](/en/players/alliances)
+- [Garrisons and grouped operations](/en/combat/garrisons-and-operations)
 - [Pacts, fair play and wars](/en/players/pacts-and-wars)
 - [Messages and reports](/en/players/messages-and-reports)
 - [The galaxy view](/en/universe/galaxy-view)

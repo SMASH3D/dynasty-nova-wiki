@@ -37,7 +37,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 ### Ranks and functions
 11. Each member has a **rank**: Founder, Vice-president, Officer, Member or Recruit. You only act on a member ranked below you.
-12. A member can also be given one or more **functions**: Diplomat, Strategist, Quartermaster, Recruiter, Coordinator. Ranks and functions grant rights (see "Who can do what"). Voting is not a right: every member votes. Leading a grouped operation is not one either: any member can open one, and the Strategist function grants no further right today.
+12. A member can also be given one or more **functions**: Diplomat, Strategist, Quartermaster, Recruiter, Coordinator. Ranks and functions grant rights (see "Who can do what"). Voting is not a right: every member votes. Leading a [grouped operation](/en/combat/garrisons-and-operations) is not one either: any member can open one, and the Strategist function grants no further right today.
 
 ### The founder
 13. The founder **cannot leave** the alliance: they must first hand the founding seat to a member who is present and has been a member for at least 24 hours, and then become vice-president. This choice is final.
@@ -110,5 +110,6 @@ An Officer only acts on members ranked below them. Member and Recruit get no rig
 
 - [Pacts, fair play and wars](/en/players/pacts-and-wars)
 - [Alliance missions and station](/en/players/alliance-missions)
+- [Garrisons and grouped operations](/en/combat/garrisons-and-operations)
 - [Messages and reports](/en/players/messages-and-reports)
 - [Technologies list](/en/research/technologies)
