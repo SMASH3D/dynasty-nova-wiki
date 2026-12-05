@@ -52,6 +52,7 @@ def index(lang):
 - [Les dynasties](/fr/dynasty/dynasties)
 - [Les classes](/fr/dynasty/classes)
 - [Les talents : points, portes et réinitialisation](/fr/dynasty/talents)
+- [Expérience et niveau](/fr/dynasty/experience)
 - [L'arbre commun](/fr/dynasty/common-tree)
 
 ### Arbres de classe
@@ -76,6 +77,7 @@ def index(lang):
 - [The dynasties](/en/dynasty/dynasties)
 - [The classes](/en/dynasty/classes)
 - [Talents: points, gates and resets](/en/dynasty/talents)
+- [Experience and level](/en/dynasty/experience)
 - [The common tree](/en/dynasty/common-tree)
 
 ### Class trees

@@ -207,7 +207,7 @@ graph TB
 | 3 | **A · Continuous pour** | choice | An order that starts on its own after the previous one begins with 10% of its time already done. | |
 |  | **B · Poured foundations** |  | An order you start by hand begins with 5% of its duration already done, 30 min at least, at most 50%. | |
 | 4 | **Catch-up** | 3 ranks | On a colony, a building still below your home planet's level builds 15% faster. | 3 × 5% |
-| 5 | **Night shipyard** | key | Your idle shipyard sets head start aside too, and it can shorten your ships and defenses. |  |
+| 5 | **Night shipyard** | key | Your idle Orbital Dock sets head start aside too, and it can shorten your ships and defenses. |  |
 | 6 | **A · Hour bank** | choice | Head start is no longer paid on its own: you keep it, up to 8 h, and pay it into the order of your choice. | |
 |  | **B · Automatic relay** |  | Head start is still paid into the next order, and you can set aside 1 h more. | |
 | 7 | **Head start plans** | 3 ranks | Your yard sets aside 30% more of its idle time. | 3 × 10% |
@@ -229,16 +229,16 @@ graph TB
 | Row | Node | Type | Effect (full node) | Per rank |
 |---|---|---|---|---|
 | 1 | **Known plans** | key | A building level you already reached on another of your planets costs 10% less. |  |
-| 2 | **Master stroke** | 3 ranks | Each finished building has a 6% chance to reach the next level too, for free. | 3 × 2% |
+| 2 | **Master stroke** | 3 ranks | Each finished building has a 3% chance to reach the next level too, for free. | 3 × 1% |
 | 3 | **A · Tight quote** | choice | Your buildings cost 5% less. | |
 |  | **B · Bulk buying** |  | Your defenses cost 10% less. | |
 | 4 | **Yard archives** | 3 ranks | Levels you already know cost another 15% less. | 3 × 5% |
 | 5 | **Down payment** | key | The resources set aside for the order at the head of your building queue are safe from looting, up to 30% of its cost. |  |
-| 6 | **A · Yard credit** | choice | An order starts even when up to 10% of its resources are missing; the rest is taken from your production. | |
-|  | **B · Metal payment** |  | The crystal or hydrogen an order lacks is paid in metal: 2 metal per missing unit. | |
+| 6 | **A · Yard credit** | choice | A building upgrade starts even when up to 10% of its resources are missing; the rest is taken from your production. Does not apply to research, ships or defenses. | |
+|  | **B · Metal payment** |  | The crystal or hydrogen a building upgrade lacks is paid in metal: 2 metal per missing unit. Does not apply to research, ships or defenses. | |
 | 7 | **Yard vault** | 3 ranks | Down payment shelters another 30% of the order's cost. | 3 × 10% |
 | 8 | **Alliance plans** | key | A level a member of your alliance already reached counts as known for Known plans. |  |
-| 9 | **State order** | ultimate | Once a week, the upgrade of your choice costs 50% less. |  |
+| 9 | **State order** | ultimate | Once a week, the building upgrade of your choice costs 50% less. Does not apply to research, ships or defenses. |  |
 
 - **Known plans**: the level must be reached on **another** of your planets or moons. Building reductions add up (Known plans, Yard archives, Tight quote: 30% at most, 45% on the mine of the day with Double lode); the price is rounded up.
 - **Bulk buying**: 10% on every defence, outside the class's cost cap; ships are no longer covered.

@@ -71,14 +71,14 @@ Full branch: mines **+25%**, buildings **+25%**, ships and defences **+10%**, Pl
 | 2 | **Cartographers** | 5 ranks | Your expeditions spend 25% less time exploring: the exploration time you choose is shortened by as much. | 5 × 5% |
 | 3 | **A · Ark** | choice | Your colony ships cost 25% less and build 50% faster; your colonisations fly 25% faster. | |
 |  | **B · Young Worlds** |  | A founded colony stays young 3 days longer. | |
-| 4 | **Derelict Raiders** | 5 ranks | Against an inactive player, a ruined world or a masterless empire, you plunder 10 pts more resources. | 5 × 2 pts |
+| 4 | **Derelict Raiders** | 5 ranks | Against an inactive player, a ruined world or a masterless base, you plunder 10 pts more resources. | 5 × 2 pts |
 | 5 | **Surveyors** | key | Each of your planets gains 2 buildable fields. |  |
 | 6 | **A · Expeditions** | choice | Your expeditions bring back 20% more. | |
 |  | **B · Astrometry** |  | Your espionage and astrophysics research progresses 15% faster. | |
 | 7 | **Pioneer Outposts** | 5 ranks | While a colony is young, it builds 20% faster and its mines produce 25% more, and it stays young 5 days longer. | 5 × 4% |
 | 8 | **A · Stolen Archives** | choice | Each profitable plunder of an abandoned target advances your current research by 1% of its remaining time (10 times a day). | |
 |  | **B · Prospector's Nose** |  | 33% of your expeditions that find nothing bring back resources instead. | |
-| 9 | **Organised Plunder** | 5 ranks | Against an inactive player, a ruined world or a masterless empire, you plunder 10 pts more resources. | 5 × 2 pts |
+| 9 | **Organised Plunder** | 5 ranks | Against an inactive player, a ruined world or a masterless base, you plunder 10 pts more resources. | 5 × 2 pts |
 | 10 | **Second Innovation Center** | ultimate | Second Innovation Center: you can run two studies at once; the second progresses at 50% of the normal speed. |  |
 
 - **Method** and **Astrometry** share the same 25% cap: with Method full, Tactical Intelligence and Applied Cosmology go 25% faster, not 30%.

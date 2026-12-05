@@ -193,8 +193,8 @@ graph TB
 |---|---|---|---|---|
 | 1 | **Liaison montante** | clé | Le réseau d'étude accepte les centres d'innovation jusqu'à 2 niveaux sous celui qui étudie. |  |
 | 2 | **Labos de campagne** | 3 rangs | Chacun de vos centres d'innovation mis en réseau compte 3 niveaux de plus. | 3 × 1 |
-| 3 | **A · Antenne lointaine** | choix | Le réseau d'étude accepte les centres d'innovation jusqu'à 5 niveaux sous celui qui étudie : pour un empire de jeunes colonies. | |
-|  | **B · Labo-mère** |  | Le centre d'innovation qui étudie compte 3 niveaux de plus : pour un empire compact. | |
+| 3 | **A · Antenne lointaine** | choix | Le réseau d'étude accepte les centres d'innovation jusqu'à 5 niveaux sous celui qui étudie : pour une dynastie aux colonies jeunes. | |
+|  | **B · Labo-mère** |  | Le centre d'innovation qui étudie compte 3 niveaux de plus : pour une dynastie aux bases groupées. | |
 | 4 | **Paillasses en kit** | 3 rangs | Vos centres d'innovation se construisent 9 % plus vite. | 3 × 3 % |
 | 5 | **Un labo de plus** | clé | Le réseau d'étude met en commun 1 centre d'innovation de plus que Collaboration Stellaire ne l'autorise. |  |
 | 6 | **A · Réseau vivant** | choix | Quand un centre d'innovation du réseau monte de niveau pendant une étude, son temps restant est recalculé, jamais plus lent. | |

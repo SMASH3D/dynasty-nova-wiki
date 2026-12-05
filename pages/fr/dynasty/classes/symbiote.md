@@ -182,15 +182,15 @@ graph TB
 |---|---|---|---|---|
 | 1 | **Sang-froid** | clé | Les bonus de température de vos planètes, le froid pour l'hydrogène et la chaleur pour le solaire, sont 10 % plus forts. |  |
 | 2 | **Climatiseur planétaire** | 3 rangs | Sur chaque planète, décalez la température de 30° vers le froid ou vers le chaud, réglable une fois par semaine. | 3 × 10° |
-| 3 | **A · Pôle froid** | choix | Le bonus de froid de votre synthétiseur d'hydrogène est encore 25 % plus fort. | |
+| 3 | **A · Pôle froid** | choix | Le bonus de froid de votre Condensateur d'hydrogène est encore 25 % plus fort. | |
 |  | **B · Pôle chaud** |  | Le bonus de chaleur de vos centrales solaires et de vos satellites est encore 25 % plus fort. | |
-| 4 | **Peau de lumière** | 3 rangs | La part de l'énergie de vos satellites solaires qui vient de la température est 45 % plus forte. | 3 × 15 % |
+| 4 | **Peau de lumière** | 3 rangs | La part de l'énergie de vos Collecteurs solaires qui vient de la température est 45 % plus forte. | 3 × 15 % |
 | 5 | **La saison longue** | clé | Vos centrales solaires produisent toujours comme au plus chaud du mois, au lieu de suivre le cycle. |  |
-| 6 | **A · Racines profondes** | choix | Sur une planète trop chaude, le rendement de votre synthétiseur d'hydrogène ne descend jamais sous ×1. | |
+| 6 | **A · Racines profondes** | choix | Sur une planète trop chaude, le rendement de votre Condensateur d'hydrogène ne descend jamais sous ×1. | |
 |  | **B · Soleil d'hiver** |  | Sur une planète froide, le rendement de vos centrales solaires ne descend jamais sous ×1,25. | |
 | 7 | **Écoute du climat** | 3 rangs | Les bonus de température de vos planètes sont encore 30 % plus forts. | 3 × 10 % |
-| 8 | **Satellites d'altitude** | clé | Vos satellites solaires produisent comme si la planète était 40° plus chaude. |  |
-| 9 | **Les deux saisons** | ultime | Votre synthétiseur d'hydrogène lit la température la plus froide de la planète, et non la plus chaude. |  |
+| 8 | **Satellites d'altitude** | clé | Vos Collecteurs solaires produisent comme si la planète était 40° plus chaude. |  |
+| 9 | **Les deux saisons** | ultime | Votre Condensateur d'hydrogène lit la température la plus froide de la planète, et non la plus chaude. |  |
 
 - **Sang-froid** et **Écoute du climat** s'additionnent (40 % au plus) et jouent sur le Condensateur d'hydrogène et les Capteurs photovoltaïques, pas sur les Collecteurs solaires.
 - **Climatiseur planétaire** : jamais sur une lune. Le premier réglage est immédiat ; ensuite chaque planète attend 7 jours entre deux réglages, revenir à « aucun décalage » compris. Le décalage vaut pour le Condensateur, les Capteurs et les Collecteurs à la fois, dans le même sens : vers le froid, plus d'hydrogène et moins d'énergie solaire.
@@ -215,8 +215,8 @@ graph TB
 | 5 | **Marcottage** | clé | Le bonus de position de vos planètes est encore 90 % plus fort. |  |
 | 6 | **A · Terrain gagné** | choix | Chacune de vos planètes gagne 2 cases constructibles. | |
 |  | **B · Lune pleine** |  | Vos lunes ne sont plus limitées par leur diamètre : chaque niveau de base lunaire leur donne toutes ses cases. | |
-| 7 | **Sol vivant** | 3 rangs | Votre terraformeur et votre base lunaire coûtent 24 % de moins. | 3 × 8 % |
-| 8 | **Terraformeur vivant** | clé | Chaque niveau de terraformeur donne +1 case en plus de ses 5. |  |
+| 7 | **Sol vivant** | 3 rangs | Votre Modulateur planétaire et votre Base lunaire coûtent 24 % de moins. | 3 × 8 % |
+| 8 | **Terraformeur vivant** | clé | Chaque niveau de Modulateur planétaire donne +1 case en plus de ses 5. |  |
 | 9 | **Transplantation** | ultime | Une fois par semaine, déplacez une colonie vers une position libre de son système, bâtiments et lune compris, si aucune flotte n'est en vol vers elle ou depuis elle. |  |
 
 - **Racines** et **Lunes creusées** fixent un **plancher** : les mines de métal et de cristal de chacune de vos planètes, planète mère comprise, ont au moins ce bonus de position (15 %, puis 30 % au rang 3 de Lunes creusées), où qu'elles soient. Le plancher remplace un bonus plus faible, il ne s'y ajoute pas. Les lunes n'en ont pas.
@@ -262,16 +262,16 @@ Ce que les talents des deux arbres peuvent apporter au plus à cette classe, lev
 | Plafond de la classe (talents des deux arbres) | Ce que l'arbre de classe atteint |
 |---|---|
 | Les bonus de température (le froid pour l'hydrogène, la chaleur pour le solaire) gagnent 40 % d'amplitude | 40 % |
-| Le bonus de froid du synthétiseur d'hydrogène gagne 25 % d'amplitude | 25 % |
+| Le bonus de froid du Condensateur d'hydrogène gagne 25 % d'amplitude | 25 % |
 | Le bonus de chaleur de la centrale solaire et des satellites gagne 25 % d'amplitude | 25 % |
-| La part de l'énergie des satellites solaires qui vient de la température gagne 45 % d'amplitude | 45 % |
+| La part de l'énergie des Collecteurs solaires qui vient de la température gagne 45 % d'amplitude | 45 % |
 | Chaque planète a au moins 30 % de bonus de position sur ses mines de métal et de cristal | 30 % |
 | La planète mère reçoit 105 % du bonus de position de sa place dans le système | 105 % |
 | Le bonus de position des mines de métal gagne 20 % d'amplitude | 20 % |
 | Le bonus de position des mines de cristal gagne 20 % d'amplitude | 20 % |
 | Le bonus de position dans le système gagne 90 % d'amplitude | 90 % |
 | +4 champs sur chaque planète | 2 |
-| −24 % de coût du terraformeur et de la base lunaire | 24 % |
+| −24 % de coût du Modulateur planétaire et de la Base lunaire | 24 % |
 | −15 % de coût des bâtiments sur un petit monde | 15 % |
 
 La ligne des cases se complète avec Arpenteurs de l'arbre commun (+2) : l'arbre de classe n'en donne que 2 sur les 4. Les bonus de l'Hôte, le Climatiseur, les planchers de rendement, les cases du Modulateur sont des mécaniques bornées à ce que l'arbre donne : aucun point n'y est perdu.

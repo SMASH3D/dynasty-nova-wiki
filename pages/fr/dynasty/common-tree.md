@@ -68,14 +68,14 @@ Branche pleine : mines **+25 %**, bâtiments **+25 %**, vaisseaux et défenses *
 | 2 | **Cartographes** | 5 rangs | Vos expéditions explorent 25 % moins longtemps : la durée d'exploration que vous choisissez est raccourcie d'autant. | 5 × 5 % |
 | 3 | **A · Arche** | choix | Vos vaisseaux de colonisation coûtent 25 % de moins et se construisent 50 % plus vite ; vos colonisations volent 25 % plus vite. | |
 |  | **B · Jeunes mondes** |  | Une colonie fondée reste jeune 3 jours de plus. | |
-| 4 | **Pillards d'abandonnés** | 5 rangs | Contre un joueur inactif, un monde en ruine ou un empire sans maître, vous pillez 10 pts de ressources en plus. | 5 × 2 pts |
+| 4 | **Pillards d'abandonnés** | 5 rangs | Contre un joueur inactif, un monde en ruine ou une base sans maître, vous pillez 10 pts de ressources en plus. | 5 × 2 pts |
 | 5 | **Arpenteurs** | clé | Chacune de vos planètes gagne 2 cases constructibles. |  |
 | 6 | **A · Expéditions** | choix | Vos expéditions rapportent 20 % de plus. | |
 |  | **B · Astrométrie** |  | Vos recherches d'espionnage et d'astrophysique avancent 15 % plus vite. | |
 | 7 | **Comptoirs pionniers** | 5 rangs | Tant qu'une colonie est jeune, elle construit 20 % plus vite et ses mines produisent 25 % de plus, et elle reste jeune 5 jours de plus. | 5 × 4 % |
 | 8 | **A · Archives volées** | choix | Chaque pillage rentable d'une cible abandonnée avance votre recherche en cours de 1 % de son temps restant (10 fois par jour). | |
 |  | **B · Flair de prospecteur** |  | 33 % de vos expéditions qui ne trouvent rien ramènent des ressources à la place. | |
-| 9 | **Pillage organisé** | 5 rangs | Contre un joueur inactif, un monde en ruine ou un empire sans maître, vous pillez 10 pts de ressources en plus. | 5 × 2 pts |
+| 9 | **Pillage organisé** | 5 rangs | Contre un joueur inactif, un monde en ruine ou une base sans maître, vous pillez 10 pts de ressources en plus. | 5 × 2 pts |
 | 10 | **Second centre d'innovation** | ultime | Second centre d'innovation : vous pouvez mener deux recherches à la fois ; la seconde avance à 50 % de la vitesse normale. |  |
 
 - **Méthode** et **Astrométrie** partagent le même plafond de 25 % : avec Méthode pleine, Renseignement Tactique et Cosmologie Appliquée vont 25 % plus vite, pas 30 %.

@@ -204,7 +204,7 @@ graph TB
 | 3 | **A · Coulée continue** | choix | Un ordre qui démarre de lui-même à la suite du précédent part avec 10 % de son temps déjà fait. | |
 |  | **B · Fondations coulées** |  | Un ordre lancé à la main part avec 5 % de sa durée déjà faits, 30 min au moins, au plus 50 %. | |
 | 4 | **Rattrapage** | 3 rangs | Sur une colonie, un bâtiment encore sous le niveau de votre planète mère se construit 15 % plus vite. | 3 × 5 % |
-| 5 | **Chantier spatial de nuit** | clé | Votre chantier spatial vide met lui aussi de l'avance de côté, et elle peut raccourcir vos vaisseaux et défenses. |  |
+| 5 | **Chantier spatial de nuit** | clé | Votre Dock orbital vide met lui aussi de l'avance de côté, et elle peut raccourcir vos vaisseaux et défenses. |  |
 | 6 | **A · Banque d'heures** | choix | L'avance n'est plus versée d'office : vous la gardez, jusqu'à 8 h, et la versez sur l'ordre de votre choix. | |
 |  | **B · Relais automatique** |  | L'avance reste versée d'office au prochain ordre, et vous pouvez en mettre 1 h de plus de côté. | |
 | 7 | **Plans d'avance** | 3 rangs | Votre chantier met de côté 30 % du temps de file vide en plus. | 3 × 10 % |
@@ -226,16 +226,16 @@ graph TB
 | Rangée | Nœud | Type | Effet (nœud plein) | Par rang |
 |---|---|---|---|---|
 | 1 | **Plans connus** | clé | Un niveau de bâtiment que vous avez déjà atteint sur une autre de vos planètes coûte 10 % de moins. |  |
-| 2 | **Coup de maître** | 3 rangs | Chaque bâtiment terminé a 6 % de chances de monter aussi au niveau suivant, gratuitement. | 3 × 2 % |
+| 2 | **Coup de maître** | 3 rangs | Chaque bâtiment terminé a 3 % de chances de monter aussi au niveau suivant, gratuitement. | 3 × 1 % |
 | 3 | **A · Devis serré** | choix | Vos bâtiments coûtent 5 % de moins. | |
 |  | **B · Achats groupés** |  | Vos défenses coûtent 10 % de moins. | |
 | 4 | **Archives de chantier** | 3 rangs | Les niveaux que vous connaissez déjà coûtent encore 15 % de moins. | 3 × 5 % |
 | 5 | **Acompte** | clé | Les ressources mises de côté pour l'ordre en tête de votre file de bâtiments sont à l'abri du pillage, jusqu'à 30 % de son coût. |  |
-| 6 | **A · Crédit de chantier** | choix | Un ordre démarre même s'il manque jusqu'à 10 % de ses ressources ; le reste est prélevé sur votre production. | |
-|  | **B · Paiement en métal** |  | Le cristal ou l'hydrogène qui manque à un ordre se paie en métal : 2 de métal par unité manquante. | |
+| 6 | **A · Crédit de chantier** | choix | Une amélioration de bâtiment démarre même s'il manque jusqu'à 10 % de ses ressources ; le reste est prélevé sur votre production. Ne vaut pas pour les recherches, les vaisseaux ni les défenses. | |
+|  | **B · Paiement en métal** |  | Le cristal ou l'hydrogène qui manque à une amélioration de bâtiment se paie en métal : 2 de métal par unité manquante. Ne vaut pas pour les recherches, les vaisseaux ni les défenses. | |
 | 7 | **Coffre de chantier** | 3 rangs | Acompte met 30 % de plus du coût de l'ordre à l'abri. | 3 × 10 % |
 | 8 | **Plans d'alliance** | clé | Un niveau qu'un membre de votre alliance a déjà atteint compte comme connu pour Plans connus. |  |
-| 9 | **Commande d'État** | ultime | Une fois par semaine, l'amélioration de votre choix coûte 50 % de moins. |  |
+| 9 | **Commande d'État** | ultime | Une fois par semaine, l'amélioration du bâtiment de votre choix coûte 50 % de moins. Ne vaut pas pour les recherches, les vaisseaux ni les défenses. |  |
 
 - **Plans connus** : le niveau doit être atteint sur une **autre** de vos planètes ou lunes. Les réductions de bâtiment s'additionnent (Plans connus, Archives de chantier, Devis serré : 30 % au plus, 45 % sur la mine du jour avec Double filon) ; le prix est arrondi à l'unité supérieure.
 - **Achats groupés** : 10 % sur toutes les défenses, hors plafond de coût de la classe ; les vaisseaux ne sont plus concernés.

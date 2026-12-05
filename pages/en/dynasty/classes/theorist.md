@@ -196,8 +196,8 @@ graph TB
 |---|---|---|---|---|
 | 1 | **Uplink** | key | The study network accepts labs up to 2 levels below the studying one. |  |
 | 2 | **Field Labs** | 3 ranks | Each of your networked labs counts 3 levels higher. | 3 × 1 |
-| 3 | **A · Distant Antenna** | choice | The study network accepts labs up to 5 levels below the studying one: for an empire of young colonies. | |
-|  | **B · Mother Lab** |  | The studying lab counts 3 levels higher: for a compact empire. | |
+| 3 | **A · Distant Antenna** | choice | The study network accepts labs up to 5 levels below the studying one: for a dynasty of young colonies. | |
+|  | **B · Mother Lab** |  | The studying lab counts 3 levels higher: for a dynasty with few, close bases. | |
 | 4 | **Flat-Pack Benches** | 3 ranks | Your research labs are built 9% faster. | 3 × 3% |
 | 5 | **One More Lab** | key | The study network pools 1 more lab than Stellar Collaboration allows. |  |
 | 6 | **A · Living Network** | choice | When a lab of the network levels up during a study, its remaining time is recomputed, never slower. | |

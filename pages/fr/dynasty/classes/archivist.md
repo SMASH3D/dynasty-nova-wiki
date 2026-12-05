@@ -174,7 +174,7 @@ graph TB
 | 5 | **Élan** | clé | Quand vous terminez un niveau connu, le niveau suivant de la même recherche, s'il est connu, démarre avec 10 % de son temps déjà fait. |  |
 | 6 | **A · Retard comblé** | choix | Sur une recherche où vous avez 5 niveaux de retard ou plus sur le niveau le plus répandu, Fonds d'archives compte deux fois. | |
 |  | **B · Au coude à coude** |  | Tout niveau que détient le joueur classé juste au-dessus de vous compte comme connu. | |
-| 7 | **Lancée** | 3 rangs | L'Élan donne 15 % d'avance en plus au niveau suivant. | 3 × 5 % |
+| 7 | **Lancée** | 3 rangs | L'Élan donne 15 % d'avance en plus au niveau suivant, s'il est connu. | 3 × 5 % |
 | 8 | **Mémoire vive** | clé | Un niveau connu se lance sans le niveau de centre d'innovation requis : il suffit d'avoir les autres prérequis. |  |
 | 9 | **Bibliothèque universelle** | ultime | Un niveau compte comme connu dès qu'un seul joueur de l'univers le détient. Seul le premier à l'atteindre n'en profite pas sur cette recherche. |  |
 
