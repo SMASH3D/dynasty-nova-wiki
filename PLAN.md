@@ -71,10 +71,10 @@ Chaque page porte un identifiant de page (P-xx). Abréviations : *[B]* = ton bri
 | P-11 | `universe/universes` | Les univers | Paramètres d'un univers, Redline, calendrier. | Code + [J] | `universe-13` |
 | P-12 | `universe/coordinates` | Coordonnées | `[galaxie:système:position]`, 9 × 99 × 15, plus l'espace lointain au-delà de la position 15. | [B] + [J] | `universe-03` |
 | P-13 | `universe/galaxy-view` | La vue galaxie | Lignes, statuts, débris, quota d'attaques, sondage rapide, partage de position. | [B] + [J] | `universe-04` |
-| P-14 | `universe/planets` | Planètes : taille, température, type | Cases, température, types, bonus de position. | [J] partiel | `universe-05`, `universe-06` |
+| P-14 | `universe/planets` | Planètes : taille, température, type | Cases, température, types, bonus de position, ordre des planètes (#803, 5 décembre 2026). | [J] partiel | `universe-05`, `universe-06` |
 | P-15 | `universe/colonization` | Coloniser | Pionnier spatial, Cosmologie appliquée, emplacements de colonie. | [B] + [J] | `universe-07` |
 | P-16 | `universe/abandoning-a-planet` | Abandonner une colonie | Conditions, conséquences, dégradation. | [J] complet | |
-| P-17 | `universe/moons` | Les lunes | Formation, Base lunaire, cases, diamètre. **Rédigée d'après le code le 15 octobre 2026, non publiée.** Cases lunaires du Symbiote retirées le 17 octobre 2026 (rééquilibrage). | Code | |
+| P-17 | `universe/moons` | Les lunes | Formation, Base lunaire, cases, diamètre. **Rédigée d'après le code le 15 octobre 2026, non publiée.** Cases lunaires du Symbiote retirées le 17 octobre 2026 (rééquilibrage). Publiée ; revue le 5 décembre 2026 (Dock orbital nécessaire pour partir, plus de niveau maximum). | Code | |
 
 ### `economy`, ressources et bâtiments
 | ID | Chemin | Page | Contenu | Sources | Manque |
@@ -137,7 +137,7 @@ Chaque page porte un identifiant de page (P-xx). Abréviations : *[B]* = ton bri
 | P-70 | `espionage` | Espionnage (index) | Réécrite d'après le code le 15 octobre 2026. | [E] | |
 | P-71 | `espionage/spying` | Espionner | Éclaireur, sondage rapide, détail, interception, vision partagée d'alliance, alerte. **Réécrite d'après le code le 15 octobre 2026.** | [E] | `spy-05` |
 | P-72 | `espionage/spy-report` | Lire un rapport d'espionnage | Sections, mention « Niveau d'espionnage insuffisant », historique, alerte d'intrusion. **Réécrite d'après le code le 15 octobre 2026.** | [E] | |
-| P-73 | `espionage/sensor-phalanx` | Phalange de capteur | Portée (galaxie qui boucle), coût, prérequis, invisibilités. **Réécrite d'après le code le 15 octobre 2026.** | [E] | |
+| P-73 | `espionage/sensor-phalanx` | Phalange de capteurs | Portée rapportée à la taille de la galaxie (#889, #913), coût, prérequis, invisibilités. **Réécrite d'après le code le 15 octobre 2026, revue le 5 décembre 2026.** | [E] | |
 
 ### `players`, joueurs et règles
 | ID | Chemin | Page | Contenu | Sources | Manque |
@@ -332,9 +332,9 @@ En bref · encart « paramètre d'univers » si besoin · Règles · Exemple chi
 - `spy-01` ✅ Formule et paliers (DONNEES §11.5). Revérifié dans le code le 15 octobre 2026 : inchangé ; les talents d'alliance comptent aussi dans le risque (DONNEES « Espionnage (code, 15 octobre 2026) »).
 - `spy-02` ✅ Formule bornée 5 à 25 %, un tirage pour toute la vague.
 - `spy-03` ✅ Le joueur espionné est prévenu. Précisé par le code le 15 octobre 2026 : sans nom si la vague passe, identifié ou localisé si elle est abattue ; pas d'alerte sur une planète abandonnée, en vacances ou si le joueur a désactivé ces alertes.
-- `spy-04` ✅ Portée niveau² − 1 systèmes, 5 000 hydrogène par scan. ⚠️ corrigé le 15 octobre 2026 : la portée boucle sur les systèmes de la galaxie (le code mesure la distance par le plus court côté de l'anneau), contrairement à « carte non circulaire » ; missions Espionnage et Recyclage invisibles, trafic de la lune invisible.
-- `spy-05` ⏳ **Éditoriale, au responsable** : la formule du contre-espionnage (5 à 25 %) est publiée depuis le 2 octobre (`spy-02`) et la réécriture la garde. La consigne « pas de probabilités ni de tirages cachés » invite à la retirer ; un talent de l'Ombre affiche d'ailleurs ce risque en jeu. La réécriture ne publie pas les chances du second tirage (identifié ou localisé). Garder la formule, ou ne donner que la fourchette 5 à 25 % et les cas à risque nul ?
-- `spy-06` ⏳ **Éditoriale, au responsable** : le code mesure toutes les distances sur une carte qui boucle (galaxies et systèmes), alors qu'AGENTS.md §4 et plusieurs pages disent « la carte n'est pas circulaire ». P-73 suit le code ; AGENTS.md n'est pas modifié dans ce lot (fichier commun aux rubriques).
+- `spy-04` ✅ Portée niveau² − 1 systèmes, 5 000 hydrogène par scan. ⚠️ corrigé le 15 octobre 2026 : la portée boucle sur les systèmes de la galaxie (le code mesure la distance par le plus court côté de l'anneau), contrairement à « carte non circulaire » ; missions Espionnage et Recyclage invisibles, trafic de la lune invisible. ⚠️ Révisé par le code le 5 décembre 2026 : la portée n'est plus niveau² − 1. Depuis Backend#889 (en prod) elle vaut max(1, arrondi((N² − 1) × S / 499)), S = systèmes par galaxie ; Backend#913 (main seulement) ajoute le plancher min(N² − 1, arrondi(N × S / 99)). Sur 99 systèmes : 1, 2, 3, 4, 5, 7, 10… toute la galaxie au niveau 16. P-73 réécrite.
+- `spy-05` ⏳ **Éditoriale, au responsable** : la formule du contre-espionnage (5 à 25 %) est publiée depuis le 2 octobre (`spy-02`) et la réécriture la garde. La consigne « pas de probabilités ni de tirages cachés » invite à la retirer ; un talent de l'Ombre affiche d'ailleurs ce risque en jeu. La réécriture ne publie pas les chances du second tirage (identifié ou localisé). Garder la formule, ou ne donner que la fourchette 5 à 25 % et les cas à risque nul ? Toujours ouverte au 5 décembre 2026 : la formule reste publiée telle quelle (non tranché). Le code ne la change pas ; précision ajoutée à P-71 : les garnisons d'alliés ne comptent pas dans $V$.
+- `spy-06` ⏳ **Éditoriale, au responsable** : le code mesure toutes les distances sur une carte qui boucle (galaxies et systèmes), alors qu'AGENTS.md §4 et plusieurs pages disent « la carte n'est pas circulaire ». P-73 suit le code ; AGENTS.md n'est pas modifié dans ce lot (fichier commun aux rubriques). ✅ (5 décembre 2026) AGENTS.md §4 dit désormais « la carte boucle sur les galaxies et les systèmes », conforme au code ; les pages Univers et Espionnage le suivent. Reste un écart hors rubrique : voir `universe-15`.
 
 ### Joueurs
 - `players-01` ✅ Classement général = économie + recherche + militaire. ✅ (code, 15 octobre 2026) Tous les vaisseaux comptent au militaire, civils compris ; points sur le coût de catalogue.
@@ -369,7 +369,7 @@ Règle : aucune de ces formules ne va dans le wiki avant confirmation. Les pages
 - `formula-04` ✅ (code) Durée de base de l'unité (catalogue) / ((1 + Dock orbital) × 2^Assembleur) ÷ vitesse chantier, puis ÷ bonus de vitesse, au moins 1 s. Navette de fret : 5 400 s de base, 1 080 s au Dock 4. P-25. (Question initiale : ⏳ (ex `fleet-08`) Durée de construction des vaisseaux et défenses au Dock orbital : quelle formule ? Exemple relevé : une Navette de fret avec Dock orbital 4 et Assembleur 0 prend 1 080 s.)
 - `formula-05` ✅ (code) Partie entière(Tmax / 4 + 20) par Collecteur, jamais négatif. P-22 et P-25. (Question initiale : ⏳ Collecteur solaire : l'équipe indique « Tmax / 4 plus sa base d'énergie ». La base vaut-elle 20 (35 relevés à Tmax = 60 °C) ?)
 - `formula-06` ✅ (code) Exact, arrondi à l'inférieur par ressource ; l'énergie requise suit le même facteur sauf la Station de réparation (2,5). P-24 et P-25. (Question initiale : ⏳ Coût des bâtiments et recherches : coût du niveau N = coût du niveau 1 × facteur^(N − 1), avec les facteurs relevés (1,5 ; 1,6 ; 1,75 ; 1,8 ; 2 ; 3 ; 5) ? Arrondi appliqué ?)
-- `moon-02` ⏳ **À clarifier pour compléter P-73** : coût de construction et prérequis de la Phalange de capteur. P-73 est rédigée sans ces données, et P-17 Lunes reste bloquée faute de données sur la Base lunaire (`universe-09`).
+- `moon-02` ⏳ **À clarifier pour compléter P-73** : coût de construction et prérequis de la Phalange de capteur. P-73 est rédigée sans ces données, et P-17 Lunes reste bloquée faute de données sur la Base lunaire (`universe-09`). ✅ (code, 5 décembre 2026) Phalange : 20 000 métal, 40 000 cristal, 20 000 hydrogène au niveau 1, facteur 2, prérequis Base lunaire 1 (migrations Version20260918090000 et Version20260921090000), sans niveau maximum. P-17 et P-73 étaient déjà publiées ; complétées.
 
 ### Nouvelles questions (2 octobre 2026, fin de journée)
 - `universe-10` ✅ Position ramenée sur une échelle de 15. (Question : Les systèmes comptent de 9 à 20 positions selon l'univers : comment se répartissent taille moyenne, température et types quand un système n'a pas 15 positions ? (P-14 ne donne que la table à 15 positions.))
@@ -381,7 +381,9 @@ Règle : aucune de ces formules ne va dans le wiki avant confirmation. Les pages
 - `economy-11` ✅ (code, 15 octobre 2026) Oui, il s'applique aux 10 000 de la Base planetaire, et il s'**additionne** aux autres bonus (Entrepôts fédérés, talents) : DONNEES §4, « Relevé dans le code ». Page `economy/storage` FR et EN complétée. (Question : Le bonus du Centre logistique (+10 % par niveau) s'applique-t-il aussi aux 10 000 de la Base planetaire ? Se cumule-t-il avec le talent Entrepôts fédérés (addition ou multiplication) ?)
 
 - `universe-12` ✅ (code, 15 octobre 2026) Oui, mais **sans arrondi** : la position est lue sur 15 (1 + (p − 1) × 14 / (n − 1)) et le bonus interpolé entre les deux positions voisines ; taille, types et température utilisent, eux, la position arrondie. Pas réglable par univers. Planète mère exclue (sauf part accordée par un talent de dynastie). (Question : Le bonus de position suit-il aussi la mise à l'échelle sur 15 positions dans les univers de 9 à 20 positions ? Est-il réglable par univers ?)
-- `universe-13` ⏳ Valeurs Redline non relevées : expéditions (ouvertes ?) et événements cosmiques (météorites, pluies de comètes, impacts géants ; fermés par défaut). P-11 indique « ouvertes » pour les expéditions d'après la note de version.
+- `universe-13` ⏳ Valeurs Redline non relevées : expéditions (ouvertes ?) et événements cosmiques (météorites, pluies de comètes, impacts géants ; fermés par défaut). P-11 indique « ouvertes » pour les expéditions d'après la note de version. Toujours ouverte au 5 décembre 2026 (pas d'accès à `/universes/{id}`), voir aussi `universe-14`.
+- `universe-14` ⏳ (5 décembre 2026) Le Courant porteur (`updraftRule`, Backend#759) est coupé par défaut, bonus maximal 100 % une fois activé (borné à 300 %). Est-il activé sur Redline, et à quel maximum ? P-11 indique « non relevé ».
+- `universe-15` ⚠️ (5 décembre 2026) `getting-started/coming-from-ogame` (FR et EN) écrit « Carte circulaire : les distances ne passent jamais par le bord de la galaxie », ce qui contredit le code (la carte boucle, Distance) et P-12. Hors de la rubrique Univers : à corriger par la rubrique Bien démarrer.
 
 ### Alliances et banque (15 octobre 2026)
 - `players-12` ✅ (responsable, 15 octobre 2026) Oui : encart « Par défaut : fermées · Redline : ouvertes » ajouté à P-88. (Question : Les missions d'alliance sont-elles ouvertes sur Redline ? Elles s'ouvrent univers par univers (fermées par défaut, réglage du back-office) ; la page P-88 dit seulement que l'onglet peut manquer.)
@@ -526,3 +528,5 @@ Traduction des noms français, à utiliser dans les pages EN (et ES tant que le 
 2. `python3 tools/apply_edits.py edits/<fichier>.json` (pages locales) ;
 3. rejouer la même liste sur le wiki (GraphQL `pages.update`) ;
 4. comparer les empreintes (`tools/body_hash.py` en local, SHA-256 du contenu distant) et reporter `updated` dans le front matter.
+
+**Audit Espionnage et Univers (5 décembre 2026)** : P-11 à P-17 et P-70 à P-73 revues contre le backend main b7bdc0cd7, FR et EN, toutes déjà publiées (P-17 Lunes comprise, publiée le 15 octobre ; rien à débloquer). Seule la portée de la phalange niveaux 2 à 4 dépend d'une PR absente de la prod (#913).
