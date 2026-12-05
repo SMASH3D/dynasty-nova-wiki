@@ -1,4 +1,5 @@
 """Valeurs et formules de la rubrique Espionnage, reprises du code du jeu (astro-nova-backend main 7b255c83, 15 octobre 2026 ; sources dans DONNEES, section « Espionnage (code, 15 octobre 2026) »).
+Revu le 5 décembre 2026 (backend main b7bdc0cd7) : portée de la phalange (#889, #913), plafond de Renseignement Tactique levé (#749). Sources dans DONNEES, « Audit du 5 décembre 2026 : Espionnage et Univers ».
 
 Régénérer les pages : python3 tools/espionage_pages/p_index.py tools/espionage_pages  (idem p_spying, p_report, p_phalanx).
 Chaque script réécrit le corps des pages FR et EN sans toucher au front matter. Mettre à jour les constantes ici après un rééquilibrage.
@@ -29,13 +30,16 @@ SPY_HISTORY_KEPT = 10
 ALLIANCE_TALENT_MAX = 3
 ALLIANCE_TALENT_EFFECT = 1
 ALLIANCE_QUARANTINE_HOURS = 24  # config/services.yaml alliance_quarantine_hours
-# Research espionage (table research)
-ESPIONAGE_MAX = 15
+# Research espionage (table research) : plus de niveau maximum depuis #749 (migration Version20270419090000)
+ESPIONAGE_MAX = None
 # Base::PHALANX_SCAN_COST, building sensor_phalanx (migration Version20260918090000)
 PHALANX_SCAN_COST = 5000
 PHALANX_BASE_COST = (20000, 40000, 20000)
 PHALANX_FACTOR = 2
 REDLINE_SYSTEMS = 99
+# PhalanxRange (#889 en prod, plancher #913 sur main seulement)
+PHALANX_REFERENCE_SYSTEMS = 499
+PHALANX_PUBLIC_SYSTEMS = 99
 
 
 def n(x, lang):
@@ -81,8 +85,42 @@ def fuel_factor(level):
     return max(SPY_FUEL_FLOOR, 1.0 - level * SPY_FUEL_STEP)
 
 
-def phalanx_range(level):
-    return max(1, level ** 2 - 1) if level > 0 else -1
+def php_round(x):
+    """round() de PHP : moitié loin de zéro."""
+    return int(math.floor(x + 0.5)) if x >= 0 else -int(math.floor(-x + 0.5))
+
+
+def phalanx_ladder(level, size=REDLINE_SYSTEMS):
+    """Échelle niveau² − 1 ramenée à la taille de la galaxie (PhalanxRange::ladder, #889)."""
+    return php_round((level ** 2 - 1) * size / PHALANX_REFERENCE_SYSTEMS)
+
+
+def phalanx_floor(level, size=REDLINE_SYSTEMS):
+    """Plancher : un système par niveau sur 99 systèmes, ramené à la taille (PhalanxRange::floor, #913)."""
+    return min(level ** 2 - 1, php_round(level * size / PHALANX_PUBLIC_SYSTEMS))
+
+
+def phalanx_range(level, size=REDLINE_SYSTEMS, floor=True):
+    """Systèmes vus de chaque côté de la lune ; -1 sans phalange (PhalanxRange::forLevel)."""
+    if level <= 0:
+        return -1
+    return max(1, phalanx_ladder(level, size), phalanx_floor(level, size) if floor else 0)
+
+
+def phalanx_covered(level, size=REDLINE_SYSTEMS, floor=True):
+    r = phalanx_range(level, size, floor)
+    return 0 if r < 0 else min(size, 2 * r + 1)
+
+
+def phalanx_share(level, size=REDLINE_SYSTEMS, floor=True):
+    return php_round(phalanx_covered(level, size, floor) * 100 / size)
+
+
+def phalanx_full_level(size=REDLINE_SYSTEMS):
+    L = 1
+    while phalanx_covered(L, size) < size:
+        L += 1
+    return L
 
 
 def phalanx_cost(level):
