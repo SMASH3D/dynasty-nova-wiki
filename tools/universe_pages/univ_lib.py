@@ -3,6 +3,7 @@
 Régénérer les pages : python3 tools/universe_pages/p_all.py
 Chaque script réécrit le corps des pages FR et EN sans toucher au front matter (sauf `published` quand il le précise).
 Mettre à jour les constantes ici après un changement du code.
+Revu le 5 décembre 2026 (backend main b7bdc0cd7) : DONNEES, « Audit du 5 décembre 2026 : Espionnage et Univers ».
 """
 import math
 fl = math.floor
@@ -40,6 +41,7 @@ DEFAULTS = {
     'expeditions': True,              # ExpeditionRule
     'cosmic_events': False,           # CosmicEventRule : chaque événement fermé par défaut
 }
+UPDRAFT_MAX = 100                      # UpdraftRule::default() : coupé, maxPercent 100 (borné à 300), #759
 # Redline : DONNEES §2 (relevé du 2 octobre 2026) et players-10
 REDLINE = {
     'map': (9, 99, 15), 'max_players': 1000, 'speeds': 1, 'start': (500, 500),

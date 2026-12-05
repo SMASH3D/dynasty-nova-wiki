@@ -31,15 +31,15 @@ updated: "2026-10-15T18:53:37.036Z"
 4. You lose the planet **for good**. Nothing is refunded, and its points leave your score.
 5. You get **a colony slot back at once**. If you were looking at that planet, the game takes you back to your mother planet.
 6. Resources stay where they are, and never decay. Production stops.
-7. The **first shock**, on the planet as on its moon: each building loses **1 level**, the fleet loses **30%** of each ship type and the defenses **35%** of each type (rounded down). Solar Collectors are **all lost**.
+7. The **first shock**, on the planet as on its moon: each building loses **1 level**, except the **Colonial Base**, which never wears away, the fleet loses **30%** of each ship type and the defenses **35%** of each type (rounded down). Solar Collectors are **all lost**.
 8. Ships destroyed by this shock leave a **debris field** in orbit, at the universe's ship debris rate (30% by default). Defenses and Solar Collectors leave none.
-9. The planet's **moon**, and everything on it, is abandoned along with it.
+9. The planet's **moon**, and everything on it, is abandoned along with it. Allied garrisons standing guard there fly home.
 
 ### Afterwards
 10. Buildings lose 1 level **every 2 days**. The remaining fleet loses 5% of what is left every 2 days, the defenses 5% every 3 days: at least one unit each time, as long as any are left.
 11. Other players can **spy on, attack, raid or recolonize** it. Nobody can transport resources to it. The attack limit does not apply: the planet no longer has an owner.
-12. Whoever recolonizes it takes over **everything left**, moon included, and the decay stops.
-13. The planet **disappears** after **60 days**, or earlier once nothing is left on it or its moon (every building at 0, no ship or defense left). Resources go with it; the position becomes free again, under its original name. Debris fields in orbit stay.
+12. Whoever recolonizes it takes over **everything left**, moon included, and the decay stops. With the Colonial Base still standing, they can build at once.
+13. The planet **disappears** after **60 days**, or earlier once nothing is left on it or its moon (every building at 0 but the Colonial Base, no ship or defense left). Resources go with it; the position becomes free again, under its original name. Debris fields in orbit stay.
 14. The former owner cannot recolonize it for **30 days**.
 
 ## Worked example
@@ -67,7 +67,7 @@ If a player recolonizes it after 6 days, they get the Excavator at level **6**, 
 
 | Item | Immediate loss | Loss afterwards |
 |---|---|---|
-| Buildings | −1 level | −1 level every 2 days |
+| Buildings (except the Colonial Base) | −1 level | −1 level every 2 days |
 | Ships | −30% | −5% of what is left every 2 days |
 | Defenses | −35% | −5% of what is left every 3 days |
 | Solar Collectors | −100% |  |

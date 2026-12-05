@@ -20,7 +20,7 @@ updated: "2026-10-15T18:55:12.435Z"
 - [Les univers](/fr/universe/universes) : parties indépendantes, réglages, vitesses, arrivée dans un univers
 - [Coordonnées](/fr/universe/coordinates) : galaxie, système, position, carte qui boucle, distances
 - [La vue galaxie](/fr/universe/galaxy-view) : cases inexplorées, badges, espace lointain, Station stellaire
-- [Planètes : taille, température, type](/fr/universe/planets) : cases, température, bonus de position
+- [Planètes : taille, température, type](/fr/universe/planets) : cases, température, bonus de position, ordre des planètes
 - [Coloniser](/fr/universe/colonization) : Pionnier spatial, Cosmologie Appliquée, planètes abandonnées
 - [Abandonner une colonie](/fr/universe/abandoning-a-planet) : conditions, premier choc, dégradation
 - [Les lunes](/fr/universe/moons) : formation, diamètre, cases, Base lunaire

@@ -37,11 +37,11 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 ### À l'arrivée
 7. Le jeu vérifie à nouveau la place de colonie. Si vous n'en avez plus, ou si la position a été prise entre-temps, la flotte fait demi-tour et un rapport vous l'explique.
-8. **Un seul Pionnier spatial est consommé** : il devient la colonie. Les autres vaisseaux de la flotte, autres Pionniers compris, **restent sur la nouvelle colonie** et forment sa première flotte.
+8. **Un seul Pionnier spatial est consommé** : il devient la colonie. Les autres vaisseaux de la flotte, autres Pionniers compris, **restent sur la nouvelle colonie** et forment sa première flotte. Ils ne pourront en repartir qu'une fois un **Dock orbital** construit sur la colonie : aucune flotte ne quitte une planète qui n'en a pas.
 9. La cargaison de toute la flotte est déchargée sur la colonie : ce sont ses **ressources de départ**.
 10. Sur une position libre, la colonie démarre **sans aucun bâtiment**. Construisez d'abord la **Base Coloniale** (gratuite, 10 secondes) : aucun autre bâtiment ne peut être lancé avant elle. En attendant, la colonie stocke déjà 10 000 de chaque ressource.
 11. Sa taille et sa température dépendent de sa position, et elle profite du **bonus de position** (voir [Planètes](/fr/universe/planets)).
-12. Sur une planète **abandonnée**, vous reprenez **tout ce qui reste** : bâtiments, ressources, vaisseaux, défenses, et sa lune avec ce qu'elle porte. La dégradation s'arrête, la production reprend à votre profit (voir [Abandonner une colonie](/fr/universe/abandoning-a-planet)).
+12. Sur une planète **abandonnée**, vous reprenez **tout ce qui reste** : bâtiments, ressources, vaisseaux, défenses, et sa lune avec ce qu'elle porte. La **Base Coloniale** y est toujours debout : l'abandon ne la détruit jamais. La dégradation s'arrête, la production reprend à votre profit (voir [Abandonner une colonie](/fr/universe/abandoning-a-planet)).
 
 ## Exemple chiffré
 
@@ -61,7 +61,7 @@ Vous envoyez 2 Pionniers spatiaux chargés à plein vers une position libre déj
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Planètes au total | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 
-Les niveaux pairs n'ajoutent pas de planète (le niveau 2 donne autant que le niveau 1).
+Les niveaux pairs n'ajoutent pas de planète (le niveau 2 donne autant que le niveau 1). La Cosmologie Appliquée n'a pas de niveau maximum.
 
 ### Le Pionnier spatial
 
@@ -73,7 +73,7 @@ Les niveaux pairs n'ajoutent pas de planète (le niveau 2 donne autant que le ni
 
 - **Espionnez avant de partir** : sans espionnage de la position, par vous ou votre alliance, la mission est refusée.
 - **Chargez la flotte** : la colonie n'a pas d'autres ressources que celles que vous apportez.
-- **Les escortes ne rentrent pas** : tout vaisseau envoyé avec le Pionnier reste sur la colonie.
+- **Les escortes ne rentrent pas** : tout vaisseau envoyé avec le Pionnier reste sur la colonie, bloqué tant qu'elle n'a pas de Dock orbital (Fabrique d'automates 2 d'abord).
 - **Une colonie de plus tous les deux niveaux** : vérifiez que vous avez une place libre avant d'envoyer le Pionnier, et qu'elle l'est encore à l'arrivée.
 - **Choisissez la position** : près de l'étoile, une petite planète chaude et un bonus de cristal ; au milieu du système, un bonus de métal ; loin, une grande planète froide, meilleure pour l'hydrogène.
 
