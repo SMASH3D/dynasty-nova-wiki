@@ -1454,3 +1454,48 @@ Autres textes de ces écrans :
 - « Une flotte de sondes seules est refusée : il faut au moins une autre coque à bord. »
 - « L'hydrogène couvre l'aller, le retour et chaque heure passée sur place. »
 - « Ressources, vaisseaux à récupérer, retards… ou pirates, aliens et trous noirs : le vide ne promet rien. »
+
+## Audit du 5 décembre 2026 : Alliances
+
+Source : `astro-nova-backend` `origin/main` (b7bdc0cd7), contextes `src/Alliance/` et `src/Game/` (garnisons, opérations), réglages `config/services.yaml`, migrations `2027/02/Version20270203094517` (talents Défense et Logistique offensive), `2027/06/Version20270617090000` (interrupteur `grouped-operations` ouvert sur les univers existants), `2027/06/Version20270618090000` (Opération coordonnée, Avant-poste) ; front `Astro-Nova-React` `origin/main` (ac2b4b08e), `src/i18n/locales/{fr,en}/pages/{alliance,fleet,planet}.json`. Production = backend 2.62.0 : seul Backend#905 (Touche-à-tout) n'y est pas encore.
+
+**Alliances (P-86)**
+- Candidatures : refusées sous recrutement « sur invitation » (`AllianceRecruitmentMode::allowsApplying()`, Backend#590) ; mot facultatif de 500 caractères (`AllianceApplicationMessage::MAX_LENGTH`, #591) ; ligne du classement général du candidat dans la file (#668).
+- Promotion automatique des recrues à la fin des 24 h d'intégration, active par défaut, réglable avec `MANAGE_RECRUITMENT` (`Alliance::$autoPromoteRecruits`, `promoteSettledRecruits()`, balayage 10 min, #705).
+- Dissolution différée de 24 h (`Alliance::DISSOLUTION_DELAY_HOURS`, `scheduleDissolution()` / `cancelDissolution()` sous `DISSOLVE_ALLIANCE`, #705) : trésorerie gelée, pas de mission choisie ni remplacée, pas d'opération ouverte (`OperationTerms::$dissolving`), départ sans délai (libellés `dissolution.*`).
+- Fonction Stratège : droit `MANAGE_GROUPED_ATTACKS` lu nulle part (`git grep`) ; libellé du jeu « Opérations groupées autorisées » : question `alliance-03`.
+- Profil public : membres (pseudo, rang, points, place au classement général), fonctions privées (#620, #621) ; page hors jeu sans liste des membres, fiche de recrutement (langue, heures de Paris, ce qu'on cherche) (#785, libellés `recruitmentSheet.*`, `publicPage.*`) ; bannière spéciale posée par un membre qui a `EDIT_IDENTITY`, gardée après son départ (#785, `specialBanner.*`).
+- Départs : pseudo et bilan de départ dans le journal ; vue Progression de l'onglet Membres pour tous les membres, « Reçu » = aide de la bourse, « Investi » = points gagnés × 1 000, transports exclus (#831, `GET /alliance-member-progress`, libellés `memberProgress.*`, `members.views.progress`).
+
+**Trésorerie, entraide, station (P-88)**
+- Soute des convois avec les bonus de fret du commandant (#763). Une bourse au-dessus d'un plafond abaissé prend quand même ce qui tient (#770).
+- Aide : demande ouverte 72 h (`alliance_aid_request_expiry_hours: 72`, #850), plafonds revérifiés au service, refus par `MANAGE_TREASURY` qui libère la demande (#850).
+- Station : palier 1 ouvre garnisons et appels (`GarrisonTerms::REQUIRED_STATION_TIER = 1`), palier 2 les opérations (`OperationTerms::REQUIRED_STATION_TIER = 2`).
+
+**Missions (P-88)**
+- Calibration réglable par univers (`AllianceMissionEconomies::for()`, `tunedBy()`, bases par ligne `baseTargetOf()`) : défauts de `services.yaml` publiés, Redline à confirmer (`alliance-02`).
+- Production relevée à plein régime à l'inscription (#635) ; inscription automatique coupable pour toute l'alliance par `MANAGE_MISSIONS` (#685) ; inscrit parti retiré de l'objectif (#625) ; écarté en cours garde la mission (#682).
+- Plafond par membre (`AllianceMissionEconomy::memberCaps()`, #687) : ressources = ⌈2,5 × objectif × production propre ÷ production des inscrits⌉ ; sinon ⌈2,5 × objectif ÷ inscrits⌉ (`alliance_mission_v2_member_counted_hundredths: 250`).
+- Effort (`AllianceMissionShareCalculator`, `effortUnitOf()`) : ressources = apport ÷ production propre ; nombre et participation = unités brutes. Parts = effort ÷ total × inscrits, 2,5 au plus.
+- Plafond par jour (`dayCountedCap()`) : jours = ⌊heures restantes ÷ 24⌋ (Backend#654), pourcentage max(25, ⌈200 ÷ jours⌉) ; aucun pour Opération coordonnée (`isPacedByTheGame()`). Jeudi 20 h : 3 jours, 67 %.
+- Remplacement : refusé si aucune autre ligne de la famille ne peut prendre la place (#779).
+- Mise Épique (`AllianceMissionStake`) : 25 % × médiane × heures de récompense Épique × membres sortis d'intégration, 60/30/10. Exemple : 6 000 × 32 × 10 × 25 % = 480 000.
+- Plafond 7 jours : min(120 h de taux, 100 % × production propre × 168 h) (`weekly_cap_hours: 120`, `weekly_cap_income_percent: 100`, #687 puis #802) ; le plus haut du plafond à l'inscription et au paiement (`weeklyCapOf()`, #812) ; hebdomadaires payées d'abord (#736) ; excédent et part d'un parti versés à la bourse (#709).
+- Livraison d'une part en 1 h (`stellar_station_transit_seconds: 3600`, #663) ; Points stellaires crédités au paiement (#812).
+- XP des missions plafonnée à 15 000 / 22 500 / 30 000 selon le palier (`experienceWeeklyCap()`, `alliance_mission_v2_experience_weekly_cap: 15000`, #736).
+- Registre des parts (#817) : faite à 100 %, partielle dès 50 %, gestionnaires seuls pour toutes les lignes.
+- Nouvelles missions (#785) : Opération coordonnée (Raid, hebdomadaire, base 60 centièmes par inscrit, proposée avec l'interrupteur, palier 2 et 3 membres), Avant-poste (Territoire, base 200 / 800, 12 h par garnison `alliance_mission_v2_outpost_hours_per_garrison`, deux galaxies ; garde chez un allié comprise, `WheneverFleetLeftPost/RecordAllianceMissionProgressHandler`). Bases non publiées (réglables par univers).
+- Rien ne se perd : barre de recyclage affichée (#894). Touche-à-tout : famille cochée qu'une mission de la famille coure ou non, convois cumulés de 6 h de production pour Coordination, débris d'un combat d'un membre recyclés pour Défi (`AllianceMissionFamilyToucher`, `ALL_ROUNDER_CONVOY_HOURS = 6`, #905, **main seulement**).
+
+**Doctrine**
+- 21 talents, 58 points (7 talents ajoutés par `Version20270203094517` : Garnisons étendues +1 place ×2, Garde économe −25 % ×2, Réseau d'alerte +10 % ×2, Rempart commun +10 points ×1 à 2 points ; Coordination offensive +2 places ×4, Mobilisation rapide −10 min ×2, Commandement interstellaire +10 % ×1 à 2 points ; finaux à 3 M / 1,5 M / 0,5 M). Points de doctrine toujours plafonnés à 50 au niveau 45 : `alliance-01`.
+
+**Garnisons et opérations (P-131)**
+- Interrupteur d'univers `grouped-operations` (#785) : fermé à la création, ouvert sur tous les univers existants le 9 novembre 2026 (Redline compris).
+- Garnison : `HoldDuration::STATION_HOURS` (1, 2, 4, 8, 12, 24), garde ⌈h × C ÷ 10⌉ (`HoldDuration::fuelFor()`) moins Garde économe (`FlightPlan::holdFuelOf()`), aller-retour (`FleetMission::isRoundTrip()`), remboursement au prorata (`Fleet::unusedHoldFuel()`) ; places 1 + ⌊niveau ÷ 2⌋ + talent, 8 au plus (`GarrisonCapacity`) ; réglages `GarrisonPolicy` (libellés `planet.garrison.policy.*`) ; refus sous protection de nouvel arrivant (`GarrisonEligibilityChecker`) ; retours (`ReleaseGarrisonsHandler` : départ, dissolution, fin de pacte, abandon, vacances) ; alliés : pacte d'alliance depuis 24 h (`AllianceMembershipAdapter::PACT_SETTLING_HOURS`), talents de l'hôte pour places et Rempart, du visiteur pour garde et alerte.
+- Appel : `DistressCall::DAILY_LIMIT = 3` sur 24 h, garde 2 h (`DistressCallKind::WATCH_HOURS`), retrait compté (#804), palier 1.
+- Opération : places `OperationTerms::seats()` (3, puis 2 + 2 × niveau), rassemblement 30 à 720 min, plancher 10 ; lancement à 2 participants (`LaunchOperationHandler`, `tooFewInFormation`) ; réserve à pleine vitesse (`OperationLogistics::escrowFor()`) ; butin `OperationLoot` (valeur engagée, débordement au prorata de la place libre) ; protection des débutants par participant (#865).
+- Rendez-vous (#806) : `GroupedOperation::MAX_WAVES_PER_PLAYER = 2`, `MAX_DELAY_PERCENT = 30`, rappel du groupe par le capitaine (`RecallOperationHandler`).
+- Budget d'alliance (`AllianceBashingQuota`, #724) : 2 attaques par opération, plafond de la règle d'univers (×2 en guerre, `BashingRule::duringWar()`), bots exclus ; `GroupedOperation::DAILY_LIMIT_PER_DEFENDER = 2` ; alliés comptés chacun (#793).
+- Non publiés : pilotage des bots, balayages internes, commandes de rattrapage.
+- Exemples recalculés par script : garde de 20 Cuirassés 8 h (8 000, 4 000 avec Garde économe 2, 5 000 rendus après 3 h), délai de vague 18 min sur 60, butin 120 000 / 60 000 / 20 000 et débordement 16 000 / 4 000 ; missions : plafond 7 jours 1 008 000, plafond par membre 500 000 / 1 500 000 / 500 000, parts 1,5 / 0,75 / 0,75, mise Épique 480 000, XP au niveau 45 = 2 805 000.
