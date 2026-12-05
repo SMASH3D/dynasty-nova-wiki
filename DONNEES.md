@@ -1503,3 +1503,4 @@ Backend `origin/main` b7bdc0cd7 (production `origin/production` 2.62.0), front `
 
 ### Maintenance (P-92)
 - `FleetMission::isIntrusive()` : Attaque, Espionnage, Destruction de lune bloquées ; `MaintenanceGuard::assertHostilitiesAllowed()` aussi dans `LaunchOperationHandler` et `OpenAllianceVoteHandler` (vote de guerre) ; missiles (`LaunchMissilesHandler`).
+- Carte qui boucle (correction signalée par l'audit Univers, `universe-15`) : `Distance::roundTheRing()` (Backend #509, #513) prend min(écart direct, taille − écart) sur les galaxies et les systèmes, pas sur les positions. L'ancienne ligne « Carte circulaire : absente » de P-06 est remplacée. Glossaire : « Base planétaire » (planète mère) et « Base Coloniale » (colonie), noms de `buildings.json` ; accent corrigé dans le glossaire EN.

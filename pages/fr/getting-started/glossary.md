@@ -33,7 +33,7 @@ updated: "2026-10-02T16:35:54.289Z"
 | Hydrogène | Hydrogen | Hidrógeno | Ressource |
 | Énergie | Energy | Energía | Jamais stockée |
 | Points Stellaires | Stellar Points | Puntos Estelares | Monnaie premium |
-| Planète mère | Mother planet | Planeta madre | Première planète, ne peut pas être abandonnée |
+| Planète mère | Mother planet | Planeta madre | Première planète, ne peut pas être abandonnée ; son bâtiment de départ est la Base planétaire (Base Coloniale sur une colonie) |
 | Lune | Moon | Luna | |
 | Champ de ruines | Debris field | Campo de escombros | Débris laissés par un combat |
 | Cases utilisées | Used fields | Casillas ocupadas | Place occupée par les bâtiments |

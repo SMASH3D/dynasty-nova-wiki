@@ -27,7 +27,6 @@ updated: "2026-11-05T10:48:13.388Z"
 - **Formes de vie, objets, boosters, relocalisation de planète**.
 - **Éclaireur (pathfinder), Faucheur, Foreuse** : la flotte compte les 14 vaisseaux classiques, Traqueur et Étoile de la mort compris.
 - **Changement de moteur** selon la recherche : chaque vaisseau garde son moteur d'origine.
-- **Carte circulaire** : les distances ne passent jamais par le bord de la galaxie.
 - **Suppression de compte pour inactivité** : un seul seuil, qui ne fait que lever la protection débutant.
 
 ### Ce qui est nouveau
@@ -62,6 +61,7 @@ updated: "2026-11-05T10:48:13.388Z"
 - **Satellite solaire** (Collecteur solaire) : production liée à la température maximale ; la centrale solaire gagne un bonus lié à la température actuelle.
 - **Taille des galaxies** : le nombre de systèmes par galaxie dépend de l'univers (99 sur Redline, contre 499 fixes dans OGame).
 - **Bonus de position** : uniquement sur les colonies (cristal en positions 1 à 3, métal en positions 6 à 10), jamais sur la planète mère.
+- **Carte qui boucle** : les galaxies et les systèmes bouclent (sur Redline, de la galaxie 9 à la galaxie 1, l'écart est de 1 ; du système 99 au système 1 aussi). Les positions ne bouclent pas.
 - **Température vivante** : elle oscille chaque mois entre le minimum et le maximum de la planète.
 - **Expéditions** : pas de matière noire ni de marchand ; pirates et aliens joués par le vrai moteur de combat ; plafond fixé par le meilleur joueur de l'univers ; zones qui s'usent ; chaque heure sur place au-delà de la première ajoute 15 % à la trouvaille.
 - **Formation de lune** : chance et seuil réglables par univers.

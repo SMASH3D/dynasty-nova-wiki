@@ -33,7 +33,7 @@ updated: "2026-10-02T16:37:28.623Z"
 | Hydrogen | Hydrogène | Hidrógeno | Resource |
 | Energy | Énergie | Energía | Never stored |
 | Stellar Points | Points Stellaires | Puntos Estelares | Premium currency |
-| Mother planet | Planète mère | Planeta madre | Your first planet, cannot be abandoned |
+| Mother planet | Planète mère | Planeta madre | Your first planet, cannot be abandoned; its starting building is the Planetary Base (Colonial Base on a colony) |
 | Moon | Lune | Luna | |
 | Debris field | Champ de ruines | Campo de escombros | Wreckage left by a battle |
 | Used fields | Cases utilisées | Casillas ocupadas | Space taken by buildings |
@@ -72,7 +72,7 @@ updated: "2026-10-02T16:37:28.623Z"
 
 | English | French | Spanish | Code |
 |---|---|---|---|
-| Planetary Base | Base planetaire | Base Planetaria | planetary_base |
+| Planetary Base | Base planétaire | Base Planetaria | planetary_base |
 | Colonial Base | Base Coloniale | Base Colonial | planetary_base_colony |
 | Mineral Excavator | Excavateur minéral | Excavadora Mineral | metal_mine |
 | Crystal Extractor | Extracteur cristallin | Extractor de Cristal | crystal_mine |

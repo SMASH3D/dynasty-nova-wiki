@@ -27,7 +27,6 @@ updated: "2026-11-05T10:48:20.790Z"
 - **Lifeforms, items, boosters, planet relocation**.
 - **Pathfinder, Reaper, Crawler**: the fleet has the 14 classic ships, Battlecruiser and Deathstar included.
 - **Drive switching** with research: every ship keeps its original drive.
-- **Circular map**: distances never wrap around the galaxy edge.
 - **Account deletion for inactivity**: a single threshold, which only lifts beginner protection.
 
 ### What is new
@@ -62,6 +61,7 @@ updated: "2026-11-05T10:48:20.790Z"
 - **Solar satellite** (Solar Collector): output tied to maximum temperature; the solar plant gets a bonus tied to current temperature.
 - **Galaxy size**: the number of systems per galaxy depends on the universe (99 on Redline, against a fixed 499 in OGame).
 - **Position bonus**: colonies only (crystal at positions 1 to 3, metal at positions 6 to 10), never on the mother planet.
+- **Wrapping map**: galaxies and systems wrap around (on Redline, from galaxy 9 to galaxy 1 the gap is 1; from system 99 to system 1 too). Positions do not wrap.
 - **Living temperature**: it swings every month between the planet's minimum and maximum.
 - **Expeditions**: no dark matter or merchant; pirates and aliens fought by the real combat engine; cap set by the universe's best player; areas that wear out; each hour on site beyond the first adds 15% to the find.
 - **Moon formation**: chance and threshold configurable per universe.
