@@ -31,7 +31,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 1. Defenses are built at the **Orbital Dock**, on a planet or on a moon that has one.
 2. While the Orbital Dock is being upgraded, **no defense order** is accepted.
 3. Defenses have **their own queue**, separate from the ships' queue: both run at the same time. The queue holds **2 orders** (**5** with Premium), the running one included (see [Build queues](/en/economy/build-queue)).
-4. When you order, the planet must hold the resources for **the whole quantity**. Each unit is then paid when it enters production; if the next unit can no longer be paid, the order stops there.
+4. **Paid unit by unit**: each unit is paid when it enters production. When you order, if the Orbital Dock is idle, the planet only needs to afford **the first unit**; an order placed behind another one, or units added to an order, need **no stock** at that moment (rule of December 2, 2026). If the planet cannot pay for a unit when its turn comes, the order stops there. The queue shows the time left on the unit in production.
 5. Ordering a defense that is already waiting in the queue adds to that order, without taking another queue slot.
 6. **Time per unit**, in seconds, never less than one second:
 $$t = \frac{T}{(1 + D) \times 2^{A}} \div v$$
@@ -52,7 +52,7 @@ $$t = \frac{T}{(1 + D) \times 2^{A}} \div v$$
 ## Worked example
 
 **Ordering 20 Ballistic Projectors with an Orbital Dock at level 4** (Molecular Assembler 0, speed ×1)
-- Cost: 20 × 2,000 = **40,000 metal**, to be on the planet when you order; **40 military points** once built.
+- Cost: 20 × 2,000 = **40,000 metal**, paid 2,000 at a time as each unit starts (only the first must be in stock if the Dock is idle); **40 military points** once built.
 - One unit: 2,880 / (1 + 4) = **576 seconds**.
 - The whole order: 20 × 576 = 11,520 seconds, that is **3 h 12 min**.
 
@@ -126,7 +126,7 @@ Ship names are provisional English translations: the game still shows French nam
 ## Common pitfalls
 
 - **The Orbital Dock blocks orders while it is upgraded**: queue your defenses before upgrading it.
-- **A large order can stop halfway**: each unit is paid in turn. If you spend the resources elsewhere meanwhile, the order stops at the last unit paid.
+- **A large order can stop halfway**: each unit is paid in turn, and the game accepts an order the stock does not cover yet. If the resources are not there when a unit's turn comes (spent elsewhere, a late transport), the order stops at the last unit paid.
 - **The Orbital Striker is the bane of defenses**: it has rapid fire against almost all of them. Against it, the Plasma Ejector and the two shields hold best.
 - **Defenses give the attacker nothing**: by default they leave no debris field. A heavily defended planet is costly to attack and gives nothing back in debris.
 
