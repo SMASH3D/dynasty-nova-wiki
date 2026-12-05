@@ -39,11 +39,17 @@ def body(lang):
 16. Les défenses reconstruites gratuitement après le combat ne sont pas listées : elles sont de nouveau sur la planète. Voir [Reconstruction des défenses](/fr/combat/defense-rebuild).
 
 ### Partager
-17. **Partager dans l'alliance** : le message ne porte qu'un lien vers le rapport, que chaque membre ouvre avec ses propres droits. Il reste 30 jours dans le canal.
-18. **Lien public** (« Exposer ce combat ») : une vitrine que tout le monde peut ouvrir, sans coordonnées, sans nom de planète, sans détail unité par unité, sans débris ni heure du combat. L'adversaire est prévenu et peut masquer son nom. 10 publications au plus par 24 h.
+17. **Partager dans l'alliance** : le message ne porte qu'un lien vers le rapport, que chaque membre ouvre avec ses propres droits. Il reste 30 jours dans le canal. Les rapports d'espionnage et de frappe de [missiles](/fr/defense/missiles) se partagent de la même façon.
+18. **Lien public** (« Exposer ce combat ») : une vitrine que tout le monde peut ouvrir, même sans compte. Elle montre les deux joueurs, l'univers, le jour du combat, les totaux de flotte et de défense, les pertes, le pillage total et, depuis le 14 novembre 2026, le **champ de débris en un seul total arrondi** (jamais ressource par ressource). Elle ne montre jamais les coordonnées, le nom des planètes, le détail unité par unité ni l'heure du combat. L'adversaire est prévenu et peut masquer son nom. **10 publications au plus par 24 h.**
+   - La vitrine peut aussi être postée comme une carte dans le canal **Général** ou **Alliance** du chat ; retirer le lien grise la carte partout.
+   - Les vitrines alimentent le **Hall of Fame** de l'univers : Récentes, Plus grosses pertes, Humiliation de la semaine, Plus beaux fails et Plus gros champs de débris (les combats contre l'IA, les pirates et les aliens sont exclus de ces classements, sauf Récentes).
 
 ### Destruction de lune
 19. Une mission Destruction de lune produit un rapport à part, « Destruction de lune » : voir [Destruction de lune](/fr/combat/moon-destruction).
+
+### Garnisons et opérations groupées
+20. Chaque allié dont la **garnison** montait la garde reçoit le rapport du côté du défenseur, avec le nom de la planète défendue. Le rapport liste, pour chaque garnison, ce qu'elle a engagé, perdu et récupéré par la Station de réparation de l'hôte.
+21. Dans une **opération groupée**, chaque participant reçoit son rapport ; chaque exemplaire détaille toute la formation : qui a engagé quoi, perdu quoi et rapporté quoi.
 
 ## Exemple chiffré
 
@@ -102,11 +108,17 @@ Vous attaquez avec 20 Assaillants et 5 Cargos stellaires une planète défendue 
 16. Defenses rebuilt for free after the battle are not listed: they are back on the planet. See [Defense rebuild](/en/combat/defense-rebuild).
 
 ### Sharing
-17. **Share with the alliance**: the message only carries a link to the report, which each member opens with their own rights. It stays 30 days in the channel.
-18. **Public link** ("Show off this battle"): a showcase anyone can open, with no coordinates, no planet names, no unit-by-unit breakdown, no debris and no time of the battle. The opponent is told and can hide their name. At most 10 publications per 24 hours.
+17. **Share with the alliance**: the message only carries a link to the report, which each member opens with their own rights. It stays 30 days in the channel. Spy reports and [missile](/en/defense/missiles) strike reports are shared the same way.
+18. **Public link** ("Show off this battle"): a showcase anyone can open, even without an account. It shows both players, the universe, the day of the battle, fleet and defense totals, losses, total plunder and, since November 14, 2026, the **debris field as one rounded total** (never resource by resource). It never shows coordinates, planet names, the unit-by-unit breakdown or the time of the battle. The opponent is told and can hide their name. **At most 10 publications per 24 hours.**
+   - The showcase can also be posted as a card in the **General** or **Alliance** chat channel; taking the link down greys the card out everywhere.
+   - Showcases feed the universe's **Hall of Fame**: Recent, Biggest losses, Humiliation of the week, Finest fails and Biggest debris fields (battles against the AI, pirates and aliens are left out of these rankings, except Recent).
 
 ### Moon destruction
 19. A Moon destruction mission produces a separate "Moon destruction" report: see [Moon destruction](/en/combat/moon-destruction).
+
+### Garrisons and grouped operations
+20. Every ally whose **garrison** stood guard gets the report from the defender's side, naming the planet defended. The report lists, for each garrison, what it brought, lost and got back from the host's Repair Station.
+21. In a **grouped operation**, every participant gets a report; each copy details the whole formation: who brought what, lost what and carried home what.
 
 ## Worked example
 

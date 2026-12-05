@@ -22,7 +22,7 @@ updated: "2026-10-15T18:52:29.924Z"
 1. Each unit fights with three values: **attack**, **shield** and **hull**. They start from the catalogue stats ([ships](/en/fleet/ships), [defenses](/en/defense/defenses)) and grow with three research technologies, by **10% per level**: Weapon Systems for attack, Shielding Technology for shield, Armor Technology for hull.
 2. The **combat hull** is one tenth of the structure.
 3. The **Weapons doctrine** and **Protection doctrine** alliance talents each add **5%**: the first to attack, the second to shield and hull. They apply after research, once the member's settling-in period is over.
-4. [Dynasty and class talents](/en/dynasty/talents) can add their own percentages. They add up with the doctrine and the total is applied once.
+4. [Dynasty and class talents](/en/dynasty/talents) can add their own percentages. They add up with the doctrine and the total is applied once. Gear worn in the Armory (a profile tab) adds its own percentages the same way.
 
 $$A = \mathrm{round}\left(A_0 (1 + 0.1\,W)\right) \times \left(1 + \frac{b_A}{100}\right) \qquad B = \mathrm{round}\left(B_0 (1 + 0.1\,S)\right) \times \left(1 + \frac{b_P}{100}\right) \qquad C = \frac{\mathrm{round}\left(T (1 + 0.1\,M)\right)}{10} \times \left(1 + \frac{b_P}{100}\right)$$
 
@@ -55,6 +55,11 @@ $$A = \mathrm{round}\left(A_0 (1 + 0.1\,W)\right) \times \left(1 + \frac{b_A}{10
 
 ### Chance
 19. The chance in a battle (targets, rapid fire, explosions) is set when the fleet arrives: replayed, the same battle gives exactly the same result, shot for shot. The rolls that follow (defense rebuild, moon) are set by that battle too.
+
+### Several players on one side
+20. When your allies' **garrisons** stand guard over the planet attacked, or when a **grouped operation** attacks, one side brings several players together. There is still **one battle**, under the same rules.
+21. Each player's units fight with **their own** research, doctrines and talents, never the host's or the operation leader's.
+22. The outcome (win, loss, draw) applies to **the whole side**. Each player loses their own units.
 
 ## Worked example
 

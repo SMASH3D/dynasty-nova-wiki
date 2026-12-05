@@ -15,7 +15,7 @@ updated: "2026-10-15T18:53:59.829Z"
 
 **Déroulement des combats et leurs suites.**
 
-Une flotte en mission Attaque combat ce qui défend la planète ou la lune visée : vaisseaux en orbite et défenses. Le combat dure au plus 6 rounds, puis viennent le butin, les débris, la chance de lune et les réparations.
+Une flotte en mission Attaque combat ce qui défend la planète ou la lune visée : vaisseaux en orbite et défenses, plus les garnisons alliées qui y montent la garde. Le combat dure au plus 6 rounds, puis viennent le butin, les débris, la chance de lune et les réparations.
 
 ```mermaid
 graph TB

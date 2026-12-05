@@ -32,9 +32,9 @@ def body(lang):
 2. Elle suit les mêmes conditions qu'une attaque : elle n'est pas proposée contre un joueur protégé, un membre de votre alliance ou une cible dont la [limite d'attaques](/fr/players/attack-limit) est atteinte.
 
 ### Le combat
-3. Un **combat classique** a lieu d'abord, contre les vaisseaux et les défenses **de la lune**. Voir [Déroulement d'un combat](/fr/combat/how-combat-works).
+3. Un **combat classique** a lieu d'abord, contre les vaisseaux et les défenses **de la lune**, et les garnisons alliées qui y montent la garde. Voir [Déroulement d'un combat](/fr/combat/how-combat-works).
 4. Les défenses de la lune détruites suivent la [reconstruction des défenses](/fr/combat/defense-rebuild).
-5. Ce combat ne laisse **ni pillage, ni débris, ni lune nouvelle**.
+5. Ce combat ne laisse **ni pillage, ni débris, ni lune nouvelle**. Il compte pourtant comme un raid, gagné ou perdu : pour le bilan des guerres d'alliance, les trophées et l'expérience d'alliance, chaque camp est crédité de ce qu'il a détruit (depuis le 28 novembre 2026).
 
 ### Les deux tirages
 6. Les tirages n'ont lieu qu'en cas de **victoire** de l'attaquant. Sur un match nul ou une défaite, la lune n'est pas touchée et les survivants rentrent.
@@ -50,7 +50,7 @@ $$p_{{lune}} = \\min\\left(100,\\ (100 - \\sqrt{{S}}) \\times \\sqrt{{N}}\\right
 10. Le talent **Briseur de lunes** ([Amiral](/fr/dynasty/classes/admiral)) multiplie le risque de perdre la flotte par 0,75. Le talent **La lune tient** ([Vétéran](/fr/dynasty/classes/veteran)) multiplie la chance de détruire la lune du Vétéran par 0,75.
 
 ### Les suites
-11. Si la lune est détruite : tout ce qu'elle portait disparaît, et les points correspondants sont retirés à son propriétaire. Les flottes en route vers la lune, ou qui devaient y rentrer, sont redirigées vers la planète.
+11. Si la lune est détruite : tout ce qu'elle portait disparaît, et les points correspondants sont retirés à son propriétaire. Les flottes en route vers la lune, ou qui devaient y rentrer, sont redirigées vers la planète. Les garnisons qui gardaient la lune rentrent chez elles.
 12. Chaque camp reçoit un rapport **Destruction de lune**, qui donne les deux chances même quand le combat est perdu. Ce rapport peut être désactivé dans les réglages des rapports.
 13. Une lune dont le propriétaire est en vacances ne peut pas être visée.
 
@@ -97,9 +97,9 @@ Chance de détruire la lune selon son diamètre et le nombre de Colossus surviva
 2. It follows the same conditions as an attack: it is not offered against a protected player, a member of your alliance or a target whose [attack limit](/en/players/attack-limit) is reached.
 
 ### The battle
-3. A **regular battle** takes place first, against the ships and defenses **of the moon**. See [How combat works](/en/combat/how-combat-works).
+3. A **regular battle** takes place first, against the ships and defenses **of the moon**, and the allied garrisons standing guard over it. See [How combat works](/en/combat/how-combat-works).
 4. The moon's destroyed defenses follow the [defense rebuild](/en/combat/defense-rebuild).
-5. This battle leaves **no plunder, no debris and no new moon**.
+5. This battle leaves **no plunder, no debris and no new moon**. It still counts as a raid, won or lost: for alliance war records, trophies and alliance experience, each side is credited with what it destroyed (since November 28, 2026).
 
 ### The two rolls
 6. The rolls only happen if the attacker **wins**. On a draw or a defeat, the moon is untouched and the survivors fly home.
@@ -115,7 +115,7 @@ $$p_{{moon}} = \\min\\left(100,\\ (100 - \\sqrt{{S}}) \\times \\sqrt{{N}}\\right
 10. The **Moonbreaker** talent ([Admiral](/en/dynasty/classes/admiral)) multiplies the risk of losing the fleet by 0.75. The **The Moon Holds** talent ([Veteran](/en/dynasty/classes/veteran)) multiplies the chance of destroying the Veteran's moon by 0.75.
 
 ### Aftermath
-11. If the moon is destroyed: everything on it disappears, and the matching points are removed from its owner. Fleets on their way to the moon, or due to return to it, are redirected to the planet.
+11. If the moon is destroyed: everything on it disappears, and the matching points are removed from its owner. Fleets on their way to the moon, or due to return to it, are redirected to the planet. Garrisons that guarded the moon fly home.
 12. Each side receives a **Moon destruction** report, which gives both chances even when the battle is lost. This report can be turned off in the report settings.
 13. A moon whose owner is on vacation cannot be targeted.
 

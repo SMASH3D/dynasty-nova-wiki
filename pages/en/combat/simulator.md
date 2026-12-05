@@ -23,7 +23,7 @@ updated: "2026-10-15T18:52:34.412Z"
 2. From a report, each part of the defender counts as **seen** only if the espionage reached its tier. The simulator says what it assumed and how old the report is.
 3. A report that **did not see the fleet** is refused: there is nothing to simulate.
 4. **Unseen defenses** are assumed to be **absent**: the victory rate shown is then an optimistic floor. Enter an estimate if you have one.
-5. **Unseen research** is assumed to be **equal to yours**, without your talents.
+5. **Unseen research** is assumed to be **equal to your side's** in the simulation (your levels, or the ones you typed in), without your talents.
 6. Changing an imported value switches the simulation to **manual entry**: the report is no longer used.
 7. The defender fights **without talents or dynasty bonuses**: they are never revealed.
 8. Silo missiles never fight: they do not appear in the simulator.
@@ -31,7 +31,7 @@ updated: "2026-10-15T18:52:34.412Z"
 ### Your side
 9. Your fleet fights with your research, dynasty and talents, as in a real battle.
 10. You can enter more ships than you own: the simulator also helps decide what to build.
-11. To simulate other Weapon Systems, Shielding Technology or Armor Technology levels, fill in **all three** research fields.
+11. **A research field left blank stands for your real level**, never zero, on your side as for a hand-typed defender. A filled-in field replaces that level, field by field: to try another Weapon Systems level, filling in that one field is enough.
 
 ### The result
 12. Each simulation replays the battle **50 times** and gives the attacker's and defender's **victory rates** and the draw rate, the average number of rounds, and the average **losses** and **survivors**, rounded to whole units.
@@ -54,6 +54,7 @@ updated: "2026-10-15T18:52:34.412Z"
 - **An old report lies**: a planet changes fast, spy again before you commit.
 - **The defender may be stronger than expected**: its talents are not simulated.
 - **Technologies matter**: if you know the target's, enter them.
+- **A blank field is not a zero**: to simulate a defender with no research, type 0 in each field; left blank, it takes your own level.
 
 ## Related pages
 

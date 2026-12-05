@@ -26,9 +26,9 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 2. Elle suit les mêmes conditions qu'une attaque : elle n'est pas proposée contre un joueur protégé, un membre de votre alliance ou une cible dont la [limite d'attaques](/fr/players/attack-limit) est atteinte.
 
 ### Le combat
-3. Un **combat classique** a lieu d'abord, contre les vaisseaux et les défenses **de la lune**. Voir [Déroulement d'un combat](/fr/combat/how-combat-works).
+3. Un **combat classique** a lieu d'abord, contre les vaisseaux et les défenses **de la lune**, et les garnisons alliées qui y montent la garde. Voir [Déroulement d'un combat](/fr/combat/how-combat-works).
 4. Les défenses de la lune détruites suivent la [reconstruction des défenses](/fr/combat/defense-rebuild).
-5. Ce combat ne laisse **ni pillage, ni débris, ni lune nouvelle**.
+5. Ce combat ne laisse **ni pillage, ni débris, ni lune nouvelle**. Il compte pourtant comme un raid, gagné ou perdu : pour le bilan des guerres d'alliance, les trophées et l'expérience d'alliance, chaque camp est crédité de ce qu'il a détruit (depuis le 28 novembre 2026).
 
 ### Les deux tirages
 6. Les tirages n'ont lieu qu'en cas de **victoire** de l'attaquant. Sur un match nul ou une défaite, la lune n'est pas touchée et les survivants rentrent.
@@ -44,7 +44,7 @@ $$p_{lune} = \min\left(100,\ (100 - \sqrt{S}) \times \sqrt{N}\right) \qquad p_{f
 10. Le talent **Briseur de lunes** ([Amiral](/fr/dynasty/classes/admiral)) multiplie le risque de perdre la flotte par 0,75. Le talent **La lune tient** ([Vétéran](/fr/dynasty/classes/veteran)) multiplie la chance de détruire la lune du Vétéran par 0,75.
 
 ### Les suites
-11. Si la lune est détruite : tout ce qu'elle portait disparaît, et les points correspondants sont retirés à son propriétaire. Les flottes en route vers la lune, ou qui devaient y rentrer, sont redirigées vers la planète.
+11. Si la lune est détruite : tout ce qu'elle portait disparaît, et les points correspondants sont retirés à son propriétaire. Les flottes en route vers la lune, ou qui devaient y rentrer, sont redirigées vers la planète. Les garnisons qui gardaient la lune rentrent chez elles.
 12. Chaque camp reçoit un rapport **Destruction de lune**, qui donne les deux chances même quand le combat est perdu. Ce rapport peut être désactivé dans les réglages des rapports.
 13. Une lune dont le propriétaire est en vacances ne peut pas être visée.
 
