@@ -15,12 +15,12 @@ def body(lang):
     sp = lambda s: (f'{s[0]} à {s[1]}' if lang == 'fr' else f'{s[0]} to {s[1]}')
     rows = [[l, N(phalanx_range(l)), *[N(c) for c in phalanx_cost(l)]] for l in LEVELS]
     if lang == 'fr':
-        return f'''# Phalange de capteur
+        return f'''# Phalange de capteurs
 
-> **En bref** : la Phalange de capteur se construit sur une lune. Elle balaie une planète de la même galaxie et montre toutes les flottes en route qui en partent ou s'y dirigent : composition, mission et horaires. Chaque balayage coûte {N(PHALANX_SCAN_COST)} hydrogène, pris sur la lune.
+> **En bref** : la Phalange de capteurs se construit sur une lune. Elle balaie une planète de la même galaxie et montre toutes les flottes en route qui en partent ou s'y dirigent : composition, mission et horaires. Chaque balayage coûte {N(PHALANX_SCAN_COST)} hydrogène, pris sur la lune.
 {{.is-info}}
 
-<img src="/images/illustrations/facilities/phalange-de-capteur.jpg" width="180" alt="Phalange de capteur">
+<img src="/images/illustrations/facilities/phalange-de-capteur.jpg" width="180" alt="Phalange de capteurs">
 
 > **Paramètre d'univers** : le nombre de systèmes par galaxie peut être différent selon l'univers.
 > Par défaut : **fixé à la création de l'univers** · Redline : **{REDLINE_SYSTEMS} systèmes**
