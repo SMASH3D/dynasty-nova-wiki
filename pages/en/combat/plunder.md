@@ -33,7 +33,7 @@ updated: "2026-10-21T16:00:20.415Z"
 
 ### Grouped operation
 11. A **grouped operation** plunders at the 50% rate, moved by the participants' "Share of the Spoils" talents averaged by what each one brought; the defender's shelter and the 30% floor apply next.
-12. Each participant is owed a **share in proportion to the military points they brought** at the start of the battle, loaded into their free cargo space.
+12. Each participant is owed a **share in proportion to the value of the ships they brought** at the start of the battle (counted in military points), loaded into their free cargo space.
 13. What a hold cannot take goes to the participants who still have room, **in proportion to that room**. What fits nowhere stays on the planet.
 14. Each one then flies straight home with their share. **Garrisons** defending a planet are never plundered: they carry nothing.
 

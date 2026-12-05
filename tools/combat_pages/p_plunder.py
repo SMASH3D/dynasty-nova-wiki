@@ -40,7 +40,7 @@ def body(lang):
 
 ### Opération groupée
 11. Une **opération groupée** pille au taux de {P(LOOT)}, modifié par la moyenne des talents « Part du butin » des participants, pondérée par ce que chacun a engagé ; l'abri du défenseur et le plancher de {P(LOOT_FLOOR)} s'appliquent ensuite.
-12. Chaque participant a droit à une **part proportionnelle à ses points militaires engagés** au début du combat, chargée dans sa soute libre.
+12. Chaque participant a droit à une **part proportionnelle à la valeur de ses vaisseaux engagés** au début du combat (comptée en points militaires), chargée dans sa soute libre.
 13. Ce qu'une soute ne peut pas prendre va aux participants qui ont encore de la place, **au prorata de cette place**. Ce qui ne rentre nulle part reste sur la planète.
 14. Chacun rentre ensuite directement chez lui avec sa part. Les **garnisons** qui défendent une planète ne sont jamais pillées : elles ne transportent rien.
 
@@ -100,7 +100,7 @@ Capacité de fret par vaisseau, selon le niveau de Pliage Spatial :
 
 ### Grouped operation
 11. A **grouped operation** plunders at the {P(LOOT)} rate, moved by the participants' "Share of the Spoils" talents averaged by what each one brought; the defender's shelter and the {P(LOOT_FLOOR)} floor apply next.
-12. Each participant is owed a **share in proportion to the military points they brought** at the start of the battle, loaded into their free cargo space.
+12. Each participant is owed a **share in proportion to the value of the ships they brought** at the start of the battle (counted in military points), loaded into their free cargo space.
 13. What a hold cannot take goes to the participants who still have room, **in proportion to that room**. What fits nowhere stays on the planet.
 14. Each one then flies straight home with their share. **Garrisons** defending a planet are never plundered: they carry nothing.
 

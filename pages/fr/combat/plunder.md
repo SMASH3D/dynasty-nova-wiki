@@ -33,7 +33,7 @@ updated: "2026-10-21T16:00:40.477Z"
 
 ### Opération groupée
 11. Une **opération groupée** pille au taux de 50 %, modifié par la moyenne des talents « Part du butin » des participants, pondérée par ce que chacun a engagé ; l'abri du défenseur et le plancher de 30 % s'appliquent ensuite.
-12. Chaque participant a droit à une **part proportionnelle à ses points militaires engagés** au début du combat, chargée dans sa soute libre.
+12. Chaque participant a droit à une **part proportionnelle à la valeur de ses vaisseaux engagés** au début du combat (comptée en points militaires), chargée dans sa soute libre.
 13. Ce qu'une soute ne peut pas prendre va aux participants qui ont encore de la place, **au prorata de cette place**. Ce qui ne rentre nulle part reste sur la planète.
 14. Chacun rentre ensuite directement chez lui avec sa part. Les **garnisons** qui défendent une planète ne sont jamais pillées : elles ne transportent rien.
 
