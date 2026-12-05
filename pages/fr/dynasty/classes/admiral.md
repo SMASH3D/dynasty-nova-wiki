@@ -227,7 +227,7 @@ graph TB
 | 9 | **Rapaces** | ultime | Après une attaque gagnée, vos vaisseaux de combat chargent 30 % des débris dans leurs soutes libres, après le pillage. |  |
 
 - **Remorquage** : c'est la Station de réparation de la planète de départ qui remorque. Une lune n'a pas de Station : une flotte partie d'une lune ne remorque rien. Le remorquage utilise un **arrondi probabiliste** : la partie décimale devient une chance d'avoir un vaisseau de plus.
-- **Part du butin** : les points s'ajoutent au taux de pillage de la victoire (50 %), avec ceux des cibles abandonnées de l'arbre commun ; les abris du défenseur se retirent ensuite, et vos soutes plafonnent toujours ce que vous emportez.
+- **Part du butin** : les points s'ajoutent au taux de pillage de la victoire (50 %), avec ceux des cibles abandonnées de l'arbre commun ; les abris du défenseur se retirent ensuite, et vos soutes plafonnent toujours ce que vous emportez. Dans une opération groupée d'alliance, la formation pille à un seul taux : la moyenne des points de Part du butin (et des cibles abandonnées) de ses participants, pondérée par la valeur en points des vaisseaux que chacun engage. Deux flottes de même valeur, l'une à +15 points, l'autre sans le nœud, pillent à 50 + 7,5 = 57,5 %.
 - **Percée** : 30 % du taux de pillage d'une victoire, Part du butin compris, abris du défenseur déduits.
 - **Cale sèche** accélère toutes les réparations de la Station ; une réparation reste comprise entre 30 min (15 min avec Réparation d'urgence) et 12 h.
 - **Recyclage de combat** : les Récupérateurs de la flotte d'attaque ramassent les débris de ce combat, après le pillage.

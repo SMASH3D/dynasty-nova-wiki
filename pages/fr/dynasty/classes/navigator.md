@@ -173,7 +173,7 @@ graph TB
 |  | **B · Route de chasse** |  | Vos espionnages et attaques sur des cibles abandonnées vont 10 % plus vite. | |
 | 4 | **Postcombustion poussée** | 3 rangs | Postcombustion coupe 15 % de plus du temps restant. | 3 × 5 % |
 | 5 | **Formation serrée** | clé | Dans une flotte mixte, vos vaisseaux lents volent 15 % plus vite, jamais plus vite que le plus rapide. |  |
-| 6 | **A · Relance** | choix | Une flotte partie à vitesse réduite peut repasser à pleine vitesse en vol ; l'hydrogène en plus se paie à la relance. | |
+| 6 | **A · Relance** | choix | Une flotte partie à vitesse réduite peut repasser à pleine vitesse en vol, sauf une attaque, un espionnage, une destruction ou une expédition à l'aller. Le retard d'une expédition n'est jamais raccourci. L'hydrogène en plus se paie à la relance. | |
 |  | **B · Mise en attente** |  | Une flotte qui rentre ou en mission pacifique peut ralentir en vol jusqu'à 10 % de sa vitesse ; l'hydrogène économisé vous est rendu. | |
 | 7 | **Sillage** | 3 rangs | Formation serrée gagne 15 % de plus. | 3 × 5 % |
 | 8 | **Décollage d'urgence** | clé | Une fois par jour, quand une attaque pesant au moins 5 % de votre flotte à quai arrive sur une de vos planètes, la flotte décolle seule 3 min avant l'impact vers votre planète la plus proche. Elle revient au hasard entre 1 h et 3 h plus tard, une fenêtre que vous pouvez régler. |  |
@@ -186,7 +186,7 @@ graph TB
 - **Relance** : seulement vers 100 %. Le temps restant est multiplié par l'ancienne vitesse / 100 (sur un aller-retour à l'aller, le retour aussi) ; l'hydrogène en plus est prélevé sur la base.
 - **Mise en attente** : jusqu'à 10 % au plus bas ; l'hydrogène économisé revient dans la soute de la flotte.
 - Ni Relance ni Mise en attente ne s'appliquent à l'aller d'une Attaque, d'un Espionnage, d'une Destruction de lune ou d'une Expédition ; ils s'appliquent à tout retour.
-- **Décollage d'urgence** : la menace se mesure au coût total des vaisseaux (métal, cristal, hydrogène), Collecteurs solaires exclus ; un Éclaireur compte comme les autres. La flotte part en Transport à 100 %, sans ressources, vers votre autre planète la plus proche (jamais une lune, ni la planète de la même case), jusqu'à 3 min avant l'impact. Rien ne part si vous n'avez pas d'autre planète ou si la base n'a pas l'hydrogène du vol. La fenêtre de retour se règle entre 15 min et 24 h ; un retour ne vole jamais plus vite que l'aller, il peut donc tomber après la fenêtre si la planète refuge est loin.
+- **Décollage d'urgence** : la menace se mesure au coût total des vaisseaux (métal, cristal, hydrogène), Collecteurs solaires exclus ; un Éclaireur compte comme les autres. La flotte part en Transport à 100 %, sans ressources, vers votre autre planète la plus proche (jamais une lune, ni la planète de la même case), jusqu'à 3 min avant l'impact. Rien ne part si vous n'avez pas d'autre planète ou si la base n'a pas l'hydrogène du vol. La fenêtre de retour se règle entre 15 min et 24 h ; un retour ne vole jamais plus vite que l'aller, il peut donc tomber après la fenêtre si la planète refuge est loin. Une notification vous prévient du décollage : planète de départ, refuge, vaisseaux, heure de l'impact évité et heure du retour.
 - **Saut de retour** : toute flotte en retour, quelle que soit sa mission. Chaque charge revient 24 h après avoir servi.
 
 ### Lignes

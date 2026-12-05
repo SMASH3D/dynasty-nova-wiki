@@ -183,7 +183,7 @@ graph TB
 | 9 | **Cœur d'étoile** | ultime | Sur chaque base, la mine de votre choix peut dépasser le surrégime jusqu'à 140 % de son plein régime. Chaque tranche de 5 points au-delà coûte 20 % d'énergie en plus. |  |
 
 - **Surrégime** : seule une mine réglée à 100 % peut passer en surrégime ; baisser son taux l'arrête. Le surcoût d'énergie s'applique sur la consommation déjà réduite par Câbles supraconducteurs.
-- **Électrolyse** : l'énergie restée inutilisée une fois tout servi, surrégime compris. Par heure, l'électrolyse ne donne jamais plus de 3 fois ce que produit le Condensateur d'hydrogène de la base : pas de Condensateur, pas d'hydrogène. Elle s'arrête tant que la réserve de Accumulateurs se remplit.
+- **Électrolyse** : l'énergie restée inutilisée une fois tout servi, surrégime compris. Par heure, l'électrolyse ne donne jamais plus de 3 fois ce que produit le Condensateur d'hydrogène de la base : pas de Condensateur, pas d'hydrogène. Elle s'arrête tant que la réserve des Accumulateurs se remplit.
 - **Échangeur** se choisit base par base ; il exclut Électrolyse poussée, donc il faut 4 d'énergie pour 3 métal ou 2 cristal. Le plafond est alors 3 fois la production de l'Excavateur minéral ou de l'Extracteur cristallin de la base.
 - **Disjoncteur** : si le surrégime devait faire passer la base en déficit, tout le surrégime de la base (Cœur d'étoile compris) recule de la même part, juste assez pour garder l'énergie à l'équilibre ; il revient seul quand l'énergie le permet.
 - **Cœur d'étoile** : la mine désignée doit être en surrégime. Chaque point au-delà du taux de surrégime coûte 4 % d'énergie (20 % par tranche de 5 points), ajoutés au surcoût du surrégime : 36 % depuis 131 %, 84 % depuis 119 %.
@@ -194,16 +194,16 @@ graph TB
 
 | Rangée | Nœud | Type | Effet (nœud plein) | Par rang |
 |---|---|---|---|---|
-| 1 | **La nuit est courte** | clé | Après une défense, 49 % de vos satellites solaires détruits sont relevés gratuitement, sur la part qui ne part pas en débris. |  |
-| 2 | **Voilure** | 3 rangs | Vos satellites solaires produisent 15 % d'énergie en plus. | 3 × 5 % |
+| 1 | **La nuit est courte** | clé | Après une défense, 49 % de vos Collecteurs solaires détruits sont relevés gratuitement, sur la part qui ne part pas en débris. |  |
+| 2 | **Voilure** | 3 rangs | Vos Collecteurs solaires produisent 15 % d'énergie en plus. | 3 × 5 % |
 | 3 | **A · Plein soleil** | choix | Vos centrales solaires produisent 10 % d'énergie en plus. | |
 |  | **B · Cœur froid** |  | Votre centrale à fusion brûle 20 % d'hydrogène en moins. | |
 | 4 | **Plein midi** | 3 rangs | Votre centrale solaire lit une température rapprochée de 45 % du maximum du mois. | 3 × 15 % |
 | 5 | **Surgénérateur** | clé | Votre centrale à fusion compte la science de l'énergie avec 1 niveau de plus. |  |
 | 6 | **A · Veille froide** | choix | Votre centrale à fusion se règle comme une mine, de l'arrêt au plein régime, et brûle d'autant moins d'hydrogène. | |
-|  | **B · Essaim** |  | Vos satellites solaires coûtent 20 % de moins. | |
+|  | **B · Essaim** |  | Vos Collecteurs solaires coûtent 20 % de moins. | |
 | 7 | **Ateliers orbitaux** | 3 rangs | La nuit est courte relève 21 points de plus de vos satellites détruits. | 3 × 7 pts |
-| 8 | **Lancement en grappe** | clé | Vos satellites solaires se construisent sur leur propre file, à côté du chantier spatial : il reste libre pour vos vaisseaux pendant qu'une grappe se monte. |  |
+| 8 | **Lancement en grappe** | clé | Vos Collecteurs solaires se construisent sur leur propre file, à côté de celle du Dock orbital : il reste libre pour vos vaisseaux pendant qu'une grappe se monte. |  |
 | 9 | **Fusion à froid** | ultime | Sur la base de votre choix, la centrale à fusion ne brûle plus d'hydrogène. |  |
 
 - **La nuit est courte** : après un combat où la base perd des Collecteurs solaires, 49 % des Collecteurs détruits (arrondi inférieur) restent aussitôt sur la base. Ceux que la Station de réparation a déjà pris en charge sont décomptés : vous récupérez le plus grand des deux nombres. Le champ de débris est calculé sur toutes les pertes.
@@ -248,12 +248,12 @@ Ce que les talents des deux arbres peuvent apporter au plus à cette classe, lev
 |---|---|
 | −12 pts de surcoût d'énergie du surrégime | 12 pts |
 | −9 % d'énergie consommée par les mines | 9 % |
-| +15 % d'énergie des satellites solaires | 15 % |
+| +15 % d'énergie des Collecteurs solaires | 15 % |
 | +10 % d'énergie des centrales solaires | 10 % |
 | −20 % de consommation d'hydrogène de la centrale à fusion | 20 % |
 | La centrale solaire lit une température du jour rapprochée de 45 % de l'écart qui la sépare du maximum du mois | 45 % |
 | La centrale à fusion lit la science de l'énergie comme si elle avait +1 niveau | 1 |
-| −20 % de coût des satellites solaires | 20 % |
+| −20 % de coût des Collecteurs solaires | 20 % |
 | Un niveau de mine qui s'achève ne tire sa nouvelle consommation d'énergie que 10 h plus tard | 10 h |
 | Les trois mines ignorent 40 % de plus de l'étranglement énergétique | 40 % |
 | +10 % de vitesse de construction des centrales solaires et à fusion | 10 % |
@@ -273,7 +273,7 @@ Avant la rangée 7 de la branche principale, placez au moins 2 points dans la se
 
 - **Le surrégime se paie toujours en énergie** : sans surplus, il fait passer la base en déficit et freine les trois mines. Disjoncteur le fait reculer à temps.
 - **Une mine en surrégime doit rester à 100 %** : baisser son taux arrête le surrégime.
-- **L'électrolyse ne crée rien à partir d'une énergie déjà utilisée**, ni sans Condensateur d'hydrogène sur la base, ni tant que la réserve de Accumulateurs se remplit.
+- **L'électrolyse ne crée rien à partir d'une énergie déjà utilisée**, ni sans Condensateur d'hydrogène sur la base, ni tant que la réserve des Accumulateurs se remplit.
 - **Le délestage est borné** : en déficit profond, il ne rend que 15 points de rendement (30 avec Transformateurs).
 - **Aucun talent de Continuité ne produit de minerai** : la branche retire le frein qui empêche de monter une mine avant sa centrale.
 - **La rangée 3 des Centrales décide de votre énergie** : les Capteurs photovoltaïques ne brûlent rien mais dépendent de la température, et Plein midi ne sert à rien sur une planète froide ; le Réacteur brûle de l'hydrogène mais monte avec la Science Énergétique.

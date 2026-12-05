@@ -1,4 +1,4 @@
-"""Le Bâtisseur : textes vérifiés sur le code (backend 7b255c83, notes du 15 octobre 2026 ; branche Filon et Achats groupés revus sur 59b01c6a le 17 octobre 2026)."""
+"""Le Bâtisseur : textes vérifiés sur le code (backend 7b255c83, notes du 15 octobre 2026 ; branche Filon et Achats groupés revus sur 59b01c6a le 17 octobre 2026 ; Coup de maître, Première coulée et notifications revus sur b7bdc0cd7 le 5 décembre 2026)."""
 
 FR = {
     'brief': "le Bâtisseur est la classe de l'économie de chantier. Ses mines rapportent plus que leur niveau, son chantier avance pendant que ses files sont vides, et chaque niveau qu'il connaît déjà lui coûte moins cher. Filon fait produire les mines ; Chantier met de côté le temps perdu ; Fonderie réduit les prix et protège ce qui attend dans la file.",
@@ -12,7 +12,7 @@ FR = {
 
 **Filon complet sur la planète mère ([[builder_lode_3:1]], l'Excavateur étant la mine du jour)**
 - L'Excavateur passe au niveau 21. Il produit comme un niveau 24 (21 + 1 par [[builder_lode_3:1]] + 1 par [[builder_lode_5]] + 1 par [[builder_lode_7]], seuil abaissé à 15) : 30 × 24 × 1,1^24 = **7 091 métal par heure**, pour l'énergie d'un niveau 21 (1 554). Le lendemain, s'il n'est plus la mine du jour, il produit comme un niveau 22 : 5 372.
-- [[builder_lode_1]] et [[builder_lode_2]] (4 h) : 4 × 7 091 = **28 364 métal** versés à la fin du niveau.
+- [[builder_lode_1]] et [[builder_lode_2]] (4 h) : 4 × 7 091 = **28 364 métal** versés à la fin du niveau, s'il reste assez de place dans l'entrepôt de métal.
 - [[builder_lode_4]] au rang 3 : 7 091 × 15 % = 1 063 (arrondi inférieur) de plus par heure, soit **25 512 métal** sur les 24 h, à pleine énergie.
 - [[builder_lode_9]] (production doublée) : 7 091 × 4 = **28 364 métal** de plus en 4 h, à pleine énergie.
 
@@ -32,9 +32,9 @@ FR = {
 **[[builder_lode_8]]**
 - Le hangar de cristal est plein et 10 000 cristal produits débordent. Le métal est choisi et son hangar a de la place : 10 000 × 1,5 × 50 % = **7 500 métal**. Si le cristal était la ressource choisie, ces 10 000 seraient perdus.""",
     'branch_notes': {
-        'lode': """- **[[builder_lode_1]]** : chaque niveau terminé d'une mine verse ses heures de production, y compris le niveau offert par [[builder_foundry_2]]. Le versement va directement dans le stock de la planète.
+        'lode': """- **[[builder_lode_1]]** : chaque niveau terminé d'une mine verse ses heures de production, y compris le niveau offert par [[builder_foundry_2]]. Le versement va directement dans le stock de la planète, sans dépasser la capacité des entrepôts : ce qui n'y tient pas est perdu.
 - **[[builder_lode_3:1]]** vaut pour la planète mère, **[[builder_lode_3:2]]** pour chaque colonie, dès le niveau 1 de la mine.
-- **[[builder_lode_4]]** : le tirage se fait parmi toutes les mines debout de toutes vos planètes (pas les lunes), chacune avec la même chance quel que soit son niveau. Une nouvelle mine du jour est tirée peu après la fin des 24 h.
+- **[[builder_lode_4]]** : le tirage se fait parmi toutes les mines debout de toutes vos planètes (pas les lunes), chacune avec la même chance quel que soit son niveau. Une nouvelle mine du jour est tirée peu après la fin des 24 h. Une notification vous dit quelle mine a été tirée, sur quelle planète et jusqu'à quand ; une mine que vous avez choisie ([[builder_lode_6:1]]) n'est pas annoncée.
 - **[[builder_lode_5]]** ne vaut que pour la mine du jour, sur sa planète, tant que son jour court ; les autres mines n'en tirent rien.
 - **[[builder_lode_6:1]]** : votre choix remplace la mine tirée et part pour 24 h ; vous rechoisissez à la fin de ces 24 h. Sans choix, le tirage continue.
 - **[[builder_lode_6:2]]** : la baisse s'additionne aux autres réductions de bâtiment ([[builder_foundry_1]], [[builder_foundry_3:1]]…) et compte au moment où vous lancez l'amélioration ; la mine doit être la mine du jour à cet instant.
@@ -50,14 +50,14 @@ FR = {
 - **[[builder_yard_9]]** ne touche que le chantier de bâtiments. L'ordre en cours gagne aussitôt jusqu'à 4 h (au plus la moitié de ce qui lui reste) ; un ordre qui démarre pendant la fenêtre gagne de même sur ce qu'il reste de la fenêtre.""",
         'foundry': """- **[[builder_foundry_1]]** : le niveau doit être atteint sur une **autre** de vos planètes ou lunes. Les réductions de bâtiment s'additionnent ([[builder_foundry_1]], [[builder_foundry_4]], [[builder_foundry_3:1]] : 30 % au plus, 45 % sur la mine du jour avec [[builder_lode_6:2]]) ; le prix est arrondi à l'unité supérieure.
 - **[[builder_foundry_3:2]]** : 10 % sur toutes les défenses, hors plafond de coût de la classe ; les vaisseaux ne sont plus concernés.
-- **[[builder_foundry_2]]** : seulement après une amélioration (pas une démolition), et si le niveau suivant est possible (niveau maximal, case libre).
+- **[[builder_foundry_2]]** : seulement après une amélioration (pas une démolition), et si le niveau suivant est possible (case libre, niveau maximal pour les rares bâtiments qui en ont un). Une notification annonce le niveau offert, le bâtiment et la planète. Une mine montée ainsi verse aussi [[builder_lode_1]].
 - **[[builder_foundry_5]]** : l'ordre protégé est le premier ordre **en attente** dans la file de la planète, pas celui en cours (déjà payé), ni une démolition. La part abritée, au plus le stock, est retirée de ce qui peut être pillé ; le taux de pillage s'applique ensuite au reste.
 - **[[builder_foundry_6:1]]** : il faut au moins 90 % de **chaque** ressource. Tout le stock disponible part, le manque devient une dette prélevée sur le stock dès qu'il se remplit, avant toute autre dépense. Pas de nouveau crédit tant qu'une dette court. **[[builder_foundry_6:2]]** paie en métal le cristal et l'hydrogène qui manquent, s'il y a assez de métal. Les deux ne valent que pour les bâtiments.
 - **[[builder_foundry_9]]** : vous désignez sur une planète le prochain niveau d'un bâtiment ; le prix baisse dès la désignation, que vous pouvez changer tant que l'ordre n'est pas payé. La remise porte sur le prix déjà réduit par les autres talents.""",
     },
     'builds': """| Build | Répartition | Ce qu'il obtient |
 |---|---|---|
-| Mineur | Filon 15 · Fonderie 10 | [[builder_lode_9]], la mine du jour à 3 niveaux de plus dès le niveau 15, 4 h de production à chaque niveau de mine, [[builder_lode_4]] à 15 % sur une mine choisie ([[builder_lode_6:1]]) ou −15 % sur son amélioration ([[builder_lode_6:2]]), [[builder_lode_8]] ; niveaux connus −25 % (−30 % avec [[builder_foundry_3:1]]), [[builder_foundry_2]] 6 %, [[builder_foundry_5]] 30 % |
+| Mineur | Filon 15 · Fonderie 10 | [[builder_lode_9]], la mine du jour à 3 niveaux de plus dès le niveau 15, 4 h de production à chaque niveau de mine, [[builder_lode_4]] à 15 % sur une mine choisie ([[builder_lode_6:1]]) ou −15 % sur son amélioration ([[builder_lode_6:2]]), [[builder_lode_8]] ; niveaux connus −25 % (−30 % avec [[builder_foundry_3:1]]), [[builder_foundry_2]] 3 %, [[builder_foundry_5]] 30 % |
 | Contremaître absent | Chantier 15 · Filon 10 | réserve de 80 % du temps vide, 5 h ([[builder_yard_6:2]]) ou 8 h ([[builder_yard_6:1]]) par planète, Dock orbital compris, [[builder_yard_4]] 15 %, [[builder_yard_8]], [[builder_yard_9]] ; 4 h de production à chaque niveau de mine, [[builder_lode_4]] 15 %, [[builder_lode_5]] sur la mine du jour |
 | Colonisateur | Fonderie 15 · Chantier 10 | [[builder_foundry_9]], [[builder_foundry_8]], [[builder_foundry_5]] jusqu'à 60 %, niveaux connus −25 % ; réserve de 50 % du temps vide jusqu'à 5 h ou 8 h, [[builder_yard_4]] 15 % sur les colonies, [[builder_yard_5]] |
 
@@ -71,6 +71,7 @@ Avant la rangée 7 de la branche principale, placez au moins 2 points dans la se
         "**[[builder_foundry_1]] ne vaut que pour un niveau déjà atteint** sur une autre de vos planètes (ou chez un membre de votre alliance avec [[builder_foundry_8]]) : la planète la plus avancée paie plein tarif.",
         "**[[builder_foundry_5]] protège l'ordre en attente** : gardez un ordre en file derrière celui en cours. Au plus 60 % de son coût, jamais plus que le stock ; le pillard prend son taux sur le reste.",
         "**Les réductions de coût ne changent pas les points** : points et expérience se calculent sur le prix du catalogue.",
+        "**[[builder_lode_1]] ne remplit pas un entrepôt plein** : le versement s'arrête à la capacité, le reste est perdu. Videz ou agrandissez l'entrepôt avant la fin d'un gros niveau de mine.",
     ],
     'related': [
         "[Les talents](/fr/dynasty/talents)", "[Arbre commun](/fr/dynasty/common-tree)", "[Classes](/fr/dynasty/classes)",
@@ -91,7 +92,7 @@ EN = {
 
 **Full Lode on the home planet ([[builder_lode_3:1]], the Excavator being the mine of the day)**
 - The Excavator reaches level 21. It produces as a level 24 (21 + 1 from [[builder_lode_3:1]] + 1 from [[builder_lode_5]] + 1 from [[builder_lode_7]], threshold lowered to 15): 30 × 24 × 1.1^24 = **7,091 metal per hour**, for the energy of a level 21 (1,554). The next day, if it is no longer the mine of the day, it produces as a level 22: 5,372.
-- [[builder_lode_1]] and [[builder_lode_2]] (4 h): 4 × 7,091 = **28,364 metal** paid when the level ends.
+- [[builder_lode_1]] and [[builder_lode_2]] (4 h): 4 × 7,091 = **28,364 metal** paid when the level ends, if the metal storage has room for it.
 - [[builder_lode_4]] at rank 3: 7,091 × 15% = 1,063 (rounded down) more per hour, that is **25,512 metal** over the 24 h, at full energy.
 - [[builder_lode_9]] (production doubled): 7,091 × 4 = **28,364 more metal** in 4 h, at full energy.
 
@@ -111,9 +112,9 @@ EN = {
 **[[builder_lode_8]]**
 - The crystal storage is full and 10,000 crystal produced overflow. Metal is chosen and its storage has room: 10,000 × 1.5 × 50% = **7,500 metal**. Had crystal been the chosen resource, those 10,000 would be lost.""",
     'branch_notes': {
-        'lode': """- **[[builder_lode_1]]**: every completed level of a mine pays its hours of production, including the level granted by [[builder_foundry_2]]. The payout goes straight into the planet's stock.
+        'lode': """- **[[builder_lode_1]]**: every completed level of a mine pays its hours of production, including the level granted by [[builder_foundry_2]]. The payout goes straight into the planet's stock, without exceeding the storage capacity: what does not fit is lost.
 - **[[builder_lode_3:1]]** applies to the home planet, **[[builder_lode_3:2]]** to every colony, from the mine's level 1.
-- **[[builder_lode_4]]**: the draw is made among all standing mines of all your planets (not moons), each with the same chance whatever its level. A new mine of the day is drawn shortly after the 24 h end.
+- **[[builder_lode_4]]**: the draw is made among all standing mines of all your planets (not moons), each with the same chance whatever its level. A new mine of the day is drawn shortly after the 24 h end. A notification tells you which mine was drawn, on which planet and until when; a mine you chose ([[builder_lode_6:1]]) is not announced.
 - **[[builder_lode_5]]** only applies to the mine of the day, on its planet, while its day runs; the other mines get nothing from it.
 - **[[builder_lode_6:1]]**: your choice replaces the drawn mine and lasts 24 h; you choose again when those 24 h end. Without a choice, the draw goes on.
 - **[[builder_lode_6:2]]**: the cut adds to the other building reductions ([[builder_foundry_1]], [[builder_foundry_3:1]]…) and counts when you start the upgrade; the mine must be the mine of the day at that moment.
@@ -129,14 +130,14 @@ EN = {
 - **[[builder_yard_9]]** only affects the building yard. The running order gains up to 4 h at once (at most half of what it has left); an order starting during the window gains the same way on what is left of the window.""",
         'foundry': """- **[[builder_foundry_1]]**: the level must be reached on **another** of your planets or moons. Building reductions add up ([[builder_foundry_1]], [[builder_foundry_4]], [[builder_foundry_3:1]]: 30% at most, 45% on the mine of the day with [[builder_lode_6:2]]); the price is rounded up.
 - **[[builder_foundry_3:2]]**: 10% on every defence, outside the class's cost cap; ships are no longer covered.
-- **[[builder_foundry_2]]**: only after an upgrade (not a demolition), and if the next level is possible (maximum level, free field).
+- **[[builder_foundry_2]]**: only after an upgrade (not a demolition), and if the next level is possible (free field, maximum level for the few buildings that have one). A notification announces the free level, the building and the planet. A mine raised this way pays [[builder_lode_1]] too.
 - **[[builder_foundry_5]]**: the protected order is the first order **waiting** in the planet's queue, not the running one (already paid), nor a demolition. The sheltered share, at most the stock, is removed from what can be plundered; the plunder rate then applies to the rest.
 - **[[builder_foundry_6:1]]**: you need at least 90% of **each** resource. The whole available stock goes, the shortfall becomes a debt taken from the stock as soon as it fills, before any other spending. No new credit while a debt runs. **[[builder_foundry_6:2]]** pays missing crystal and hydrogen in metal, if there is enough metal. Both only apply to buildings.
 - **[[builder_foundry_9]]**: you designate on a planet the next level of a building; the price drops as soon as it is designated, and you can change it until the order is paid. The discount applies to the price already reduced by the other talents.""",
     },
     'builds': """| Build | Split | What it gets |
 |---|---|---|
-| Miner | Lode 15 · Foundry 10 | [[builder_lode_9]], the mine of the day 3 levels higher from level 15, 4 h of production at every mine level, [[builder_lode_4]] at 15% on one chosen mine ([[builder_lode_6:1]]) or −15% on its upgrade ([[builder_lode_6:2]]), [[builder_lode_8]]; known levels −25% (−30% with [[builder_foundry_3:1]]), [[builder_foundry_2]] 6%, [[builder_foundry_5]] 30% |
+| Miner | Lode 15 · Foundry 10 | [[builder_lode_9]], the mine of the day 3 levels higher from level 15, 4 h of production at every mine level, [[builder_lode_4]] at 15% on one chosen mine ([[builder_lode_6:1]]) or −15% on its upgrade ([[builder_lode_6:2]]), [[builder_lode_8]]; known levels −25% (−30% with [[builder_foundry_3:1]]), [[builder_foundry_2]] 3%, [[builder_foundry_5]] 30% |
 | Absent Foreman | Yard 15 · Lode 10 | bank of 80% of idle time, 5 h ([[builder_yard_6:2]]) or 8 h ([[builder_yard_6:1]]) per planet, Orbital Dock included, [[builder_yard_4]] 15%, [[builder_yard_8]], [[builder_yard_9]]; 4 h of production at every mine level, [[builder_lode_4]] 15%, [[builder_lode_5]] on the mine of the day |
 | Colonizer | Foundry 15 · Yard 10 | [[builder_foundry_9]], [[builder_foundry_8]], [[builder_foundry_5]] up to 60%, known levels −25%; bank of 50% of idle time up to 5 h or 8 h, [[builder_yard_4]] 15% on colonies, [[builder_yard_5]] |
 
@@ -150,6 +151,7 @@ Before row 7 of the main branch, place at least 2 points in the second one: the 
         "**[[builder_foundry_1]] only covers a level already reached** on another of your planets (or by a member of your alliance with [[builder_foundry_8]]): your most advanced planet pays full price.",
         "**[[builder_foundry_5]] protects the waiting order**: keep an order queued behind the running one. At most 60% of its cost, never more than the stock; the raider takes their rate on the rest.",
         "**Cost reductions do not change points**: points and experience are computed on the catalogue price.",
+        "**[[builder_lode_1]] does not fill a full storage**: the payout stops at the capacity, the rest is lost. Empty or enlarge the storage before a big mine level ends.",
     ],
     'related': [
         "[Talents](/en/dynasty/talents)", "[Common tree](/en/dynasty/common-tree)", "[Classes](/en/dynasty/classes)",

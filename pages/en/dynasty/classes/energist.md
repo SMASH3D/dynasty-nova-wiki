@@ -197,16 +197,16 @@ graph TB
 
 | Row | Node | Type | Effect (full node) | Per rank |
 |---|---|---|---|---|
-| 1 | **The Night Is Short** | key | After a defense, 49% of your destroyed solar satellites are raised again for free, on the share that does not go to debris. |  |
-| 2 | **Sails** | 3 ranks | Your solar satellites produce 15% more energy. | 3 × 5% |
+| 1 | **The Night Is Short** | key | After a defense, 49% of your destroyed Solar Collectors are raised again for free, on the share that does not go to debris. |  |
+| 2 | **Sails** | 3 ranks | Your Solar Collectors produce 15% more energy. | 3 × 5% |
 | 3 | **A · Full Sun** | choice | Your solar plants produce 10% more energy. | |
 |  | **B · Cold Core** |  | Your fusion plant burns 20% less hydrogen. | |
 | 4 | **High Noon** | 3 ranks | Your solar plant reads a temperature 45% closer to the month's maximum. | 3 × 15% |
 | 5 | **Breeder Reactor** | key | Your fusion plant counts energy science as 1 level higher. |  |
 | 6 | **A · Cold Standby** | choice | Your fusion plant can be set like a mine, from off to full rate, and burns that much less hydrogen. | |
-|  | **B · Swarm** |  | Your solar satellites cost 20% less. | |
+|  | **B · Swarm** |  | Your Solar Collectors cost 20% less. | |
 | 7 | **Orbital Workshops** | 3 ranks | The Night Is Short raises 21 more points of your destroyed satellites. | 3 × 7 pts |
-| 8 | **Cluster Launch** | key | Your solar satellites are built on their own line, beside the shipyard: it stays free for your ships while a cluster goes up. |  |
+| 8 | **Cluster Launch** | key | Your Solar Collectors are built on their own line, beside the Orbital Dock's: it stays free for your ships while a cluster goes up. |  |
 | 9 | **Cold Fusion** | ultimate | On the base of your choice, the fusion plant burns no hydrogen at all. |  |
 
 - **The Night Is Short**: after a battle where the base loses Solar Collectors, 49% of the destroyed Collectors (rounded down) stay on the base at once. Those the Repair Station already took in are counted off: you get back the larger of the two numbers. The debris field is computed on all losses.
@@ -251,12 +251,12 @@ The most the talents of both trees can bring this class, lever by lever. Past it
 |---|---|
 | −12 pts on overdrive's extra energy draw | 12 pts |
 | −9% energy drawn by the mines | 9% |
-| +15% solar satellite energy | 15% |
+| +15% Solar Collector energy | 15% |
 | +10% solar plant energy | 10% |
 | −20% fusion plant hydrogen consumption | 20% |
 | The solar plant reads a temperature of the day that closes 45% of the gap to the month's maximum | 45% |
 | The fusion plant reads energy science as if it had +1 level | 1 |
-| −20% solar satellite cost | 20% |
+| −20% Solar Collector cost | 20% |
 | A mine level just completed draws its new energy consumption only 10 h later | 10 h |
 | All three mines ignore a further 40% of the energy shortfall | 40% |
 | +10% solar and fusion plant construction speed | 10% |
