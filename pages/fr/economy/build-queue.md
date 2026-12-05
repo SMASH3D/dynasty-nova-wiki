@@ -13,7 +13,7 @@ updated: "2026-10-15T18:54:07.214Z"
 
 # Files de construction
 
-> **En bref** : chaque planète a quatre files : bâtiments, recherche, vaisseaux et défenses. Chaque file accepte 2 ordres (5 en Premium), celui en cours compris. La recherche n'avance qu'une étude à la fois pour tout votre empire. Un bâtiment ou une recherche n'est payé qu'au moment où il démarre ; s'il ne peut pas être payé, il est abandonné sans frais.
+> **En bref** : chaque planète a trois files, bâtiments, vaisseaux et défenses, et la recherche a une seule file pour toute votre dynastie dans l'univers. Chaque file accepte 2 ordres (5 en Premium), celui en cours compris. Un bâtiment ou une recherche n'est payé qu'au moment où il démarre ; un vaisseau ou une défense, au moment où chaque unité entre en production. Ce qui ne peut pas être payé à son tour est abandonné sans frais.
 {.is-info}
 
 > **Paramètre d'univers** : la taille des files peut être différente selon l'univers.
@@ -22,10 +22,10 @@ updated: "2026-10-15T18:54:07.214Z"
 
 ## Règles
 
-1. Quatre files par planète : **bâtiments**, **recherche**, **vaisseaux**, **défenses**. Chacune accepte **2 ordres**, celui en cours compris, ou **5 en Premium**.
-2. **Recherche** : les études passent **une à la fois pour tout votre empire**. Chaque planète garde sa propre file, mais une étude placée sur une colonie attend que celle en cours sur une autre planète soit terminée, dans l'ordre où vous les avez placées. Le talent [Second laboratoire](/fr/dynasty/common-tree) permet d'en mener deux.
+1. Trois files par planète : **bâtiments**, **vaisseaux**, **défenses**. Chacune accepte **2 ordres**, celui en cours compris, ou **5 en Premium**.
+2. **Recherche** : **une seule file pour toutes vos planètes** de l'univers, de la même taille (2 ordres, 5 en Premium), celui en cours compris, quelle que soit la planète d'où chaque étude a été lancée. Les études passent **une à la fois**, dans l'ordre où vous les avez placées. Le talent [Second centre d'innovation](/fr/dynasty/common-tree) permet d'en mener deux ; l'étude qui tourne dans ce second centre ne prend pas de place dans la file.
 3. Un **bâtiment** ou une **recherche** est **payé au lancement**, pas à la mise en file. Si, au moment de démarrer, la planète n'a pas les ressources, l'ordre est **abandonné sans frais**. Les prérequis, eux, sont vérifiés dès la mise en file, aux niveaux qu'auront vos bâtiments et recherches une fois les ordres précédents terminés.
-4. Une commande de **vaisseaux** ou de **défenses** n'est acceptée que si la planète peut la payer en entier au moment où vous la passez. Les unités sont ensuite payées **une par une**, au moment où chacune entre en production ; si la planète ne peut plus payer l'unité suivante, la commande s'arrête là et les unités déjà construites sont gardées.
+4. Une commande de **vaisseaux** ou de **défenses** n'a pas besoin d'être couverte par votre stock. Si le Dock orbital est libre, seule la **première unité** doit pouvoir être payée tout de suite ; si la commande attend derrière une autre, rien n'est vérifié avant son tour, pour laisser le temps à vos mines ou à un transport d'apporter les ressources. Les unités sont payées **une par une**, au moment où chacune entre en production ; si la planète ne peut pas payer l'unité suivante, la commande s'arrête là et les unités déjà construites sont gardées.
 5. Commander le même vaisseau ou la même défense que la dernière commande en attente l'ajoute à cette commande, sans prendre de place dans la file.
 6. Les ordres en attente affichent une **durée estimée**, recalculée au lancement.
 7. Une amélioration ne peut pas attendre derrière une démolition du même bâtiment, ni une démolition derrière son amélioration.
@@ -49,7 +49,8 @@ Vous annulez un bâtiment qui coûtait 20 000 métal et 10 000 cristal, alors qu
 
 - **Une annulation n'est jamais gratuite** : même juste après le lancement, vous perdez au moins 20 %.
 - **Gardez les ressources pour l'ordre suivant** : un bâtiment ou une recherche qui ne peut pas être payé à son tour est abandonné, une commande d'unités s'arrête.
-- **Une recherche à la fois pour tout l'empire** : une colonie ne fait pas avancer une deuxième étude en parallèle.
+- **Une seule file de recherche pour toutes vos planètes** : deux études placées depuis deux planètes différentes occupent les 2 places d'un compte gratuit.
+- **Une commande d'unités peut s'arrêter en route** : elle est acceptée sans le stock, mais chaque unité doit être payée à son tour.
 - **Le Premium allonge les quatre files** : bâtiments, recherche, vaisseaux et défenses passent tous à 5 ordres.
 
 ## Pages liées

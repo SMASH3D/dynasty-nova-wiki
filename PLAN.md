@@ -89,7 +89,8 @@ Chaque page porte un identifiant de page (P-xx). Abréviations : *[B]* = ton bri
 | P-26 | `economy/build-queue` | Files de construction | 2 ordres (5 en Premium), annulation, remboursement. | [J] | `economy-05`, `economy-06` |
 | P-27 | `economy/demolition` | Démolir un bâtiment | Retour au niveau précédent, case libérée. | [J] | `economy-07` |
 | P-28 | `economy/repair-station` | Station de réparation | Part récupérée par niveau. | [J] complet | `economy-08` |
-| P-29 | `economy/terraformer-and-logistics` | Modulateur planétaire et Centre logistique | Effets. | [J] coûts | `economy-09`, `economy-10` |
+| P-29 | `economy/terraformer-and-logistics` | Modulateur planétaire et Centre logistique | Effets, places de garnison du Centre logistique (audit du 5 décembre 2026). | [J] coûts | `economy-09`, `economy-10`, `economy-13` |
+| P-118 | `economy/updraft` | Courant porteur | Bonus de rattrapage (Backend#759) : référence médiane des joueurs installés, formule, taux du jour, production, construction, recherche. Rédigée d'après le code le 5 décembre 2026, non publiée. | code | `economy-12` |
 
 ### `research`, recherche
 | ID | Chemin | Page | Contenu | Sources | Manque |
@@ -288,12 +289,12 @@ En bref · encart « paramètre d'univers » si besoin · Règles · Exemple chi
 ### Économie
 - `economy-01` ✅ Taux de fonctionnement par pas de 10 %.
 - `economy-02` ✅ Le Collecteur solaire produit selon la position (température).
-- `economy-03` ✅ Niveaux maximum définitifs : aller plus haut ne débloquerait rien.
+- `economy-03` ⚠️ (code, 5 décembre 2026) Réponse caduque : depuis Backend#749 (8 novembre 2026, migration Version20270419090000), aucun bâtiment ni recherche n'a de niveau maximal, sauf la Base planétaire (1) et Diplomatie Stellaire (8). P-24, P-24b, P-23, P-28, P-29 et P-25 corrigées ; annexe P-24b prolongée jusqu'au premier niveau dont le coût dépasse 100 milliards (50 au plus). (Ancienne réponse : niveaux maximum définitifs, aller plus haut ne débloquerait rien.)
 - `economy-04` ✅ Hydrogène : 10 × N × 1,1^N × (1,44 − 0,004 × Tmax).
 - `economy-05` ✅ 80 % × (temps restant / durée totale) pour bâtiments et recherches ; 80 % des unités non livrées pour vaisseaux et défenses ; rien pour une commande encore en file.
 - `economy-06` ✅ Les ordres en file sont payés au lancement.
 - `economy-07` ✅ La démolition retire les points, ne coûte et ne rend rien, dure la moitié du temps de construction.
-- `economy-08` ✅ Règles complètes (part, délai 30 min à 12 h, vaisseaux hors stock pendant la réparation). ✅ Le wiki s'arrête au niveau 10.
+- `economy-08` ✅ Règles complètes (part, délai 30 min à 12 h, vaisseaux hors stock pendant la réparation). ✅ Le wiki s'arrête au niveau 10. ⚠️ (code, 5 décembre 2026) Niveau maximal levé (#749) : coefficient connu jusqu'au niveau 20 (57 % dès le 18, inchangé au-delà) ; P-28 donne les 20 niveaux. Corrigé aussi : les vaisseaux en réparation restent comptés dans les points ; l'Assembleur moléculaire double la vitesse de réparation (#633) ; abandon possible et blocage du mode vacances (#907, main seulement).
 - `economy-09` ✅ Le Modulateur planétaire ajoute des cases. Il ne consomme pas d'énergie en fonctionnement. ✅ 5 cases par niveau, +1 aux niveaux pairs (table complète). ✅ 1 000 énergie requise au niveau 1 : seuil de production, non consommé.
 - `economy-10` ✅ Le Centre logistique agrandit les entrepôts de 10 % par niveau et n'est plus un prérequis de Diplomatie Stellaire. P-29 rédigée.
 
@@ -379,6 +380,8 @@ Règle : aucune de ces formules ne va dans le wiki avant confirmation. Les pages
 - `misc-05` ✅ L'attaque aboutit ; seuls les nouveaux départs sont bloqués. (Question : Une flotte d'attaque qui arrive pendant une maintenance : combat différé, annulé, ou retour automatique ?)
 
 - `economy-11` ✅ (code, 15 octobre 2026) Oui, il s'applique aux 10 000 de la Base planetaire, et il s'**additionne** aux autres bonus (Entrepôts fédérés, talents) : DONNEES §4, « Relevé dans le code ». Page `economy/storage` FR et EN complétée. (Question : Le bonus du Centre logistique (+10 % par niveau) s'applique-t-il aussi aux 10 000 de la Base planetaire ? Se cumule-t-il avec le talent Entrepôts fédérés (addition ou multiplication) ?)
+- `economy-12` ⏳ (5 décembre 2026) Le Courant porteur (`updraft`, Backend#759) est-il activé sur Redline, et avec quel bonus maximal (défaut 100 %) ? P-118 affiche « non relevé » en attendant.
+- `economy-13` ⏳ (5 décembre 2026) Le drapeau `grouped-operations` (garnisons et opérations groupées) est-il bien ouvert sur Redline ? La migration de Backend#785 l'a ouvert sur tous les univers existants le 9 novembre 2026 ; P-29 l'écrit « ouvertes » sur cette base.
 
 - `universe-12` ✅ (code, 15 octobre 2026) Oui, mais **sans arrondi** : la position est lue sur 15 (1 + (p − 1) × 14 / (n − 1)) et le bonus interpolé entre les deux positions voisines ; taille, types et température utilisent, eux, la position arrondie. Pas réglable par univers. Planète mère exclue (sauf part accordée par un talent de dynastie). (Question : Le bonus de position suit-il aussi la mise à l'échelle sur 15 positions dans les univers de 9 à 20 positions ? Est-il réglable par univers ?)
 - `universe-13` ⏳ Valeurs Redline non relevées : expéditions (ouvertes ?) et événements cosmiques (météorites, pluies de comètes, impacts géants ; fermés par défaut). P-11 indique « ouvertes » pour les expéditions d'après la note de version.
@@ -510,6 +513,8 @@ Traduction des noms français, à utiliser dans les pages EN (et ES tant que le 
 **Rubrique `dynasty` (6 octobre 2026)** : 15 pages FR et 15 pages EN rédigées en local (P-100 à P-114), **non créées sur le wiki** (pas de clé d'API sur ce poste) et non publiées tant que la fonctionnalité n'est pas en jeu (`dynasty-01`). À la sortie : `create`, application de `edits/2026-10-06-dynasty-release.json` (déplacements, didacticiel, reconstruction des défenses, accueil), ligne d'historique FR et EN, publication.
 
 **Expérience et niveau (24 octobre 2026)** : P-116 rédigée en FR et EN, non publiée, à créer (`create`) après fusion. À sa publication : lien depuis l'index `dynasty` (FR et EN), et la question de la FAQ peut pointer vers elle plutôt que vers Talents et Classes. La FAQ (P-08) reçoit dès maintenant une rubrique « Niveau et talents ».
+
+**Audit Économie (5 décembre 2026)** : P-20 à P-29 et P-106 revues contre le backend `origin/main` b7bdc0cd7 ; P-23, P-24, P-24b, P-25, P-26, P-28, P-29, P-106, P-21 et P-22 modifiées (FR et EN), toujours publiées, à pousser après fusion ; P-118 `economy/updraft` créée non publiée. P-26 (second centre d'innovation) et P-28 (abandon des vaisseaux, mode vacances) décrivent Backend#914 et #907, en `main` seulement : à pousser à la sortie de la version suivante.
 
 **Bloquées** :
 | Page | Bloquée par |

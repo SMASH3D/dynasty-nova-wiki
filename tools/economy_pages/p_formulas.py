@@ -27,20 +27,21 @@ def body(lang):
 $$C_N = \\left\\lfloor C_1 \\times f^{{N-1}} \\right\\rfloor$$
    - $C_1$ : coût du niveau 1 ; $f$ : facteur du bâtiment ou de la recherche (voir [Liste des bâtiments](/fr/economy/buildings)).
    - L'énergie requise suit la même formule ; seule la Station de réparation a un facteur d'énergie différent (2,5 au lieu de 5).
+   - Il n'y a pas de niveau maximal, sauf pour la Base planétaire (1 niveau) et la recherche Diplomatie Stellaire (niveau 8) : seul ce coût croissant limite la montée.
 2. Un vaisseau ou une défense coûte toujours le même prix à l'unité.
 3. **Points** : $P = (M + C + H) / 1\\,000$, où $M$, $C$ et $H$ sont le métal, le cristal et l'hydrogène dépensés. L'énergie requise ne compte pas.
 
 ### Durées
 4. **Bâtiment**, en heures :
 $$t = \\frac{{M + C + H}}{{2\\,500 \\times (1 + F) \\times 2^{{A}}}} \\div v_c \\div \\left(1 + \\frac{{b}}{{100}}\\right)$$
-   - $M + C + H$ : coût du niveau ; $F$ : niveau de la Fabrique d'automates ; $A$ : niveau de l'Assembleur moléculaire ; $v_c$ : vitesse de construction de l'univers ; $b$ : bonus de vitesse en %, additionnés (talent d'alliance Bâtisseurs associés, talents de dynastie).
+   - $M + C + H$ : coût du niveau ; $F$ : niveau de la Fabrique d'automates ; $A$ : niveau de l'Assembleur moléculaire ; $v_c$ : vitesse de construction de l'univers ; $b$ : bonus de vitesse en %, additionnés (talent d'alliance Bâtisseurs associés, talents de dynastie, équipement de l'Arsenal, Courant porteur quand l'univers l'active).
    - Le résultat est arrondi à la seconde. Une démolition dure la moitié de la construction du niveau retiré, sans les bonus de vitesse.
 5. **Vaisseau ou défense**, en secondes par unité, jamais moins d'une seconde :
 $$t = \\frac{{T}}{{(1 + D) \\times 2^{{A}}}} \\div v_{{ch}}$$
    - $T$ : durée de base de l'unité (par exemple 5 400 s pour une Navette de fret, 2 880 s pour un Collecteur solaire) ; $D$ : niveau du Dock orbital ; $A$ : niveau de l'Assembleur moléculaire ; $v_{{ch}}$ : vitesse de chantier de l'univers. Les bonus de vitesse du chantier (talents) divisent ensuite la durée comme pour les bâtiments.
 6. **Recherche**, en heures :
 $$t = \\frac{{M + C}}{{1\\,000 \\times (1 + L)}} \\div v_r$$
-   - $M + C$ : métal et cristal du niveau, sans l'hydrogène ; $L$ : niveau effectif du Centre d'innovation, réseau de laboratoires compris (voir [Recherche](/fr/research)) ; $v_r$ : vitesse de recherche de l'univers. Les bonus de vitesse (Centres d'innovation en réseau, talents) divisent la durée comme pour les bâtiments.
+   - $M + C$ : métal et cristal du niveau, sans l'hydrogène ; $L$ : niveau effectif du Centre d'innovation, réseau de laboratoires compris (voir [Recherche](/fr/research)) ; $v_r$ : vitesse de recherche de l'univers. Les bonus de vitesse (Centres d'innovation en réseau, talents, équipement de l'Arsenal, Courant porteur) divisent la durée comme pour les bâtiments.
 
 ### Production et énergie (par heure, au niveau $N$)
 7. Excavateur minéral : $30 \\times N \\times 1{{,}}1^N$ métal ; Extracteur cristallin : $20 \\times N \\times 1{{,}}1^N$ cristal ; Condensateur d'hydrogène : $10 \\times N \\times 1{{,}}1^N \\times k_H$ hydrogène, avec $k_H = 1{{,}}44 - 0{{,}}004 \\times T_{{max}}$ (jamais négatif). Le tout multiplié par la vitesse d'économie.
@@ -48,11 +49,11 @@ $$t = \\frac{{M + C}}{{1\\,000 \\times (1 + L)}} \\div v_r$$
 9. Capteurs photovoltaïques : $20 \\times N \\times 1{{,}}1^N \\times (1 + T / 100)$, avec $T$ la température actuelle, comptée 0 si elle est négative.
 10. Réacteur thermonucléaire : $30 \\times N \\times (1{{,}}05 + 0{{,}}01 \\times S)^N$ énergie, $S$ étant le niveau de Science Énergétique ; il consomme $10 \\times N \\times 1{{,}}1^N$ hydrogène, multiplié par la vitesse d'économie.
 11. Collecteur solaire : $\\lfloor T_{{max}} / 4 + 20 \\rfloor$ énergie par unité, jamais négatif.
-12. Bonus de production : Maîtrise du Plasma (+1 % de métal, +0,66 % de cristal, +0,33 % d'hydrogène par niveau), Extraction coordonnée (+5 % par niveau), bonus de position des colonies, dynastie et talents. Chacun se calcule sur la production brute des mines, s'arrondit à l'inférieur, et ils s'additionnent.
-13. Déficit d'énergie : la production des mines, bonus compris, est multipliée par $\\min(1, \\text{{production}} / \\text{{consommation}})$. Puis s'ajoutent 20 métal et 10 cristal de la Base planetaire, multipliés par la vitesse d'économie.
+12. Bonus de production : Maîtrise du Plasma (+1 % de métal, +0,66 % de cristal, +0,33 % d'hydrogène par niveau), Extraction coordonnée (+5 % par niveau), bonus de position des colonies, dynastie et talents, équipement de l'Arsenal, Courant porteur. Chacun se calcule sur la production brute des mines, s'arrondit à l'inférieur, et ils s'additionnent.
+13. Déficit d'énergie : la production des mines, bonus compris, est multipliée par $\\min(1, \\text{{production}} / \\text{{consommation}})$. Puis s'ajoutent 20 métal et 10 cristal de la Base planétaire, multipliés par la vitesse d'économie.
 
 ### Stockage
-14. Capacité d'un entrepôt au niveau $N$ : $5\\,000 \\times \\lfloor 2{{,}}5 \\times e^{{20N/33}} \\rfloor$. Base planetaire : 10 000 par ressource. Bonus (Centre logistique +10 % par niveau, Entrepôts fédérés +10 % par niveau, talents) additionnés et appliqués à toute la capacité.
+14. Capacité d'un entrepôt au niveau $N$ : $5\\,000 \\times \\lfloor 2{{,}}5 \\times e^{{20N/33}} \\rfloor$. Base planétaire : 10 000 par ressource. Bonus (Centre logistique +10 % par niveau, Entrepôts fédérés +10 % par niveau, talents) additionnés et appliqués à toute la capacité.
 
 $T_{{max}}$ : température maximale de la planète, en °C.
 
@@ -71,7 +72,7 @@ Une Navette de fret construite ensuite au Dock orbital 7 avec l'Assembleur 1 : 5
 
 | Vitesse | Effet |
 |---|---|
-| Économie | Multiplie la production des mines, de la Base planetaire et la consommation d'hydrogène du Réacteur ; ne change ni l'énergie ni la consommation d'énergie |
+| Économie | Multiplie la production des mines, de la Base planétaire et la consommation d'hydrogène du Réacteur ; ne change ni l'énergie ni la consommation d'énergie |
 | Construction | Divise la durée des bâtiments et des démolitions |
 | Recherche | Divise la durée des recherches |
 | Chantier | Divise la durée des vaisseaux et des défenses, accélère la Station de réparation |
@@ -107,20 +108,21 @@ Une Navette de fret construite ensuite au Dock orbital 7 avec l'Assembleur 1 : 5
 $$C_N = \\left\\lfloor C_1 \\times f^{{N-1}} \\right\\rfloor$$
    - $C_1$: level 1 cost; $f$: the building's or research's factor (see [Buildings list](/en/economy/buildings)).
    - Required energy follows the same formula; only the Repair Station has a different energy factor (2.5 instead of 5).
+   - There is no maximum level, except for the Planetary Base (1 level) and the Stellar Diplomacy research (level 8): only this growing cost limits how high you go.
 2. A ship or a defense always costs the same per unit.
 3. **Points**: $P = (M + C + H) / 1{{,}}000$, where $M$, $C$ and $H$ are the metal, crystal and hydrogen spent. Required energy does not count.
 
 ### Times
 4. **Building**, in hours:
 $$t = \\frac{{M + C + H}}{{2{{,}}500 \\times (1 + F) \\times 2^{{A}}}} \\div v_c \\div \\left(1 + \\frac{{b}}{{100}}\\right)$$
-   - $M + C + H$: the level's cost; $F$: Automaton Factory level; $A$: Molecular Assembler level; $v_c$: the universe's construction speed; $b$: speed bonuses in %, added up (Associated builders alliance talent, dynasty talents).
+   - $M + C + H$: the level's cost; $F$: Automaton Factory level; $A$: Molecular Assembler level; $v_c$: the universe's construction speed; $b$: speed bonuses in %, added up (Associated builders alliance talent, dynasty talents, Arsenal gear, Updraft when the universe turns it on).
    - The result is rounded to the second. A demolition takes half the construction time of the level removed, without speed bonuses.
 5. **Ship or defense**, in seconds per unit, never under one second:
 $$t = \\frac{{T}}{{(1 + D) \\times 2^{{A}}}} \\div v_{{sh}}$$
    - $T$: the unit's base time (for instance 5,400 s for a Cargo Shuttle, 2,880 s for a Solar Collector); $D$: Orbital Dock level; $A$: Molecular Assembler level; $v_{{sh}}$: the universe's shipyard speed. Shipyard speed bonuses (talents) then divide the time as for buildings.
 6. **Research**, in hours:
 $$t = \\frac{{M + C}}{{1{{,}}000 \\times (1 + L)}} \\div v_r$$
-   - $M + C$: the level's metal and crystal, without hydrogen; $L$: effective Innovation Center level, laboratory network included (see [Research](/en/research)); $v_r$: the universe's research speed. Speed bonuses (Networked innovation centers, talents) divide the time as for buildings.
+   - $M + C$: the level's metal and crystal, without hydrogen; $L$: effective Innovation Center level, laboratory network included (see [Research](/en/research)); $v_r$: the universe's research speed. Speed bonuses (Networked innovation centers, talents, Arsenal gear, Updraft) divide the time as for buildings.
 
 ### Production and energy (per hour, at level $N$)
 7. Mineral Excavator: $30 \\times N \\times 1.1^N$ metal; Crystal Extractor: $20 \\times N \\times 1.1^N$ crystal; Hydrogen Condenser: $10 \\times N \\times 1.1^N \\times k_H$ hydrogen, with $k_H = 1.44 - 0.004 \\times T_{{max}}$ (never negative). All multiplied by the economy speed.
@@ -128,7 +130,7 @@ $$t = \\frac{{M + C}}{{1{{,}}000 \\times (1 + L)}} \\div v_r$$
 9. Photovoltaic Sensors: $20 \\times N \\times 1.1^N \\times (1 + T / 100)$, with $T$ the current temperature, counted as 0 when negative.
 10. Thermonuclear Reactor: $30 \\times N \\times (1.05 + 0.01 \\times S)^N$ energy, $S$ being the Energy Science level; it burns $10 \\times N \\times 1.1^N$ hydrogen, multiplied by the economy speed.
 11. Solar Collector: $\\lfloor T_{{max}} / 4 + 20 \\rfloor$ energy per unit, never negative.
-12. Production bonuses: Plasma Technology (+1% metal, +0.66% crystal, +0.33% hydrogen per level), Coordinated extraction (+5% per level), the colonies' position bonus, dynasty and talents. Each is computed on the mines' gross output and rounded down, and they add up.
+12. Production bonuses: Plasma Technology (+1% metal, +0.66% crystal, +0.33% hydrogen per level), Coordinated extraction (+5% per level), the colonies' position bonus, dynasty and talents, Arsenal gear, Updraft. Each is computed on the mines' gross output and rounded down, and they add up.
 13. Energy deficit: the mines' output, bonuses included, is multiplied by $\\min(1, \\text{{production}} / \\text{{consumption}})$. Then come the Planetary Base's 20 metal and 10 crystal, multiplied by the economy speed.
 
 ### Storage

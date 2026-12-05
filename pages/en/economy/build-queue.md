@@ -13,7 +13,7 @@ updated: "2026-10-15T18:52:43.411Z"
 
 # Build queues
 
-> **In short**: each planet has four queues: buildings, research, ships and defenses. Each queue takes 2 orders (5 with Premium), the running one included. Research only moves one study at a time across your whole empire. A building or a research is paid only when it starts; if it cannot be paid then, it is dropped at no cost.
+> **In short**: each planet has three queues, buildings, ships and defenses, and research has a single queue for your whole dynasty in the universe. Each queue takes 2 orders (5 with Premium), the running one included. A building or a research is paid only when it starts; a ship or defense, as each unit goes into production. Whatever cannot be paid on its turn is dropped at no cost.
 {.is-info}
 
 > **Universe setting**: queue size may differ from one universe to another.
@@ -22,10 +22,10 @@ updated: "2026-10-15T18:52:43.411Z"
 
 ## Rules
 
-1. Four queues per planet: **buildings**, **research**, **ships**, **defenses**. Each takes **2 orders**, the running one included, or **5 with Premium**.
-2. **Research**: studies run **one at a time across your whole empire**. Each planet keeps its own queue, but a study placed on a colony waits until the one running on another planet is finished, in the order you placed them. The [Second Laboratory](/en/dynasty/common-tree) talent lets you run two.
+1. Three queues per planet: **buildings**, **ships**, **defenses**. Each takes **2 orders**, the running one included, or **5 with Premium**.
+2. **Research**: **a single queue for all your planets** in the universe, of the same size (2 orders, 5 with Premium), the running one included, whichever planet each study was started from. Studies run **one at a time**, in the order you placed them. The [Second Innovation Center](/en/dynasty/common-tree) talent lets you run two; the study running in that second center takes no queue slot.
 3. A **building** or a **research** is **paid when it starts**, not when queued. If the planet cannot afford it when it is due to start, the order is **dropped at no cost**. Requirements, though, are checked when you queue, at the levels your buildings and research will have once the orders ahead are done.
-4. A **ship** or **defense** order is only accepted if the planet can pay for all of it when you place it. Units are then paid **one at a time**, as each one goes into production; if the planet can no longer pay for the next unit, the order stops there and the units already built are kept.
+4. A **ship** or **defense** order does not need to be covered by your stock. If the Orbital Dock is idle, only the **first unit** must be payable right away; if the order waits behind another, nothing is checked before its turn, leaving your mines or a transport time to bring the resources. Units are paid **one at a time**, as each one goes into production; if the planet cannot pay for the next unit, the order stops there and the units already built are kept.
 5. Ordering the same ship or defense as the last waiting order adds to that order, without taking a queue slot.
 6. Waiting orders show an **estimated duration**, recalculated when they start.
 7. An upgrade cannot wait behind a demolition of the same building, nor a demolition behind its upgrade.
@@ -49,7 +49,8 @@ You cancel a building that cost 20,000 metal and 10,000 crystal, with 25% of its
 
 - **Cancelling is never free**: even right after the start, you lose at least 20%.
 - **Keep resources for the next order**: a building or research that cannot be paid on its turn is dropped, a unit order stops.
-- **One research at a time for the whole empire**: a colony does not run a second study alongside.
+- **One research queue for all your planets**: two studies placed from two different planets fill the 2 slots of a free account.
+- **A unit order can stop halfway**: it is accepted without the stock, but each unit must be paid on its turn.
 - **Premium lengthens all four queues**: buildings, research, ships and defenses all go to 5 orders.
 
 ## Related pages

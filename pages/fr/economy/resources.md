@@ -35,7 +35,9 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
    - **Maîtrise du Plasma** : +1 % de métal, +0,66 % de cristal et +0,33 % d'hydrogène par niveau ;
    - talent d'alliance **Extraction coordonnée** : +5 % des trois ressources par niveau ;
    - **bonus de position**, sur les colonies seulement : jusqu'à +40 % de cristal en positions 1 à 3, jusqu'à +35 % de métal en positions 6 à 10 (voir [Planètes](/fr/universe/planets)) ;
-   - les traits de dynastie et les talents (voir [Dynastie et talents](/fr/dynasty)).
+   - les traits de dynastie et les talents (voir [Dynastie et talents](/fr/dynasty)) ;
+   - l'équipement de l'Arsenal, là où les combats de boss sont ouverts, ligne « Arsenal » du détail de production ;
+   - le **Courant porteur**, bonus de rattrapage des joueurs en retard, quand l'univers l'active.
 8. Si l'énergie manque, la production des mines, bonus compris, baisse dans la proportion du déficit. Le revenu de la Base planétaire n'est pas touché.
 9. **Taux de fonctionnement** : chaque mine se règle par pas de 10 %, de 0 à 100 %. Sa production et sa consommation d'énergie baissent dans la même proportion.
 10. La production s'arrête quand le stock d'une ressource atteint sa capacité, pendant le [mode vacances](/fr/players/vacation-mode), sur une planète abandonnée, et quand un univers privé est gelé ou terminé.

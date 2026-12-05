@@ -35,7 +35,9 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
    - **Plasma Technology**: +1% metal, +0.66% crystal and +0.33% hydrogen per level;
    - **Coordinated extraction** alliance talent: +5% of all three resources per level;
    - **position bonus**, on colonies only: up to +40% crystal at positions 1 to 3, up to +35% metal at positions 6 to 10 (see [Planets](/en/universe/planets));
-   - dynasty traits and talents (see [Dynasty and talents](/en/dynasty)).
+   - dynasty traits and talents (see [Dynasty and talents](/en/dynasty));
+   - Arsenal gear, where boss fights are open, the "Arsenal" line of the production breakdown;
+   - the **Updraft**, a catch-up bonus for players lagging behind, when the universe turns it on.
 8. When energy runs short, the mines' output, bonuses included, drops in proportion to the deficit. The Planetary Base's income is not affected.
 9. **Operating rate**: each mine is set in steps of 10%, from 0 to 100%. Its output and its energy use drop in the same proportion.
 10. Production stops when a resource's stock reaches its capacity, during [vacation mode](/en/players/vacation-mode), on an abandoned planet, and while a private universe is frozen or finished.
