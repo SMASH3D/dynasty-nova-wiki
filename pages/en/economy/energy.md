@@ -26,7 +26,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 3. **Solar Collector**: a ship that stays in orbit and produces, each, maximum temperature / 4 + 20 energy, rounded down and never negative. It can be destroyed in combat.
 4. **Consumption**: the Mineral Excavator, the Crystal Extractor and the Hydrogen Condenser each use 10 × N × 1.1^N energy. The economy speed does not change consumption.
 5. **Deficit**: when consumption exceeds production, the three mines' output, bonuses included, is multiplied by production / consumption. The production breakdown shows an "Energy deficit" line. The Planetary Base's income is not affected.
-6. **Operating rate**: each mine is set in steps of 10%; output and consumption drop together. The Reactor always runs at full power, unless a talent allows otherwise.
+6. **Operating rate**: each mine is set in steps of 10%; output and consumption drop together. The Reactor always runs at full power, unless a talent allows otherwise. Some talents and Arsenal gear raise the output of power plants and Solar Collectors.
 7. Energy is **never stored**: it is computed at every moment.
 8. Some buildings and research need a **required energy** to be started (Repair Station, Planetary Modulator, Graviton Technology): it is a production threshold, not a cost.
 
