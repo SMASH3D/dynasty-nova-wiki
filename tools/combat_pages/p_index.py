@@ -30,6 +30,7 @@ graph TB
 - [Reconstruction des défenses](/fr/combat/defense-rebuild) : le tirage à {P(REPAIR)} par défense détruite.
 - [Simulateur de combat](/fr/combat/simulator) : préparer une attaque.
 - [Destruction de lune](/fr/combat/moon-destruction) : les Colossus stellaires et les deux tirages.
+- [Garnisons et opérations groupées](/fr/combat/garrisons-and-operations) : défendre un allié, attaquer à plusieurs, partager le butin.
 '''
     return f'''# Combat
 
@@ -57,6 +58,7 @@ graph TB
 - [Defense rebuild](/en/combat/defense-rebuild): the {P(REPAIR)} roll per destroyed defense.
 - [Battle simulator](/en/combat/simulator): preparing an attack.
 - [Moon destruction](/en/combat/moon-destruction): Stellar Colossi and the two rolls.
+- [Garrisons and grouped operations](/en/combat/garrisons-and-operations): defend an ally, attack together, share the loot.
 '''
 
 def run():

@@ -37,3 +37,4 @@ graph TB
 - [Reconstruction des défenses](/fr/combat/defense-rebuild) : le tirage à 70 % par défense détruite.
 - [Simulateur de combat](/fr/combat/simulator) : préparer une attaque.
 - [Destruction de lune](/fr/combat/moon-destruction) : les Colossus stellaires et les deux tirages.
+- [Garnisons et opérations groupées](/fr/combat/garrisons-and-operations) : défendre un allié, attaquer à plusieurs, partager le butin.

@@ -37,3 +37,4 @@ graph TB
 - [Defense rebuild](/en/combat/defense-rebuild): the 70% roll per destroyed defense.
 - [Battle simulator](/en/combat/simulator): preparing an attack.
 - [Moon destruction](/en/combat/moon-destruction): Stellar Colossi and the two rolls.
+- [Garrisons and grouped operations](/en/combat/garrisons-and-operations): defend an ally, attack together, share the loot.
