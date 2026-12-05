@@ -1648,7 +1648,7 @@ Backend `origin/main` b7bdc0cd7 (production `origin/production` 2.62.0), front `
 - Phalange : portée ramenée à la taille de la galaxie, Backend #889 (round((niveau² − 1) × systèmes / 499), au moins 1) ; plancher des bas niveaux Backend #913 (**`main` seulement**). Formule laissée à la page Phalange (rubrique Espionnage).
 - Banque stellaire (P-106) : contredit l'ancienne ligne « pas d'échange de ressources ».
 
-### Premium, Points stellaires, boutique (P-93, P-118)
+### Premium, Points stellaires, boutique (P-93, P-160)
 - Premium : `PremiumPlan` (4,99 €, 13,99 €, 25,99 €), `PremiumStellarPointsPlan::ONE_MONTH_PRICE = 350`, sans reconduction (`pages/premium.json` `stellarPoints`) ; lot mensuel `PremiumMonthlyReward` (2 avatars, 1 skin, `STELLAR_POINTS = 30`) ; renouvellement en sursis 3 h (`PremiumSubscription::RENEWAL_GRACE_HOURS`) ; files `ConstructionQueueCapacity` 2 / 5 et favoris `BookmarkCapacity` 10 / 200 (réglages d'univers) ; Premium attaché au compte (`premium.json` `faq.universes`).
 - Avantages Premium non écrits dans P-93 (`patch-05`) : `FleetGroupQuota` 1 / 12 (#826), `ExpeditionSlots::PREMIUM_BONUS = 1`, builds (`TalentBuildsPremiumRequiredException`), onglet Technologies (#821), couronne (`premium.json` `compare.crown`), exports XLSX (`DataExportPremiumRequiredException`, #910, **`main` seulement**).
 - Packs de Points stellaires : table `product`, migrations `2026/07/Version20260719170000` puis `2026/09/Version20260905090000` (DYN-301 : 100 pour 1,99 €) et `2026/09/Version20260906090000` (DYN-302 : 275 pour 4,99 €, 600 pour 9,99 €) ; textes `components/shop.json` `packs.stellar` (Pack Découverte, Expansion, Conquête). Ancienne valeur du wiki (25, 200, 500) : `misc-07`.

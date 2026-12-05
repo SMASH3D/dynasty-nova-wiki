@@ -178,7 +178,7 @@ Nouvelle page (16 octobre 2026, non publiée jusqu'à la mise en production de l
 | P-93 | `misc/premium` | Premium, boutique, Points stellaires | PvP = cosmétique seulement. | [J] | `misc-02` |
 | P-94 | `misc/empire-and-bookmarks` | Vue Empire et favoris | Favoris avec note, page Favoris, envoi de flotte vers un favori. | [J] + note de version | |
 | P-95 | `misc/referral` | Parrainage | | [J] | `misc-03` |
-| P-118 | `misc/shop-and-cosmetics` | Boutique et cosmétiques | Ce qui se vend, où se porte chaque cosmétique (par univers, par compte), vitrines et Collection, Atelier, codes cadeaux et codes promo. Rédigée d'après le code le 5 décembre 2026, non publiée, sans lien depuis les index. | code | `misc-08` |
+| P-160 | `misc/shop-and-cosmetics` | Boutique et cosmétiques | Ce qui se vend, où se porte chaque cosmétique (par univers, par compte), vitrines et Collection, Atelier, codes cadeaux et codes promo. Rédigée d'après le code le 5 décembre 2026, non publiée, sans lien depuis les index. | code | `misc-08` |
 | P-97 | `misc/changelog` | Historique du wiki | | | |
 
 ### `dynasty`, dynastie et talents (ajoutée le 6 octobre 2026, non publiée jusqu'à la sortie)
@@ -561,4 +561,4 @@ Traduction des noms français, à utiliser dans les pages EN (et ES tant que le 
 4. comparer les empreintes (`tools/body_hash.py` en local, SHA-256 du contenu distant) et reporter `updated` dans le front matter.
 
 **Audit Espionnage et Univers (5 décembre 2026)** : P-11 à P-17 et P-70 à P-73 revues contre le backend main b7bdc0cd7, FR et EN, toutes déjà publiées (P-17 Lunes comprise, publiée le 15 octobre ; rien à débloquer). Seule la portée de la phalange niveaux 2 à 4 dépend d'une PR absente de la prod (#913).
-**Audit Bien démarrer et Divers (5 décembre 2026, backend `origin/main` b7bdc0cd7, front ac2b4b08e)** : P-02, P-03, P-06, P-07, P-05 (glossaire), P-92, P-93, P-94, P-95, P-96 réalignées en FR et EN, toujours publiées (à pousser après fusion). P-118 `misc/shop-and-cosmetics` créée, non publiée. P-00 (accueil) non touchée (PR #26), P-04 toujours bloquée (captures), P-97 laissée au coordinateur. Seul le bouton « Ouvrir les packs » de P-03 dépend d'une PR absente de la production (Backend #909).
+**Audit Bien démarrer et Divers (5 décembre 2026, backend `origin/main` b7bdc0cd7, front ac2b4b08e)** : P-02, P-03, P-06, P-07, P-05 (glossaire), P-92, P-93, P-94, P-95, P-96 réalignées en FR et EN, toujours publiées (à pousser après fusion). P-160 `misc/shop-and-cosmetics` créée, non publiée. P-00 (accueil) non touchée (PR #26), P-04 toujours bloquée (captures), P-97 laissée au coordinateur. Seul le bouton « Ouvrir les packs » de P-03 dépend d'une PR absente de la production (Backend #909).
