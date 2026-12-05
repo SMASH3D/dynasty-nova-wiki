@@ -17,7 +17,7 @@ def body(lang):
     if fr:
         return f'''# Classements et points
 
-> **En bref** : tout ce que vous bâtissez rapporte des points, à raison de **1 point pour {N(POINT_DIVISOR)} ressources** de son coût. Les joueurs sont classés sur quatre tableaux : Points (le total), Économie, Recherche et Militaire. Les alliances ont deux classements à elles : Puissance et Progression.
+> **En bref** : tout ce que vous bâtissez rapporte des points, à raison de **1 point pour {N(POINT_DIVISOR)} ressources** de son coût. Les joueurs sont classés sur quatre tableaux : Points (le total), Économie, Recherche et Militaire, plus Hauts faits quand l'univers les ouvre. Les alliances ont deux classements à elles : Puissance et Progression.
 {{.is-info}}
 
 ## Règles
@@ -29,10 +29,11 @@ def body(lang):
 4. **Recherche** : chaque niveau de technologie, de la même façon.
 5. **Militaire** : **tous les vaisseaux**, y compris les vaisseaux civils (Navette de fret, Cargo stellaire, Pionnier spatial, Récupérateur, Éclaireur, Collecteur solaire), toutes les défenses et tous les missiles, à quai comme en vol.
 6. **Points** (le classement général) = Économie + Recherche + Militaire.
+   Un cinquième tableau, **Hauts faits**, classe les joueurs sur leurs points de hauts faits, qui ne se mélangent pas avec les points ci-dessus. Il n'apparaît que dans les univers qui ont ouvert les hauts faits (fermés par défaut). À égalité, celui qui a obtenu son dernier haut fait le plus tôt passe devant.
 7. Les points sont gagnés à la **fin** d'un niveau de bâtiment ou de recherche, et **à chaque livraison** du chantier pour les vaisseaux et les défenses.
 
 ### Ce qui fait monter ou baisser
-8. **Baissent** : vaisseaux et défenses détruits, missiles tirés, niveau de bâtiment démoli (il retire les points de ce niveau), colonie abandonnée (ses bâtiments, vaisseaux et défenses), lune détruite (ses bâtiments et tout ce qui s'y trouve).
+8. **Baissent** : vaisseaux et défenses détruits, missiles tirés, niveau de bâtiment démoli (il retire les points de ce niveau), colonie abandonnée (ses bâtiments, vaisseaux et défenses), lune détruite (ses bâtiments et tout ce qui s'y trouve), vaisseaux abandonnés pendant leur réparation à la Station de réparation.
 9. **Ne baissent pas** : les vaisseaux remorqués par la Station de réparation et les défenses remises en état après un combat, puisqu'ils ne sont pas perdus. Abandonner une colonie ne retire **aucun point de recherche** : les technologies appartiennent à l'empire.
 10. **Montent aussi** : vaisseaux trouvés en expédition, niveau de bâtiment offert (il compte comme un niveau construit), planète abandonnée recolonisée (vous recevez les points de ce qui y est encore debout).
 
@@ -90,7 +91,7 @@ Points de chaque défense et missile :
 '''
     return f'''# Rankings and points
 
-> **In short**: everything you build earns points, at **1 point per {N(POINT_DIVISOR)} resources** of its cost. Players are ranked on four boards: Points (the total), Economy, Research and Military. Alliances have two rankings of their own: Power and Progression.
+> **In short**: everything you build earns points, at **1 point per {N(POINT_DIVISOR)} resources** of its cost. Players are ranked on four boards: Points (the total), Economy, Research and Military, plus Achievements where the universe opens them. Alliances have two rankings of their own: Power and Progression.
 {{.is-info}}
 
 > Ship names are provisional English translations: the game still shows French names (see the [glossary](/en/getting-started/glossary)).
@@ -105,10 +106,11 @@ Points de chaque défense et missile :
 4. **Research**: every technology level, the same way.
 5. **Military**: **every ship**, civilian ships included (Cargo Shuttle, Stellar Freighter, Space Pioneer, Salvager, Scout, Solar Collector), every defense and every missile, docked or in flight.
 6. **Points** (the general ranking) = Economy + Research + Military.
+   A fifth board, **Achievements**, ranks players on their achievement points, which never mix with the points above. It only shows in universes that have opened achievements (closed by default). On a tie, whoever earned their latest achievement first comes ahead.
 7. Points are earned when a building or research level **finishes**, and **at each delivery** from the shipyard for ships and defenses.
 
 ### What makes them go up or down
-8. **Down**: ships and defenses destroyed, missiles fired, a demolished building level (it removes that level's points), an abandoned colony (its buildings, ships and defenses), a destroyed moon (its buildings and everything on it).
+8. **Down**: ships and defenses destroyed, missiles fired, a demolished building level (it removes that level's points), an abandoned colony (its buildings, ships and defenses), a destroyed moon (its buildings and everything on it), ships given up while under repair at the Repair Station.
 9. **Not down**: ships towed back by the Repair Station and defenses restored after a battle, since they are not lost. Abandoning a colony removes **no research points**: technologies belong to the empire.
 10. **Also up**: ships found on an expedition, a building level granted for free (it counts as a built level), a recolonized abandoned planet (you receive the points of what is still standing on it).
 

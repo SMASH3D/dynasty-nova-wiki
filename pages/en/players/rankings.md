@@ -13,7 +13,7 @@ updated: "2026-10-15T18:53:26.805Z"
 
 # Rankings and points
 
-> **In short**: everything you build earns points, at **1 point per 1,000 resources** of its cost. Players are ranked on four boards: Points (the total), Economy, Research and Military. Alliances have two rankings of their own: Power and Progression.
+> **In short**: everything you build earns points, at **1 point per 1,000 resources** of its cost. Players are ranked on four boards: Points (the total), Economy, Research and Military, plus Achievements where the universe opens them. Alliances have two rankings of their own: Power and Progression.
 {.is-info}
 
 > Ship names are provisional English translations: the game still shows French names (see the [glossary](/en/getting-started/glossary)).
@@ -28,10 +28,11 @@ updated: "2026-10-15T18:53:26.805Z"
 4. **Research**: every technology level, the same way.
 5. **Military**: **every ship**, civilian ships included (Cargo Shuttle, Stellar Freighter, Space Pioneer, Salvager, Scout, Solar Collector), every defense and every missile, docked or in flight.
 6. **Points** (the general ranking) = Economy + Research + Military.
+   A fifth board, **Achievements**, ranks players on their achievement points, which never mix with the points above. It only shows in universes that have opened achievements (closed by default). On a tie, whoever earned their latest achievement first comes ahead.
 7. Points are earned when a building or research level **finishes**, and **at each delivery** from the shipyard for ships and defenses.
 
 ### What makes them go up or down
-8. **Down**: ships and defenses destroyed, missiles fired, a demolished building level (it removes that level's points), an abandoned colony (its buildings, ships and defenses), a destroyed moon (its buildings and everything on it).
+8. **Down**: ships and defenses destroyed, missiles fired, a demolished building level (it removes that level's points), an abandoned colony (its buildings, ships and defenses), a destroyed moon (its buildings and everything on it), ships given up while under repair at the Repair Station.
 9. **Not down**: ships towed back by the Repair Station and defenses restored after a battle, since they are not lost. Abandoning a colony removes **no research points**: technologies belong to the empire.
 10. **Also up**: ships found on an expedition, a building level granted for free (it counts as a built level), a recolonized abandoned planet (you receive the points of what is still standing on it).
 
@@ -87,7 +88,7 @@ Points of each defense and missile:
 | Plasma Ejector | 50,000 | 50,000 | 30,000 | 130 |
 | Defensive Barrier | 10,000 | 10,000 | 0 | 20 |
 | Protective Dome | 50,000 | 50,000 | 0 | 100 |
-| Anti-Ballistic Missiles | 8,000 | 2,000 | 0 | 10 |
+| Interception Missile | 8,000 | 2,000 | 0 | 10 |
 | Long-Range Warheads | 12,500 | 2,500 | 10,000 | 25 |
 
 | Ranking | What counts | What lowers it |

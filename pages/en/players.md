@@ -24,7 +24,7 @@ updated: "2026-10-21T16:00:37.134Z"
 - [Inactivity](/en/players/inactivity): What an absence without vacation mode costs.
 - [Deleting your account](/en/players/account-deletion): the request, cancelling it and what goes away.
 - [Alliances](/en/players/alliances): Founding, joining, ranks and seats.
-- [Pacts, fair play and wars](/en/players/pacts-and-wars): Diplomacy between alliances.
+- [Pacts, fair play and wars](/en/players/pacts-and-wars): Diplomacy between alliances, war goals and treaties.
 - [Alliance missions and station](/en/players/alliance-missions): Treasury, mutual aid, station and missions.
 - [Messages and reports](/en/players/messages-and-reports): Chat, reports kept 7 days, sharing and settings.
 - [Game rules](/en/players/game-rules)

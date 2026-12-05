@@ -23,10 +23,12 @@ updated: "2026-10-15T18:54:47.473Z"
 2. Vous pouvez écrire à un joueur depuis la galaxie, la fiche d'une planète ou sa fiche au classement.
 3. Un message fait **500 caractères au plus**. Les **liens** et les propos interdits sont refusés.
 4. **Anti-flood** : au plus **5 messages par 60 secondes** ; le suivant est refusé (« Vous écrivez trop vite »).
-5. Vous pouvez **répondre** à un message, **mentionner** un joueur avec @pseudo, **réagir** avec l'une des 10 réactions proposées (et voir qui a réagi), et **traduire** un message dans votre langue.
-6. **Bloquer** un joueur : il ne peut plus vous écrire en privé, ses messages sur les canaux sont repliés et ses réactions ne comptent plus pour vous. La liste « Joueurs bloqués » permet de le débloquer.
+5. Vous pouvez **répondre** à un message, **mentionner** un joueur avec @pseudo, **réagir** avec l'une des 10 réactions proposées (et voir qui a réagi), et **traduire** un message dans votre langue. Les mentions non lues sont comptées à part pour le canal général et le canal d'alliance ; elles s'effacent quand vous ouvrez le canal.
+   - **Modifier** : vous seul pouvez modifier vos messages, sur tous les canaux, sans limite de temps. Le nouveau texte suit les mêmes règles qu'un envoi (longueur, liens, propos interdits). Le message porte alors la mention « (modifié) » ; l'ancien texte n'est pas gardé. Un @pseudo ajouté en modifiant ne prévient personne.
+   - **Supprimer** : vous seul pouvez supprimer vos messages. Le message reste dans la conversation sous la mention « Message supprimé » ; on ne peut plus y répondre ni y réagir. C'est définitif.
+6. **Bloquer** un joueur : il ne peut plus vous écrire en privé, ses messages sur les canaux sont repliés et ses réactions ne comptent plus pour vous. La liste « Joueurs bloqués » permet de le débloquer. « Supprimer la conversation » retire une conversation privée de **votre** liste seulement : elle revient au prochain message échangé.
 7. Le canal **Alliance** garde les messages **30 jours**, puis ils disparaissent. Le fondateur et la vice-présidence peuvent y **épingler 3 messages** au plus.
-8. Dans le canal Alliance, vous pouvez partager des cartes : rapport d'espionnage, rapport de combat, coordonnée galactique, contribution à la trésorerie, projet collectif, mission d'alliance. Un **combat exposé**, déjà public, se partage dans tous les canaux.
+8. Dans le canal Alliance, vous pouvez partager des cartes : rapport d'espionnage, rapport de combat, rapport de frappe (missiles), coordonnée galactique, contribution à la trésorerie, projet collectif, mission d'alliance, et, si l'univers les ouvre, opération groupée et appel à l'aide. Vous ne partagez que vos propres rapports. Un **combat exposé**, déjà public, se partage dans tous les canaux.
 9. La modération peut retirer le droit d'écrire dans le chat, pour une durée donnée ou jusqu'à nouvel ordre. Vous continuez de jouer normalement.
 10. Dans les Paramètres, la rubrique **Notifications** règle ce que la cloche et la pastille de la messagerie vous signalent (canal général, canal d'alliance, messages privés, événements d'alliance, etc.).
 
@@ -34,7 +36,7 @@ updated: "2026-10-15T18:54:47.473Z"
 11. Chaque espionnage, combat, frappe de missiles, destruction de lune, transport, recyclage, expédition, stationnement, colonisation, alerte d'intrusion et retour de flotte produit un **rapport** dans la page Rapports, filtrable par type.
 12. Un rapport est gardé **7 jours** après sa création, lu ou non, puis il disparaît.
 13. Vous pouvez supprimer un rapport, une sélection, une catégorie (« Vider la catégorie ») ou tout (« Tout supprimer »). La suppression est **définitive**.
-14. **Partager** un rapport d'espionnage ou de combat qui vous appartient le rend lisible par tous les membres de votre alliance, présents et futurs, depuis le canal d'alliance. Le message ne contient qu'un lien : chacun l'ouvre avec ses propres droits.
+14. **Partager** un rapport d'espionnage, de combat ou de frappe de missiles qui vous appartient (attaquant ou cible) le rend lisible par tous les membres de votre alliance, présents et futurs, depuis le canal d'alliance. Le message ne contient qu'un lien : chacun l'ouvre avec ses propres droits.
 15. Un rapport partagé est gardé **30 jours** à compter du partage, dans votre historique comme dans le canal. Si vous le supprimez ensuite, il quitte votre historique mais reste ouvrable par l'alliance jusqu'à la fin de ces 30 jours, et au moins **7 jours** après la suppression.
 16. Un rapport qu'un allié a partagé appartient à son destinataire : vous ne pouvez ni le supprimer ni le partager à nouveau.
 17. Vous pouvez aussi partager une **position** de la galaxie avec votre alliance (voir [La vue galaxie](/fr/universe/galaxy-view)).
@@ -78,6 +80,8 @@ Réglages de la rubrique Rapports :
 | Retours de flotte | Retour de destruction | au choix | au choix |
 | Retours de flotte | Retour de la banque | au choix | au choix |
 | Retours de flotte | Retour de la trésorerie d'alliance | au choix | au choix |
+| Retours de flotte | Retour de la Forge | au choix | au choix |
+| Retours de flotte | Retour du boss mondial | au choix | au choix |
 
 ## Pièges fréquents
 
