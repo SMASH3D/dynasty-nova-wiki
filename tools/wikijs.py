@@ -163,7 +163,8 @@ def cmd_push(args):
     for f in files:
         meta, body = read_page(f)
         page = fetch([meta['wiki_id']])[meta['wiki_id']]
-        if digest(page['content']) == digest(body) and page['title'] == meta['title']:
+        if (digest(page['content']) == digest(body) and page['title'] == meta['title']
+                and page['isPublished'] == meta['published']):
             print(f'inchangé {f.relative_to(ROOT)}')
             continue
         if not force and page['updatedAt'] != meta.get('updated') and digest(page['content']) != digest(body):
