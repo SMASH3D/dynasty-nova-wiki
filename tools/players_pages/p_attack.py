@@ -35,7 +35,7 @@ def body(lang):
                           f'**{BASH_MAX} attaques par {BASH_WINDOW_H} h**', f'**{BASH_REDLINE[0]} attaques par {BASH_REDLINE[1]} h**')
         return f'''# Limite d'attaques
 
-> **En bref** : vous pouvez attaquer un même joueur au plus **{BASH_MAX} fois par tranche de {BASH_WINDOW_H} heures**, toutes ses planètes et lunes confondues, salves de missiles comprises. La tranche s'ouvre à votre première attaque contre lui et ne glisse pas. L'attaque de trop est refusée dès l'envoi.
+> **En bref** : vous pouvez attaquer un même joueur au plus **{BASH_MAX} fois par tranche de {BASH_WINDOW_H} heures**, toutes ses planètes et lunes confondues, salves de missiles comprises ({BASH_MAX * BASH_WAR_FACTOR} fois si vos alliances sont en guerre). La tranche s'ouvre à votre première attaque contre lui et ne glisse pas. L'attaque de trop est refusée dès l'envoi.
 {{.is-info}}
 
 {box}
@@ -49,8 +49,17 @@ def body(lang):
 5. La **tranche est fixe** : elle s'ouvre à votre première attaque contre ce joueur et dure {BASH_WINDOW_H} heures. Une fois écoulée, le compteur repart à zéro, et l'attaque suivante ouvre une nouvelle tranche.
 6. **Rappeler** une flotte d'attaque avant son arrivée rend le créneau. Une salve de missiles ne se rappelle pas : son créneau est consommé.
 7. Les **planètes abandonnées** ne sont pas concernées : elles n'ont plus de propriétaire. Les joueurs non humains (PvE) le sont, comme les joueurs humains.
-8. Les guerres et les pactes d'alliance ne changent rien à la limite. Les membres de votre propre alliance ne peuvent de toute façon pas être attaqués.
-9. La vue galaxie affiche le nombre d'attaques qu'il vous reste contre chaque joueur.
+8. **En guerre, la limite double** : contre un membre d'une alliance en guerre avec la vôtre, vous avez droit à **{BASH_MAX * BASH_WAR_FACTOR} attaques** par tranche au lieu de {BASH_MAX}. Les pactes ne changent rien à la limite. Les membres de votre propre alliance ne peuvent de toute façon pas être attaqués.
+9. La vue galaxie affiche le nombre d'attaques qu'il vous reste contre chaque joueur, limite de guerre comprise.
+
+### Opérations groupées
+> **Fonction d'univers** : les garnisons et les opérations groupées s'ouvrent univers par univers. Par défaut : **fermées**.
+{{.is-info}}
+
+10. Une opération groupée ne pèse sur le compteur d'**aucun** de ses participants. Elle pèse sur un **budget de l'alliance** contre le joueur visé : autant d'attaques que la limite d'un joueur seul ({BASH_MAX} par défaut, {BASH_MAX * BASH_WAR_FACTOR} en guerre), et **chaque opération en coûte {OPERATION_WEIGHT}**.
+11. Ce budget compte les opérations lancées dans les {BASH_WINDOW_H} dernières heures : il **glisse**, contrairement au compteur personnel. Une opération rappelée avant d'arriver ne compte plus.
+12. Vos attaques seules ne touchent pas le budget de l'alliance, et les opérations ne touchent pas votre compteur.
+13. Contre un joueur non humain (PvE), il n'y a pas de budget d'alliance.
 
 ## Exemple chiffré
 
@@ -63,10 +72,13 @@ Univers réglé à {BASH_MAX} attaques par {BASH_WINDOW_H} h, attaques contre un
 - **La tranche ne glisse pas** : elle part de votre première attaque, pas de la dernière. Mais elle ne se rouvre qu'à votre prochaine attaque.
 - **Les missiles comptent** : une salve est une attaque à part entière, et elle ne se rappelle pas.
 - **Toutes ses planètes comptent ensemble** : attaquer deux colonies d'un même joueur consomme deux créneaux.
+- **Une opération coûte double** : avec la limite par défaut, l'alliance ne peut lancer que {BASH_MAX // OPERATION_WEIGHT} opérations en {BASH_WINDOW_H} heures contre un même joueur ({BASH_MAX * BASH_WAR_FACTOR // OPERATION_WEIGHT} en guerre).
 
 ## Pages liées
 
 - [Protection des débutants](/fr/players/beginner-protection)
+- [Pactes, fair-play et guerres](/fr/players/pacts-and-wars)
+- [Garnisons et opérations groupées](/fr/combat/garrisons-and-operations)
 - [Missiles](/fr/defense/missiles)
 - [La vue galaxie](/fr/universe/galaxy-view)
 - [Pillage](/fr/combat/plunder)
@@ -75,7 +87,7 @@ Univers réglé à {BASH_MAX} attaques par {BASH_WINDOW_H} h, attaques contre un
                       f'**{BASH_MAX} attacks per {BASH_WINDOW_H} h**', f'**{BASH_REDLINE[0]} attacks per {BASH_REDLINE[1]} h**')
     return f'''# Attack limit
 
-> **In short**: you may attack the same player at most **{BASH_MAX} times per {BASH_WINDOW_H}-hour window**, all their planets and moons together, missile salvos included. The window opens at your first attack on them and does not slide. The attack that would go over the limit is refused at sending.
+> **In short**: you may attack the same player at most **{BASH_MAX} times per {BASH_WINDOW_H}-hour window**, all their planets and moons together, missile salvos included ({BASH_MAX * BASH_WAR_FACTOR} times if your alliances are at war). The window opens at your first attack on them and does not slide. The attack that would go over the limit is refused at sending.
 {{.is-info}}
 
 {box}
@@ -89,8 +101,17 @@ Univers réglé à {BASH_MAX} attaques par {BASH_WINDOW_H} h, attaques contre un
 5. The **window is fixed**: it opens at your first attack on that player and lasts {BASH_WINDOW_H} hours. Once it has elapsed the counter goes back to zero, and the next attack opens a new window.
 6. **Recalling** an attack fleet before it arrives gives the slot back. A missile salvo cannot be recalled: its slot is used up.
 7. **Abandoned planets** are not concerned: they no longer have an owner. Non-human (PvE) players are, like human players.
-8. Alliance wars and pacts change nothing about the limit. Members of your own alliance cannot be attacked anyway.
-9. The galaxy view shows how many attacks you have left against each player.
+8. **At war, the limit doubles**: against a member of an alliance at war with yours, you get **{BASH_MAX * BASH_WAR_FACTOR} attacks** per window instead of {BASH_MAX}. Pacts change nothing about the limit. Members of your own alliance cannot be attacked anyway.
+9. The galaxy view shows how many attacks you have left against each player, war limit included.
+
+### Grouped operations
+> **Universe feature**: garrisons and grouped operations are opened one universe at a time. Default: **closed**.
+{{.is-info}}
+
+10. A grouped operation weighs on the counter of **none** of its participants. It weighs on an **alliance budget** against the targeted player: as many attacks as one player's own limit ({BASH_MAX} by default, {BASH_MAX * BASH_WAR_FACTOR} at war), and **each operation costs {OPERATION_WEIGHT}**.
+11. That budget counts the operations launched in the last {BASH_WINDOW_H} hours: it **slides**, unlike your own counter. An operation recalled before it arrives no longer counts.
+12. Your own attacks do not touch the alliance budget, and operations do not touch your counter.
+13. Against a non-human (PvE) player there is no alliance budget.
 
 ## Worked example
 
@@ -103,10 +124,13 @@ Universe set to {BASH_MAX} attacks per {BASH_WINDOW_H} h, attacks on the same pl
 - **The window does not slide**: it starts at your first attack, not your last. But it only reopens with your next attack.
 - **Missiles count**: a salvo is a full attack, and it cannot be recalled.
 - **All their planets count together**: attacking two colonies of the same player uses two slots.
+- **An operation costs double**: with the default limit, the alliance can launch only {BASH_MAX // OPERATION_WEIGHT} operations in {BASH_WINDOW_H} hours against the same player ({BASH_MAX * BASH_WAR_FACTOR // OPERATION_WEIGHT} at war).
 
 ## Related pages
 
 - [Beginner protection](/en/players/beginner-protection)
+- [Pacts, fair play and wars](/en/players/pacts-and-wars)
+- [Garrisons and grouped operations](/en/combat/garrisons-and-operations)
 - [Missiles](/en/defense/missiles)
 - [The galaxy view](/en/universe/galaxy-view)
 - [Plunder](/en/combat/plunder)

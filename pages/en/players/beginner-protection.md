@@ -46,6 +46,7 @@ updated: "2026-10-15T18:53:20.884Z"
 ### Both together
 14. The two protections **stack**: an attack must clear both, then the [attack limit](/en/players/attack-limit). Newcomer protection does not depend on points; point protection does not depend on seniority.
 15. In the [galaxy view](/en/universe/galaxy-view), attack, missiles and moon destruction are not offered against a player covered by either protection.
+16. **Grouped operations** (universe feature, closed by default): both protections apply to **every participant**, not only the leader. An operation cannot target a shielded newcomer. The leader is refused when opening it and each member when joining, if the points protection keeps them from attacking the target; at launch, anyone who has left the bands in the meantime is dropped. Flying in an operation ends your own newcomer protection, like a solo attack.
 
 ## Worked example
 

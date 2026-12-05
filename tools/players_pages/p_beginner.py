@@ -68,6 +68,7 @@ def body(lang):
 ### Les deux ensemble
 14. Les deux protections **s'ajoutent** : une attaque doit passer l'une et l'autre, puis la [limite d'attaques](/fr/players/attack-limit). La protection nouvel arrivant ne dépend pas des points ; la protection par points ne dépend pas de l'ancienneté.
 15. Dans la [vue galaxie](/fr/universe/galaxy-view), l'attaque, les missiles et la destruction de lune ne sont pas proposés contre un joueur que l'une des deux protections couvre.
+16. **Opérations groupées** (fonction d'univers, fermée par défaut) : les deux protections valent pour **chaque participant**, pas seulement pour le capitaine. Une opération ne peut pas viser un nouvel arrivant protégé. Le capitaine est refusé à l'ouverture et chaque membre au moment où il rejoint, si la protection par points l'empêche d'attaquer la cible ; au lancement, celui qui est sorti des paliers entre-temps est écarté. Partir en opération met fin à votre propre protection nouvel arrivant, comme une attaque seule.
 
 ## Exemple chiffré
 
@@ -126,6 +127,7 @@ Joueurs actifs, protection nouvel arrivant terminée, paliers par défaut :
 ### Both together
 14. The two protections **stack**: an attack must clear both, then the [attack limit](/en/players/attack-limit). Newcomer protection does not depend on points; point protection does not depend on seniority.
 15. In the [galaxy view](/en/universe/galaxy-view), attack, missiles and moon destruction are not offered against a player covered by either protection.
+16. **Grouped operations** (universe feature, closed by default): both protections apply to **every participant**, not only the leader. An operation cannot target a shielded newcomer. The leader is refused when opening it and each member when joining, if the points protection keeps them from attacking the target; at launch, anyone who has left the bands in the meantime is dropped. Flying in an operation ends your own newcomer protection, like a solo attack.
 
 ## Worked example
 

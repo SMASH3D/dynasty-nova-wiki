@@ -149,7 +149,7 @@ Chaque page porte un identifiant de page (P-xx). Abréviations : *[B]* = ton bri
 | P-84 | `players/vacation-mode` | Mode vacances | 48 h min, conditions, univers privé gelé. Réécrite d'après le code le 15 octobre 2026. | [J] + code | |
 | P-85 | `players/inactivity` | Inactivité | Délai par univers, activité par univers, succession du fondateur. Réécrite d'après le code le 15 octobre 2026. | [J] + code | `players-14` |
 | P-86 | `players/alliances` | Alliances | Fonder, recrutement, intégration, rangs, fonctions et droits, succession, identité, dissolution. Réécrite d'après le code le 15 octobre 2026. | code | `players-07` |
-| P-87 | `players/pacts-and-wars` | Pactes, fair-play et guerres | Pactes, violations, fair-play de 0 à 100, votes de tous les membres, guerres et score. Réécrite d'après le code le 15 octobre 2026. | code | `players-13` |
+| P-87 | `players/pacts-and-wars` | Pactes, fair-play et guerres | Pactes, violations, fair-play de 0 à 100, votes de tous les membres, guerres et score. Réécrite d'après le code le 15 octobre 2026 ; diplomatie complète le 5 décembre 2026 (buts de guerre, mise, traités, caution, casier, chronique, dividendes de paix, bilan de guerre). | code | `players-13`, `war-01` |
 | P-88 | `players/alliance-missions` | Missions et station d'alliance | Trésorerie par convois, entraide, station à 3 paliers, missions V2 (inscription, effort relatif), talents. Réécrite d'après le code le 15 octobre 2026 ; missions et récompenses réalignées sur le réglage du 21 octobre 2026. | [J] + code | `players-08`, `players-12` |
 | P-89 | `players/messages-and-reports` | Messagerie et rapports | Chat, rapports gardés 7 jours, partage (30 jours), réglages des rapports. Réécrite d'après le code le 15 octobre 2026. | [J] + code | |
 | P-90 | `players/game-rules` | Règlement | | | `players-09` |
@@ -165,7 +165,13 @@ Nouvelle page (16 octobre 2026, non publiée jusqu'à la mise en production de l
 | ID | Chemin | Page | Contenu | Sources | Manque |
 |---|---|---|---|---|---|
 | P-115 | `players/account-deletion` | Supprimer son compte | Demande depuis les Paramètres, 7 jours sous protection, annulation (lien du mail, 48 h, 30 jours), alliances, ce qui disparaît, abonnements. | code, publiée le 21 octobre 2026 | |
-| P-117 | `players/account-credentials` | Pseudo, e-mail et mot de passe | Onglet Compte des Paramètres, mot de passe actuel exigé, pseudo gratuit tous les 7 jours (identifiant de connexion, « Anciennement » et réservation 30 jours, anciens liens), adresse par code de 6 chiffres valable 30 minutes, ancienne adresse prévenue, 24 h entre deux changements, autres sessions fermées au changement de mot de passe, rien pendant une suppression. Rédigée d'après le code le 27 octobre 2026 (CRD-402), non publiée, à publier après la fusion de Backend#666 et Frontend#1395. | code | |
+| P-117 | `players/account-credentials` | Pseudo, e-mail et mot de passe | Onglet Compte des Paramètres, mot de passe actuel exigé, pseudo gratuit tous les 7 jours (identifiant de connexion, « Anciennement » et réservation 30 jours, anciens liens), adresse par code de 6 chiffres valable 30 minutes, ancienne adresse prévenue, 24 h entre deux changements, autres sessions fermées au changement de mot de passe, rien pendant une suppression. Rédigée d'après le code le 27 octobre 2026 (CRD-402), non publiée, à publier après la fusion de Backend#666 et Frontend#1395. Audit du 5 décembre 2026 : #666 et #1395 sont en production, règle du « @ » ajoutée (Backend#674), prête à publier. | code | |
+
+Nouvelle page (5 décembre 2026, non publiée) :
+
+| ID | Chemin | Page | Contenu | Sources | Manque |
+|---|---|---|---|---|---|
+| P-118 | `players/achievements-and-trophies` | Hauts faits, trophées et titres | Hauts faits et leur classement, trophées de carrière (paliers, points stellaires une fois par compte, décroissance sur une même cible), 3 insignes et un titre par univers, accord des titres. Fonctions d'univers fermées par défaut. | code | `players-15` |
 
 ### `misc`, divers
 | ID | Chemin | Page | Contenu | Sources | Manque |
@@ -386,7 +392,10 @@ Règle : aucune de ces formules ne va dans le wiki avant confirmation. Les pages
 ### Alliances et banque (15 octobre 2026)
 - `players-12` ✅ (responsable, 15 octobre 2026) Oui : encart « Par défaut : fermées · Redline : ouvertes » ajouté à P-88. (Question : Les missions d'alliance sont-elles ouvertes sur Redline ? Elles s'ouvrent univers par univers (fermées par défaut, réglage du back-office) ; la page P-88 dit seulement que l'onglet peut manquer.)
 - `players-13` ✅ (responsable, 15 octobre 2026) Oui, c'est écrit sur P-87 (règle 3), FR et EN. (Question **éditoriale** : un membre en période d'intégration qui viole un pacte ne coûte aucun point de fair-play à son alliance. Faut-il l'écrire dans le wiki ?)
-- `players-14` ⏳ (éditoriale, 15 octobre 2026) L'indicateur « Inactif » est maintenant affiché aux joueurs (badge de la fiche joueur au classement ; aussi calculé pour la galaxie). `text-01` demandait de ne pas en parler tant qu'il n'était pas affiché. Le wiki doit-il le décrire sur P-85 et P-81 ? (Non écrit en attendant.)
+- `players-14` ⏳ (éditoriale, 15 octobre 2026) L'indicateur « Inactif » est maintenant affiché aux joueurs (badge de la fiche joueur au classement ; aussi calculé pour la galaxie). `text-01` demandait de ne pas en parler tant qu'il n'était pas affiché. Le wiki doit-il le décrire sur P-85 et P-81 ? (Non écrit en attendant.) Audit du 5 décembre 2026 : toujours affiché (fiche joueur et galaxie), rien d'écrit ; reste à trancher.
+- `players-15` ⏳ (5 décembre 2026) Sur Redline, quelles fonctions d'univers sont ouvertes : `trophies` (ouvert le 25 octobre 2026 d'après le responsable), `achievements`, `grouped-operations`, `encounters` ? Les encarts de P-83 (opérations), P-89 (retours de la Forge et du boss mondial) et P-118 n'affichent que « fermées par défaut » ou « à confirmer ».
+- `players-16` ⏳ (éditoriale, 5 décembre 2026) Les exports de données (rapports, classement, compta d'alliance, bilan de la dynastie, fichier XLSX) sont réservés au Premium (Backend#910, pas encore en production). Faut-il les décrire dans le wiki (P-81, P-89), sachant qu'il s'agit d'un achat ? Non écrit en attendant. Même question pour le vocabulaire : le jeu dit désormais « dynastie » là où les pages Joueurs disent encore « empire » (Frontend#1581) ; à harmoniser par le responsable, la rubrique `dynasty` portant déjà ce mot.
+- `war-01` ⏳ (5 décembre 2026) Les pénalités de fair-play d'une trêve rompue (25) et d'une tranche de réparations incomplète (2) ne passent pas par le plafond de 30 points par jour des violations de pacte (`Alliance::penaliseFairPlay()`) : est-ce voulu ? P-87 ne cite le plafond que pour les violations de pacte.
 - `bank-01` ✅ (responsable, 15 octobre 2026) On laisse comme ça : rien ne change dans le jeu ni dans P-106. (Question **éditoriale** : la boutique appelle « Crédits » l'onglet des packs de Points stellaires et « Ajouter des crédits » sa recharge, alors que les Crédits de la Banque stellaire ne s'achètent pas. Risque de confusion avec un achat qui donnerait un avantage de jeu (voir `patch-04`). P-106 précise que les deux n'ont rien à voir ; à trancher par le responsable, et à remonter à l'équipe (DONNEES §11.9).)
 
 ### Divers
@@ -510,6 +519,8 @@ Traduction des noms français, à utiliser dans les pages EN (et ES tant que le 
 **Rubrique `dynasty` (6 octobre 2026)** : 15 pages FR et 15 pages EN rédigées en local (P-100 à P-114), **non créées sur le wiki** (pas de clé d'API sur ce poste) et non publiées tant que la fonctionnalité n'est pas en jeu (`dynasty-01`). À la sortie : `create`, application de `edits/2026-10-06-dynasty-release.json` (déplacements, didacticiel, reconstruction des défenses, accueil), ligne d'historique FR et EN, publication.
 
 **Expérience et niveau (24 octobre 2026)** : P-116 rédigée en FR et EN, non publiée, à créer (`create`) après fusion. À sa publication : lien depuis l'index `dynasty` (FR et EN), et la question de la FAQ peut pointer vers elle plutôt que vers Talents et Classes. La FAQ (P-08) reçoit dès maintenant une rubrique « Niveau et talents ».
+
+**Audit Joueurs (5 décembre 2026)** : P-80, P-81, P-82, P-83, P-84, P-87, P-89 et P-115 modifiées (FR et EN), publiées, à pousser après fusion ; P-117 prête à publier ; P-118 rédigée (FR et EN), non publiée, à créer (`create`) après fusion. P-84 cite l'abandon des vaisseaux en réparation, qui n'est qu'en `main` (Backend#907) : à pousser après la sortie.
 
 **Bloquées** :
 | Page | Bloquée par |
