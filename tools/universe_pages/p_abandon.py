@@ -21,7 +21,7 @@ def body(lang):
     rows = [[d, lvl(d), N(wasted(ships0, A['f_loss'], d // A['f_int'])), N(wasted(def0, A['d_loss'], d // A['d_int']))] for d in DAYS]
     if fr:
         data = [
-            ['Bâtiments', f"−{A['b_init']} niveau", f"−{A['b_loss']} niveau tous les {A['b_int']} jours"],
+            ['Bâtiments (sauf la Base Coloniale)', f"−{A['b_init']} niveau", f"−{A['b_loss']} niveau tous les {A['b_int']} jours"],
             ['Vaisseaux', f"−{P(A['f_init'])}", f"−{P(A['f_loss'])} de ce qui reste tous les {A['f_int']} jours"],
             ['Défenses', f"−{P(A['d_init'])}", f"−{P(A['d_loss'])} de ce qui reste tous les {A['d_int']} jours"],
             ['Collecteurs solaires', f"−{P(A['sat_init'])}", ''],
@@ -49,15 +49,15 @@ def body(lang):
 4. Vous perdez la planète **définitivement**. Rien n'est remboursé, et ses points sortent de votre score.
 5. Vous récupérez **immédiatement une place de colonie**. Si vous regardiez cette planète, le jeu vous ramène sur votre planète mère.
 6. Les ressources restent sur place, sans jamais se dégrader. La production s'arrête.
-7. Le **premier choc**, sur la planète comme sur sa lune : chaque bâtiment perd **{A['b_init']} niveau**, la flotte perd **{P(A['f_init'])}** de chaque type de vaisseau et les défenses **{P(A['d_init'])}** de chaque type (arrondi à l'inférieur). Les Collecteurs solaires sont **tous perdus**.
+7. Le **premier choc**, sur la planète comme sur sa lune : chaque bâtiment perd **{A['b_init']} niveau**, sauf la **Base Coloniale**, qui ne se dégrade jamais, la flotte perd **{P(A['f_init'])}** de chaque type de vaisseau et les défenses **{P(A['d_init'])}** de chaque type (arrondi à l'inférieur). Les Collecteurs solaires sont **tous perdus**.
 8. Les vaisseaux détruits par ce choc laissent un **champ de ruines** en orbite, au taux de débris des vaisseaux de l'univers ({P(SHIP_DEBRIS)} par défaut). Les défenses et les Collecteurs solaires n'en laissent pas.
-9. La **lune** de la planète, et tout ce qu'elle porte, est abandonnée avec elle.
+9. La **lune** de la planète, et tout ce qu'elle porte, est abandonnée avec elle. Les garnisons d'alliés qui y montaient la garde rentrent chez elles.
 
 ### Ensuite
 10. Les bâtiments perdent {A['b_loss']} niveau **tous les {A['b_int']} jours**. La flotte restante perd {P(A['f_loss'])} de ce qui reste tous les {A['f_int']} jours, les défenses {P(A['d_loss'])} tous les {A['d_int']} jours : au moins une unité à chaque fois, tant qu'il en reste.
 11. Les autres joueurs peuvent l'**espionner, l'attaquer, la piller ou la recoloniser**. Personne ne peut y transporter de ressources. La limite d'attaques ne s'applique pas : la planète n'a plus de propriétaire.
-12. Celui qui la recolonise reprend **tout ce qui reste**, lune comprise, et la dégradation s'arrête.
-13. La planète **disparaît** au bout de **{A['life']} jours**, ou plus tôt quand il ne reste plus rien sur elle ni sur sa lune (tous les bâtiments à 0, plus aucun vaisseau ni défense). Les ressources disparaissent avec elle ; la position redevient libre, sous son nom d'origine. Les champs de ruines en orbite, eux, restent.
+12. Celui qui la recolonise reprend **tout ce qui reste**, lune comprise, et la dégradation s'arrête. La Base Coloniale étant toujours debout, il peut construire aussitôt.
+13. La planète **disparaît** au bout de **{A['life']} jours**, ou plus tôt quand il ne reste plus rien sur elle ni sur sa lune (tous les bâtiments à 0 hormis la Base Coloniale, plus aucun vaisseau ni défense). Les ressources disparaissent avec elle ; la position redevient libre, sous son nom d'origine. Les champs de ruines en orbite, eux, restent.
 14. L'ancien propriétaire ne peut pas la recoloniser pendant **{A['lock']} jours**.
 
 ## Exemple chiffré
@@ -92,7 +92,7 @@ Si un joueur la recolonise au bout de 6 jours, il récupère l'Excavateur au niv
 - [Champs de débris](/fr/combat/debris)
 '''
     data = [
-        ['Buildings', f"−{A['b_init']} level", f"−{A['b_loss']} level every {A['b_int']} days"],
+        ['Buildings (except the Colonial Base)', f"−{A['b_init']} level", f"−{A['b_loss']} level every {A['b_int']} days"],
         ['Ships', f"−{P(A['f_init'])}", f"−{P(A['f_loss'])} of what is left every {A['f_int']} days"],
         ['Defenses', f"−{P(A['d_init'])}", f"−{P(A['d_loss'])} of what is left every {A['d_int']} days"],
         ['Solar Collectors', f"−{P(A['sat_init'])}", ''],
@@ -120,15 +120,15 @@ Si un joueur la recolonise au bout de 6 jours, il récupère l'Excavateur au niv
 4. You lose the planet **for good**. Nothing is refunded, and its points leave your score.
 5. You get **a colony slot back at once**. If you were looking at that planet, the game takes you back to your mother planet.
 6. Resources stay where they are, and never decay. Production stops.
-7. The **first shock**, on the planet as on its moon: each building loses **{A['b_init']} level**, the fleet loses **{P(A['f_init'])}** of each ship type and the defenses **{P(A['d_init'])}** of each type (rounded down). Solar Collectors are **all lost**.
+7. The **first shock**, on the planet as on its moon: each building loses **{A['b_init']} level**, except the **Colonial Base**, which never wears away, the fleet loses **{P(A['f_init'])}** of each ship type and the defenses **{P(A['d_init'])}** of each type (rounded down). Solar Collectors are **all lost**.
 8. Ships destroyed by this shock leave a **debris field** in orbit, at the universe's ship debris rate ({P(SHIP_DEBRIS)} by default). Defenses and Solar Collectors leave none.
-9. The planet's **moon**, and everything on it, is abandoned along with it.
+9. The planet's **moon**, and everything on it, is abandoned along with it. Allied garrisons standing guard there fly home.
 
 ### Afterwards
 10. Buildings lose {A['b_loss']} level **every {A['b_int']} days**. The remaining fleet loses {P(A['f_loss'])} of what is left every {A['f_int']} days, the defenses {P(A['d_loss'])} every {A['d_int']} days: at least one unit each time, as long as any are left.
 11. Other players can **spy on, attack, raid or recolonize** it. Nobody can transport resources to it. The attack limit does not apply: the planet no longer has an owner.
-12. Whoever recolonizes it takes over **everything left**, moon included, and the decay stops.
-13. The planet **disappears** after **{A['life']} days**, or earlier once nothing is left on it or its moon (every building at 0, no ship or defense left). Resources go with it; the position becomes free again, under its original name. Debris fields in orbit stay.
+12. Whoever recolonizes it takes over **everything left**, moon included, and the decay stops. With the Colonial Base still standing, they can build at once.
+13. The planet **disappears** after **{A['life']} days**, or earlier once nothing is left on it or its moon (every building at 0 but the Colonial Base, no ship or defense left). Resources go with it; the position becomes free again, under its original name. Debris fields in orbit stay.
 14. The former owner cannot recolonize it for **{A['lock']} days**.
 
 ## Worked example

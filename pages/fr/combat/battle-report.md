@@ -43,11 +43,17 @@ updated: "2026-10-15T18:53:49.324Z"
 16. Les défenses reconstruites gratuitement après le combat ne sont pas listées : elles sont de nouveau sur la planète. Voir [Reconstruction des défenses](/fr/combat/defense-rebuild).
 
 ### Partager
-17. **Partager dans l'alliance** : le message ne porte qu'un lien vers le rapport, que chaque membre ouvre avec ses propres droits. Il reste 30 jours dans le canal.
-18. **Lien public** (« Exposer ce combat ») : une vitrine que tout le monde peut ouvrir, sans coordonnées, sans nom de planète, sans détail unité par unité, sans débris ni heure du combat. L'adversaire est prévenu et peut masquer son nom. 10 publications au plus par 24 h.
+17. **Partager dans l'alliance** : le message ne porte qu'un lien vers le rapport, que chaque membre ouvre avec ses propres droits. Il reste 30 jours dans le canal. Les rapports d'espionnage et de frappe de [missiles](/fr/defense/missiles) se partagent de la même façon.
+18. **Lien public** (« Exposer ce combat ») : une vitrine que tout le monde peut ouvrir, même sans compte. Elle montre les deux joueurs, l'univers, le jour du combat, les totaux de flotte et de défense, les pertes, le pillage total et, depuis le 14 novembre 2026, le **champ de débris en un seul total arrondi** (jamais ressource par ressource). Elle ne montre jamais les coordonnées, le nom des planètes, le détail unité par unité ni l'heure du combat. L'adversaire est prévenu et peut masquer son nom. **10 publications au plus par 24 h.**
+   - La vitrine peut aussi être postée comme une carte dans le canal **Général** ou **Alliance** du chat ; retirer le lien grise la carte partout.
+   - Les vitrines alimentent le **Hall of Fame** de l'univers : Récentes, Plus grosses pertes, Humiliation de la semaine, Plus beaux fails et Plus gros champs de débris (les combats contre l'IA, les pirates et les aliens sont exclus de ces classements, sauf Récentes).
 
 ### Destruction de lune
 19. Une mission Destruction de lune produit un rapport à part, « Destruction de lune » : voir [Destruction de lune](/fr/combat/moon-destruction).
+
+### Garnisons et opérations groupées
+20. Chaque allié dont la **garnison** montait la garde reçoit le rapport du côté du défenseur, avec le nom de la planète défendue. Le rapport liste, pour chaque garnison, ce qu'elle a engagé, perdu et récupéré par la Station de réparation de l'hôte.
+21. Dans une **opération groupée**, chaque participant reçoit son rapport ; chaque exemplaire détaille toute la formation : qui a engagé quoi, perdu quoi et rapporté quoi.
 
 ## Exemple chiffré
 

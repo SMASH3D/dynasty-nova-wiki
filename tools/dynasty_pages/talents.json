@@ -1,5 +1,5 @@
 {
-    "source": "astro-nova-backend 59b01c6a",
+    "source": "astro-nova-backend b7bdc0cd7",
     "rules": {
         "COMMON_MAX_POINTS": 50,
         "COMMON_ROW_COUNT": 10,
@@ -1423,7 +1423,7 @@
                         "effects": [
                             {
                                 "lever": "building_next_level_chance",
-                                "value": 2.0,
+                                "value": 1.0,
                                 "option": null,
                                 "per_rank": true,
                                 "fixed": false,

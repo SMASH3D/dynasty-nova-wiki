@@ -16,17 +16,18 @@ updated: "2026-10-02T16:35:51.128Z"
 > **En bref** : vous démarrez avec une planète mère, quelques ressources et 7 jours de protection. Suivez les quêtes : elles vous font construire dans le bon ordre et vous versent des ressources. Gardez un œil sur trois choses : l'énergie, le stockage et votre protection.
 {.is-info}
 
-> **Paramètre d'univers** : les ressources de départ et la durée de la protection des nouveaux arrivants peuvent être différentes selon l'univers.
-> Redline : **500 métal et 500 cristal** au départ, **7 jours** de protection
+> **Paramètre d'univers** : les ressources de départ peuvent être différentes selon l'univers.
+> Par défaut : fixées à la création de l'univers · Redline : **500 métal et 500 cristal**
 {.is-info}
 
 ## Règles
 
 1. À votre arrivée dans un univers, vous recevez une **planète mère** de **163 cases**, placée de préférence au centre de son système, avec une **Base planétaire** déjà construite.
-2. Vous êtes **protégé des attaques pendant 7 jours** (protection de nouveau joueur). Le temps restant s'affiche en haut de l'écran. Lancer une attaque ou une salve de missiles y met fin définitivement.
-3. S'y ajoute la **protection des débutants** par points : un joueur beaucoup plus fort ou beaucoup plus faible que vous ne peut pas vous attaquer (voir [Protection des débutants](/fr/players/beginner-protection)).
-4. Les ressources (métal, cristal, hydrogène) sont produites **en continu** par vos mines, même hors connexion.
-5. Les **quêtes** donnent l'ordre de construction conseillé et des packs de ressources (voir [Le didacticiel](/fr/getting-started/tutorial-quests)).
+2. Vous choisissez votre **dynastie**, puis votre **classe**. Ce choix ne vaut que pour cet univers. La dynastie ne pourra jamais être changée (voir [Dynastie et talents](/fr/dynasty)).
+3. Vous êtes **protégé des attaques pendant 7 jours** (protection de nouveau joueur), dans tous les univers. Le temps restant s'affiche en haut de l'écran. Lancer une attaque, même au sein d'une opération groupée, ou une salve de missiles y met fin définitivement.
+4. S'y ajoute la **protection des débutants** par points : un joueur beaucoup plus fort ou beaucoup plus faible que vous ne peut pas vous attaquer (voir [Protection des débutants](/fr/players/beginner-protection)).
+5. Les ressources (métal, cristal, hydrogène) sont produites **en continu** par vos mines, même hors connexion.
+6. Les **quêtes** donnent l'ordre de construction conseillé et des packs de ressources (voir [Le didacticiel](/fr/getting-started/tutorial-quests)).
 
 ## Exemple chiffré
 
@@ -74,4 +75,5 @@ Le grade 1 terminé vous rapporte 2 634 métal, 859 cristal, 200 hydrogène et 1
 - [L'énergie](/fr/economy/energy)
 - [Protection des débutants](/fr/players/beginner-protection)
 - [Mode vacances](/fr/players/vacation-mode)
+- [Dynastie et talents](/fr/dynasty)
 - Discord de la communauté : https://discord.gg/nmt2bse7cR

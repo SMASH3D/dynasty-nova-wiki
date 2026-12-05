@@ -26,7 +26,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 ## Règles
 
 ### L'Arsenal balistique
-1. Les missiles sont stockés dans l'**Arsenal balistique**, qui offre **10 cases par niveau** (niveau 10 au plus). Il ne se construit que sur une planète.
+1. Les missiles sont stockés dans l'**Arsenal balistique**, qui offre **10 cases par niveau** (sans niveau maximal depuis le 8 novembre 2026). Il ne se construit que sur une planète.
 2. Une **Contre-ogive** occupe **1 case**, une **Ogive longue portée** en occupe **2**.
 3. Les missiles en file d'attente ou en construction comptent déjà : une commande qui ne tiendrait pas dans les cases libres est refusée avant toute dépense.
 4. Les missiles n'occupent aucune case de la planète. Seul l'Arsenal lui-même occupe une case par niveau.
@@ -44,7 +44,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 ### Cibles et restrictions
 12. Une salve part d'une planète et vise une **planète** : jamais une lune, ni une case vide, ni l'une de vos planètes.
 13. Interdit sur un membre de votre alliance, sur un joueur **en mode vacances** et sur un joueur protégé ([Protection des débutants](/fr/players/beginner-protection)). Vous ne pouvez pas tirer pendant vos propres vacances.
-14. Une salve **compte comme une attaque** dans la [limite d'attaques](/fr/players/attack-limit) sur le joueur visé. Comme elle ne se rappelle pas, le créneau est consommé.
+14. Une salve **compte comme une attaque** dans la [limite d'attaques](/fr/players/attack-limit) sur le joueur visé. Comme elle ne se rappelle pas, le créneau est consommé. La limite est doublée quand vos deux alliances sont en guerre.
 15. Tirer **met fin à votre propre protection de nouveau joueur**, définitivement.
 16. Une planète abandonnée peut être visée : personne ne la défend, la limite d'attaques ne s'applique pas.
 17. Pendant une **maintenance**, aucun tir n'est accepté ; une salve déjà en vol arrive normalement.
@@ -58,7 +58,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 22. Une défense n'est détruite qu'**entière**. Sur chaque ligne, la salve détruit autant d'unités que ses dégâts restants en paient ; si elle ne peut plus en payer une seule, elle passe à la ligne suivante, moins résistante. Ce qui reste à la fin est perdu.
 23. Une salve **ne détruit que des défenses** : jamais les bâtiments, la flotte en orbite, les ressources ni les missiles du silo.
 24. Les défenses détruites par une Ogive sont **perdues définitivement** : pas de reconstruction gratuite. Leurs points sont retirés.
-25. Le tireur et le défenseur reçoivent un rapport : Ogives tirées, interceptées, arrivées, défenses touchées et planète d'origine.
+25. Le tireur et le défenseur reçoivent un rapport : Ogives tirées, interceptées, arrivées, défenses touchées et planète d'origine. Le destinataire peut partager son rapport de frappe dans le canal de l'alliance, comme un rapport de combat.
 26. Certains talents de dynastie modifient la portée, la capacité de l'Arsenal, les dégâts et l'interception (voir [Dynastie et talents](/fr/dynasty)).
 
 ## Exemple chiffré
@@ -94,7 +94,7 @@ Les dégâts sont ceux d'une Ogive sans recherche (règle 19). Une Contre-ogive 
 
 ### Arsenal balistique
 
-Prérequis : Dock orbital 1. Le coût double à chaque niveau.
+Prérequis : Dock orbital 1. Le coût double à chaque niveau. L'Arsenal n'a plus de niveau maximal : le tableau s'arrête au niveau 10.
 
 | Niveau | Métal | Cristal | Hydrogène | Cases | Ogives au plus | Contre-ogives au plus |
 |---|---|---|---|---|---|---|

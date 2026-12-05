@@ -35,10 +35,11 @@ updated: "2026-10-15T18:53:46.623Z"
 8. The **maximum number of players** is shown on the universe card. Only a private universe turns sign-ups away beyond it.
 9. The universe **type** (andromeda, orion, quantum, vega) and its visual variant are drawn at random when it is created. They only change how the map looks.
 10. Redline is a **PvP** universe: Stellar Points only buy cosmetic items there, never a gameplay advantage.
-11. Some features are opened universe by universe: **expeditions** (open by default), **alliance missions** (closed by default, open on Redline) and **cosmic events** (meteorites, comet showers, giant impacts), closed by default.
+11. Some features are opened universe by universe: **expeditions** (open by default), **alliance missions** (closed by default, open on Redline) and **cosmic events** (meteorites, comet showers, giant impacts), closed by default. Other features stay closed until the team opens them in the universe: garrisons and grouped operations, trophies, achievements, boss fights, web notifications, music and sound effects.
+12. The **Updraft**, off by default, helps late joiners: a bonus to mine output and to building and research speed, the stronger the further your economy and research points stand below the median of settled players, fading out as you reach it. It adds to talent bonuses without counting towards their caps. Its strongest bonus is a universe setting (100% by default). The game shows your rate and its coming decrease.
 
 ### Private universes
-12. You can create your own **private universe**, with its players, speeds and rules: it has an end date, and a rule change there is announced 24 hours ahead (see [Private universes](/en/misc/private-universes)). Official universes have no end date.
+13. You can create your own **private universe**, with its players, speeds and rules: it has an end date, and a rule change there is announced 24 hours ahead (see [Private universes](/en/misc/private-universes)). Official universes have no end date.
 
 ## Worked example
 
@@ -60,7 +61,7 @@ A building takes 2 hours to build on Redline, where every speed is ×1.
 | Shipyard speed (ships, defenses, repairs) | ×1 | ×1 |
 | Fleet speed (flight time) | ×1 | ×1 |
 | Starting resources | set at creation | 500 metal, 500 crystal |
-| Attack limit | 6 per 24 h | 6 per 24 h |
+| Attack limit | 6 per 24 h, doubled between alliances at war | 6 per 24 h, doubled between alliances at war |
 | Beginner protection | 1:3 below 500 points, 1:5 below 5,000 points, 1:10 below 500,000 points | 1:3 below 500 points, 1:5 below 5,000 points, 1:10 below 500,000 points |
 | Inactivity that lifts protection | 14 days | 7 days |
 | Debris | ships 30%, defenses 0% | ships 30%, defenses 0% |
@@ -69,6 +70,7 @@ A building takes 2 hours to build on Redline, where every speed is ×1.
 | Build queues | 2 orders, 5 with Premium | 2 orders, 5 with Premium |
 | Bookmarks | 10, 200 with Premium | 10, 200 with Premium |
 | Expeditions | open | open |
+| Updraft (catch-up for late joiners) | off; once switched on, 100% at most | not recorded |
 
 "Set at creation": the game has no default value, each universe gets its own.
 

@@ -52,6 +52,7 @@ def index(lang):
 - [Les dynasties](/fr/dynasty/dynasties)
 - [Les classes](/fr/dynasty/classes)
 - [Les talents : points, portes et réinitialisation](/fr/dynasty/talents)
+- [Expérience et niveau](/fr/dynasty/experience)
 - [L'arbre commun](/fr/dynasty/common-tree)
 
 ### Arbres de classe
@@ -76,6 +77,7 @@ def index(lang):
 - [The dynasties](/en/dynasty/dynasties)
 - [The classes](/en/dynasty/classes)
 - [Talents: points, gates and resets](/en/dynasty/talents)
+- [Experience and level](/en/dynasty/experience)
 - [The common tree](/en/dynasty/common-tree)
 
 ### Class trees
@@ -278,6 +280,7 @@ def classes(lang):
 14. L'**arbre de classe est vidé** : tous ses points vous reviennent. Vos nouveaux points de classe dépendent de la maîtrise de la nouvelle classe. Sa prochaine réinitialisation redevient gratuite.
 15. L'**arbre commun ne bouge pas**.
 16. La dynastie ne change jamais.
+17. Quand un rééquilibrage affaiblit une classe, le jeu peut offrir à ses joueurs un **changement de classe gratuit**, sans délai, affiché « Offert jusqu'au » suivi de la date. Il sert une fois. Fin novembre 2026, la baisse de Coup de maître a offert ce changement à chaque Bâtisseur, pendant 14 jours à compter de sa mise en ligne.
 
 ## Exemple chiffré
 
@@ -290,7 +293,7 @@ def classes(lang):
 ## Pièges fréquents
 
 - **Changer de classe pour essayer** : l'arbre de classe repart presque de zéro avec une classe neuve. Lisez d'abord sa page.
-- **Oublier le délai** : après un changement, il faut attendre {DAYS} jours avant le suivant.
+- **Oublier le délai** : après un changement, il faut attendre {DAYS} jours avant le suivant, sauf changement offert par un rééquilibrage.
 - **Changer pendant un raid** : une flotte ennemie en approche, ou l'une de vos attaques en route, bloque le changement jusqu'à l'impact.
 - **Croire que l'arbre commun est perdu** : il ne bouge jamais quand vous changez de classe.
 
@@ -335,6 +338,7 @@ def classes(lang):
 14. The **class tree is emptied**: all its points come back to you. Your new class points depend on the new class's mastery. Its next reset becomes free again.
 15. The **common tree does not move**.
 16. The dynasty never changes.
+17. When a rebalance weakens a class, the game may grant its players a **free class change**, with no delay, shown as "Free until" followed by the date. It is used once. In late November 2026, the cut to Master stroke granted this change to every Builder, for 14 days from its release.
 
 ## Worked example
 
@@ -347,7 +351,7 @@ def classes(lang):
 ## Common pitfalls
 
 - **Changing class to try it out**: the class tree starts almost from scratch with a new class. Read its page first.
-- **Forgetting the delay**: after a change, you must wait {DAYS} days before the next one.
+- **Forgetting the delay**: after a change, you must wait {DAYS} days before the next one, unless a rebalance grants a free change.
 - **Changing during a raid**: an incoming enemy fleet, or one of your attacks on its way, blocks the change until impact.
 - **Thinking the common tree is lost**: it never moves when you change class.
 

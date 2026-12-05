@@ -73,6 +73,7 @@ Reminder: an item is worth **1 point per 1,000 resources** of its catalogue cost
 20. A class picked along the way starts from its own mastery (0 if you have never played it) and rises with the XP earned **since** you picked it.
 21. Mastery **never goes above your level**, nor above 50.
 22. Mastery gives the class tree points: **1 point per 2 mastery levels**, rounded up, **25 at most**. See [The classes](/en/dynasty/classes#class-mastery).
+23. The game shows your class mastery beside your level, with its progress towards the next mastery level. Your level also appears on your player card and profile, which other players can see.
 
 ## Worked example
 

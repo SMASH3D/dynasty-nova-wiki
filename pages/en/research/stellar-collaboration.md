@@ -21,13 +21,13 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 ## Rules
 
-1. Requirements: **Innovation Center 10, Quantum Computing 8, Hyperspace Technology 8**. Maximum level: 10.
+1. Requirements: **Innovation Center 10, Quantum Computing 8, Hyperspace Technology 8**. No maximum level.
 2. At **level N**, a study pools up to **N Innovation Centers** from your **other** planets in the same universe.
 3. A Center is only kept if its level is **at least equal** to that of the planet starting the research. Among those, the **most advanced** come first.
 4. **Effective level** = Center of the planet starting the research + sum of the Centers kept. That is what goes into the duration formula (see [Technologies list](/en/research/technologies)).
 5. The network is set **when the study starts**, or when a queued study takes its turn. Upgrading a Center afterwards does not change a study already running. A Center being upgraded counts at its current level.
 6. Stellar Collaboration **does not change the cost** of research, and pooled Centers stay free: they are neither locked nor used up.
-7. Only one study runs at a time in the empire: the network speeds up that study, it does not start others.
+7. The network speeds up the study, it does not start others. With the Second Innovation Center, each of the two studies has its own network, worked out from the planet that started it.
 
 ### Theorist talents
 
@@ -75,6 +75,8 @@ Effective level and speed compared with the local Center alone, when all Centers
 | 10 | 88 (×9.89) | 110 (×10.09) | 132 (×10.23) |
 
 ### Stellar Collaboration cost
+
+Stellar Collaboration has no maximum level; the table stops at level 10. Each level costs twice the previous one.
 
 | Level | Metal | Crystal | Hydrogen | Duration with a single Center 10 | Points |
 |---|---|---|---|---|---|

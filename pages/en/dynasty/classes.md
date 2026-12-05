@@ -55,6 +55,7 @@ updated: "2026-10-15T18:57:08.137Z"
 14. The **class tree is emptied**: all its points come back to you. Your new class points depend on the new class's mastery. Its next reset becomes free again.
 15. The **common tree does not move**.
 16. The dynasty never changes.
+17. When a rebalance weakens a class, the game may grant its players a **free class change**, with no delay, shown as "Free until" followed by the date. It is used once. In late November 2026, the cut to Master stroke granted this change to every Builder, for 14 days from its release.
 
 ## Worked example
 
@@ -67,7 +68,7 @@ updated: "2026-10-15T18:57:08.137Z"
 ## Common pitfalls
 
 - **Changing class to try it out**: the class tree starts almost from scratch with a new class. Read its page first.
-- **Forgetting the delay**: after a change, you must wait 7 days before the next one.
+- **Forgetting the delay**: after a change, you must wait 7 days before the next one, unless a rebalance grants a free change.
 - **Changing during a raid**: an incoming enemy fleet, or one of your attacks on its way, blocks the change until impact.
 - **Thinking the common tree is lost**: it never moves when you change class.
 

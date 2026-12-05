@@ -221,6 +221,11 @@ def body(lang):
 16. Le trait de votre dynastie s'ajoute **au-delà** du plafond des talents, puis l'alliance ; le plafond total reste le même pour tout le monde.
 17. Une classe peut renforcer un bonus commun, mais seulement sur un **périmètre étroit** (une famille de missions, de vaisseaux ou de bâtiments). C'est un **accent**, avec son propre plafond.
 18. Les bonus de vitesse de flotte (talents et alliance) **divisent la durée du vol** : +50 % de vitesse = un vol 1,5 fois plus court. Voir [Déplacements](/fr/fleet/movement).
+19. Deux sources s'ajoutent **au-delà de tous ces plafonds**, quand l'univers les ouvre : l'équipement de votre **Arsenal** et le **Courant porteur** (rattrapage des derniers arrivés). Elles ne prennent jamais la place d'un talent sous un plafond.
+20. Dans une **opération groupée** d'alliance, chaque flotte vole et combat avec les talents de son propre commandant ; la formation suit la flotte la plus lente.
+
+### Ce que voient les autres joueurs
+21. Votre profil a un onglet **Talents** : les autres joueurs y voient vos deux arbres, points validés seulement, et votre niveau.
 
 ## Exemple chiffré
 
@@ -316,6 +321,11 @@ Les bonus qui ne servent qu'à vous, sur vos retours ou entre vos propres planè
 16. Your dynasty's trait adds **past** the talent cap, then the alliance; the total cap stays the same for everyone.
 17. A class may strengthen a common bonus, but only on a **narrow scope** (a family of missions, ships or buildings). This is an **accent**, with its own cap.
 18. Fleet speed bonuses (talents and alliance) **divide the flight duration**: +50% speed = a flight 1.5 times shorter. See [Movement](/en/fleet/movement).
+19. Two sources add **beyond all these caps**, when the universe opens them: the gear of your **Armory** and the **Updraft** (catch-up for late joiners). They never take a talent's room under a cap.
+20. In an alliance **grouped operation**, each fleet flies and fights with its own commander's talents; the formation keeps to the slowest fleet.
+
+### What other players see
+21. Your profile has a **Talents** tab: other players see your two trees there, committed points only, and your level.
 
 ## Worked example
 

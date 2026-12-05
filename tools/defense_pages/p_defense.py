@@ -42,7 +42,7 @@ def index(lang):
     if lang == FR:
         return '''# Défense
 
-> **En bref** : les défenses restent sur leur planète et prennent part à chaque combat qui s'y livre. Elles se construisent au Dock orbital, ne se déplacent pas et ne sont jamais pillées. Les missiles se stockent à part, dans l'Arsenal balistique : les Ogives longue portée détruisent les défenses d'une planète ennemie sans engager de flotte, les Intercepteurs abattent celles qui visent la vôtre.
+> **En bref** : les défenses restent sur leur planète et prennent part à chaque combat qui s'y livre. Elles se construisent au Dock orbital, ne se déplacent pas et ne sont jamais pillées. Les missiles se stockent à part, dans l'Arsenal balistique : les Ogives longue portée détruisent les défenses d'une planète ennemie sans engager de flotte, les Contre-ogives abattent celles qui visent la vôtre.
 {.is-info}
 
 ## Pages de cette rubrique
@@ -57,7 +57,7 @@ def index(lang):
 - [Déroulement d'un combat](/fr/combat/how-combat-works)'''
     return '''# Defense
 
-> **In short**: defenses stay on their planet and take part in every battle fought there. They are built at the Orbital Dock, never move and are never plundered. Missiles are stored apart, in the Ballistic Arsenal: Long-Range Warheads destroy an enemy planet's defenses without sending a fleet, Interception Missiles shoot down the ones aimed at yours.
+> **In short**: defenses stay on their planet and take part in every battle fought there. They are built at the Orbital Dock, never move and are never plundered. Missiles are stored apart, in the Ballistic Arsenal: Long-Range Warheads destroy an enemy planet's defenses without sending a fleet, Anti-Ballistic Missiles shoot down the ones aimed at yours.
 {.is-info}
 
 ## Pages in this section
@@ -123,7 +123,7 @@ def defenses(lang):
 1. Les défenses se construisent au **Dock orbital**, sur une planète ou sur une lune qui en possède un.
 2. Pendant l'agrandissement du Dock orbital, **aucune commande** de défense n'est acceptée.
 3. Les défenses ont **leur propre file**, distincte de celle des vaisseaux : les deux avancent en même temps. La file accepte **{QUEUE_FREE} commandes** (**{QUEUE_PREMIUM}** avec le Premium), celle en cours comprise (voir [Files de construction](/fr/economy/build-queue)).
-4. À la commande, la planète doit avoir les ressources de **toute la quantité**. Chaque unité est ensuite payée au moment où elle entre en production ; si l'unité suivante ne peut plus être payée, la commande s'arrête là.
+4. **Paiement unité par unité** : chaque unité est payée au moment où elle entre en production. À la commande, si le Dock orbital est libre, la planète doit seulement pouvoir payer **la première unité** ; une commande placée derrière une autre, ou des unités ajoutées à une commande, ne demandent **aucun stock** sur le moment (règle du 2 décembre 2026). Si la planète ne peut pas payer une unité quand vient son tour, la commande s'arrête là. La file affiche le temps restant de l'unité en cours.
 5. Commander une défense déjà en attente dans la file l'ajoute à cette commande, sans prendre de place supplémentaire.
 6. **Durée d'une unité**, en secondes, jamais moins d'une seconde :
 $$t = \\frac{{T}}{{(1 + D) \\times 2^{{A}}}} \\div v$$
@@ -144,7 +144,7 @@ $$t = \\frac{{T}}{{(1 + D) \\times 2^{{A}}}} \\div v$$
 ## Exemple chiffré
 
 **Commander {q} Projecteurs balistiques avec un Dock orbital niveau {dock}** (Assembleur moléculaire 0, vitesse ×1)
-- Coût : {q} × {N(bp[4][0])} = **{N(q * bp[4][0])} métal**, à avoir sur la planète au moment de la commande ; **{N(q * points(bp))} points** militaires une fois construits.
+- Coût : {q} × {N(bp[4][0])} = **{N(q * bp[4][0])} métal**, payés {N(bp[4][0])} par {N(bp[4][0])} à chaque unité lancée (seule la première doit être en stock si le Dock est libre) ; **{N(q * points(bp))} points** militaires une fois construits.
 - Une unité : {N(bp[8])} / (1 + {dock}) = **{N(t1)} secondes**.
 - La commande entière : {q} × {N(t1)} = {N(tot)} secondes, soit **{dur(tot, lang)}**.
 
@@ -180,7 +180,7 @@ Chaque niveau d'Assembleur moléculaire divise encore ces durées par deux.
 ## Pièges fréquents
 
 - **Le Dock orbital bloque les commandes pendant son agrandissement** : lancez vos défenses avant de l'agrandir.
-- **Une grosse commande peut s'arrêter en route** : chaque unité est payée à son tour. Si vous dépensez les ressources ailleurs entre-temps, la commande s'arrête à la dernière unité payée.
+- **Une grosse commande peut s'arrêter en route** : chaque unité est payée à son tour, et le jeu accepte une commande que le stock ne couvre pas encore. Si les ressources ne sont pas là quand vient le tour d'une unité (dépensées ailleurs, transport en retard), la commande s'arrête à la dernière unité payée.
 - **Le Frappe-orbital est l'ennemi des défenses** : il a un tir rapide contre presque toutes. Face à lui, l'Éjecteur à plasma et les deux boucliers résistent le mieux.
 - **Les défenses ne rapportent rien à l'attaquant** : elles ne laissent pas de champ de ruines par défaut. Une planète très défendue coûte cher à attaquer sans rien rendre en débris.
 
@@ -207,7 +207,7 @@ Chaque niveau d'Assembleur moléculaire divise encore ces durées par deux.
 1. Defenses are built at the **Orbital Dock**, on a planet or on a moon that has one.
 2. While the Orbital Dock is being upgraded, **no defense order** is accepted.
 3. Defenses have **their own queue**, separate from the ships' queue: both run at the same time. The queue holds **{QUEUE_FREE} orders** (**{QUEUE_PREMIUM}** with Premium), the running one included (see [Build queues](/en/economy/build-queue)).
-4. When you order, the planet must hold the resources for **the whole quantity**. Each unit is then paid when it enters production; if the next unit can no longer be paid, the order stops there.
+4. **Paid unit by unit**: each unit is paid when it enters production. When you order, if the Orbital Dock is idle, the planet only needs to afford **the first unit**; an order placed behind another one, or units added to an order, need **no stock** at that moment (rule of December 2, 2026). If the planet cannot pay for a unit when its turn comes, the order stops there. The queue shows the time left on the unit in production.
 5. Ordering a defense that is already waiting in the queue adds to that order, without taking another queue slot.
 6. **Time per unit**, in seconds, never less than one second:
 $$t = \\frac{{T}}{{(1 + D) \\times 2^{{A}}}} \\div v$$
@@ -228,7 +228,7 @@ $$t = \\frac{{T}}{{(1 + D) \\times 2^{{A}}}} \\div v$$
 ## Worked example
 
 **Ordering {q} Ballistic Projectors with an Orbital Dock at level {dock}** (Molecular Assembler 0, speed ×1)
-- Cost: {q} × {N(bp[4][0])} = **{N(q * bp[4][0])} metal**, to be on the planet when you order; **{N(q * points(bp))} military points** once built.
+- Cost: {q} × {N(bp[4][0])} = **{N(q * bp[4][0])} metal**, paid {N(bp[4][0])} at a time as each unit starts (only the first must be in stock if the Dock is idle); **{N(q * points(bp))} military points** once built.
 - One unit: {N(bp[8])} / (1 + {dock}) = **{N(t1)} seconds**.
 - The whole order: {q} × {N(t1)} = {N(tot)} seconds, that is **{dur(tot, lang)}**.
 
@@ -266,7 +266,7 @@ Ship names are provisional English translations: the game still shows French nam
 ## Common pitfalls
 
 - **The Orbital Dock blocks orders while it is upgraded**: queue your defenses before upgrading it.
-- **A large order can stop halfway**: each unit is paid in turn. If you spend the resources elsewhere meanwhile, the order stops at the last unit paid.
+- **A large order can stop halfway**: each unit is paid in turn, and the game accepts an order the stock does not cover yet. If the resources are not there when a unit's turn comes (spent elsewhere, a late transport), the order stops at the last unit paid.
 - **The Orbital Striker is the bane of defenses**: it has rapid fire against almost all of them. Against it, the Plasma Ejector and the two shields hold best.
 - **Defenses give the attacker nothing**: by default they leave no debris field. A heavily defended planet is costly to attack and gives nothing back in debris.
 
@@ -332,7 +332,7 @@ def domes(lang):
 - Un Cuirassé (attaque {N(bs)}) passe le seuil : {N(shots)} tirs vident le bouclier, les suivants entament la coque.
 
 **Le même Dôme face aux Ogives longue portée**
-- Résistance : {N(ds)} + {N(dh)} = **{N(resilience(d))}**. Une Ogive fait {N(wh)} dégâts sans recherche : il en faut **{need}** qui passent les Intercepteurs.
+- Résistance : {N(ds)} + {N(dh)} = **{N(resilience(d))}**. Une Ogive fait {N(wh)} dégâts sans recherche : il en faut **{need}** qui passent les Contre-ogives.
 - Avec Champs de Protection 6 et Métallurgie Avancée 6 chez le défenseur, la résistance monte à {N(sh4)} : il faut **{need0}** Ogives à un tireur sans recherche, mais **{need6}** à un tireur à Systèmes Offensifs 4 ({N(warhead_damage(4, 1))} par Ogive).
 
 ## Données détaillées
@@ -378,7 +378,7 @@ La durée de base est divisée par (1 + niveau du Dock orbital) et par 2 à chaq
 > Ship names are provisional English translations: the game still shows French names (see the [glossary](/en/getting-started/glossary)).
 
 **The same Dome against Long-Range Warheads**
-- Toughness: {N(ds)} + {N(dh)} = **{N(resilience(d))}**. A Warhead deals {N(wh)} damage with no research: it takes **{need}** that get past the Interception Missiles.
+- Toughness: {N(ds)} + {N(dh)} = **{N(resilience(d))}**. A Warhead deals {N(wh)} damage with no research: it takes **{need}** that get past the Anti-Ballistic Missiles.
 - With Shielding Technology 6 and Armor Technology 6 on the defender's side, toughness rises to {N(sh4)}: a shooter with no research needs **{need0}** Warheads, but one at Weapon Systems 4 ({N(warhead_damage(4, 1))} per Warhead) needs **{need6}**.
 
 ## Detailed data
@@ -453,8 +453,8 @@ def missiles(lang):
         cc = silo_cost(L)
         cum = [a + b for a, b in zip(cum, cc)]
         st_rows.append([L, *[N(x) for x in cc], N(silo_slots(L)), N(silo_slots(L) // 2), N(silo_slots(L))])
-    stt = table(['Niveau', 'Métal', 'Cristal', 'Hydrogène', 'Cases', 'Ogives au plus', 'Intercepteurs au plus'] if fr else
-                ['Level', 'Metal', 'Crystal', 'Hydrogen', 'Slots', 'Warheads at most', 'Interception Missiles at most'], st_rows)
+    stt = table(['Niveau', 'Métal', 'Cristal', 'Hydrogène', 'Cases', 'Ogives au plus', 'Contre-ogives au plus'] if fr else
+                ['Level', 'Metal', 'Crystal', 'Hydrogen', 'Slots', 'Warheads at most', 'Anti-Ballistic Missiles at most'], st_rows)
     rg_rows = [[d, N(missile_range(d)), dur(flight(missile_range(d)), lang)] for d in range(1, 11)]
     rgt = table(['Moteur Magnétique', 'Portée (systèmes)', 'Vol jusqu\'à la limite'] if fr else
                 ['Impulse Drive', 'Range (systems)', 'Flight to the limit'], rg_rows)
@@ -466,7 +466,7 @@ def missiles(lang):
     if fr:
         return f'''# Missiles
 
-> **En bref** : les missiles se stockent dans l'Arsenal balistique. Les **Ogives longue portée** détruisent les défenses d'une planète ennemie de la même galaxie sans engager de flotte ; leur portée dépend du Moteur Magnétique. Les **Intercepteurs** abattent automatiquement, une pour une, les Ogives qui visent votre planète. Les missiles ne prennent jamais part aux combats de flottes.
+> **En bref** : les missiles se stockent dans l'Arsenal balistique. Les **Ogives longue portée** détruisent les défenses d'une planète ennemie de la même galaxie sans engager de flotte ; leur portée dépend du Moteur Magnétique. Les **Contre-ogives** abattent automatiquement, une pour une, les Ogives qui visent votre planète. Les missiles ne prennent jamais part aux combats de flottes.
 {{.is-info}}
 
 {box(lang, "la limite d'attaques, qui compte aussi les salves de missiles, peut être différente selon l'univers.", '', (f'{ATTACKS} attaques par {WINDOW_H} h', ''), (f'{ATTACKS} attaques par {WINDOW_H} h', ''))}
@@ -476,13 +476,13 @@ def missiles(lang):
 ## Règles
 
 ### L'Arsenal balistique
-1. Les missiles sont stockés dans l'**Arsenal balistique**, qui offre **{SLOTS_PER_LEVEL} cases par niveau** (niveau {SILO_MAX} au plus). Il ne se construit que sur une planète.
-2. Un **Intercepteur** occupe **{ic[11]} case**, une **Ogive longue portée** en occupe **{wh[11]}**.
+1. Les missiles sont stockés dans l'**Arsenal balistique**, qui offre **{SLOTS_PER_LEVEL} cases par niveau** (sans niveau maximal depuis le 8 novembre 2026). Il ne se construit que sur une planète.
+2. Une **Contre-ogive** occupe **{ic[11]} case**, une **Ogive longue portée** en occupe **{wh[11]}**.
 3. Les missiles en file d'attente ou en construction comptent déjà : une commande qui ne tiendrait pas dans les cases libres est refusée avant toute dépense.
 4. Les missiles n'occupent aucune case de la planète. Seul l'Arsenal lui-même occupe une case par niveau.
 5. Démolir un niveau d'Arsenal alors qu'il est plein ne détruit aucun missile ; vous ne pouvez simplement plus en commander.
 6. Les missiles ne tirent jamais pendant un combat, ne comptent pas dans la puissance défensive de la planète et ne peuvent pas être détruits par une salve.
-7. **Points** : comme les défenses, 1 point par tranche de 1 000 ressources, dans les points militaires, tant qu'ils sont au silo. Un missile tiré, ou un Intercepteur consommé, sort de vos points.
+7. **Points** : comme les défenses, 1 point par tranche de 1 000 ressources, dans les points militaires, tant qu'ils sont au silo. Un missile tiré, ou une Contre-ogive consommée, sort de vos points.
 
 ### Portée et vol
 8. **Portée** : avec le Moteur Magnétique au niveau $N$, une Ogive atteint toute planète située à au plus $5 \\times N - 1$ systèmes, **dans la même galaxie** seulement.
@@ -494,13 +494,13 @@ def missiles(lang):
 ### Cibles et restrictions
 12. Une salve part d'une planète et vise une **planète** : jamais une lune, ni une case vide, ni l'une de vos planètes.
 13. Interdit sur un membre de votre alliance, sur un joueur **en mode vacances** et sur un joueur protégé ([Protection des débutants](/fr/players/beginner-protection)). Vous ne pouvez pas tirer pendant vos propres vacances.
-14. Une salve **compte comme une attaque** dans la [limite d'attaques](/fr/players/attack-limit) sur le joueur visé. Comme elle ne se rappelle pas, le créneau est consommé.
+14. Une salve **compte comme une attaque** dans la [limite d'attaques](/fr/players/attack-limit) sur le joueur visé. Comme elle ne se rappelle pas, le créneau est consommé. La limite est doublée quand vos deux alliances sont en guerre.
 15. Tirer **met fin à votre propre protection de nouveau joueur**, définitivement.
 16. Une planète abandonnée peut être visée : personne ne la défend, la limite d'attaques ne s'applique pas.
 17. Pendant une **maintenance**, aucun tir n'est accepté ; une salve déjà en vol arrive normalement.
 
 ### À l'impact
-18. **Interception** : chaque Intercepteur de la planète visée abat **une Ogive**, automatiquement, avant tout dégât. Il est consommé.
+18. **Interception** : chaque Contre-ogive de la planète visée abat **une Ogive**, automatiquement, avant tout dégât. Elle est consommée.
 19. **Dégâts** : chaque Ogive qui passe apporte $12\\,000 \\times (1 + 0{{,}}1 \\times S)$ dégâts, mis en commun pour toute la salve (arrondi à l'inférieur).
    - $S$ : niveau de Systèmes Offensifs du tireur.
 20. **Résistance** d'une défense : son bouclier + sa coque de combat, avec les recherches et bonus du défenseur (voir [Liste des défenses](/fr/defense/defenses), règle 8).
@@ -508,14 +508,14 @@ def missiles(lang):
 22. Une défense n'est détruite qu'**entière**. Sur chaque ligne, la salve détruit autant d'unités que ses dégâts restants en paient ; si elle ne peut plus en payer une seule, elle passe à la ligne suivante, moins résistante. Ce qui reste à la fin est perdu.
 23. Une salve **ne détruit que des défenses** : jamais les bâtiments, la flotte en orbite, les ressources ni les missiles du silo.
 24. Les défenses détruites par une Ogive sont **perdues définitivement** : pas de reconstruction gratuite. Leurs points sont retirés.
-25. Le tireur et le défenseur reçoivent un rapport : Ogives tirées, interceptées, arrivées, défenses touchées et planète d'origine.
+25. Le tireur et le défenseur reçoivent un rapport : Ogives tirées, interceptées, arrivées, défenses touchées et planète d'origine. Le destinataire peut partager son rapport de frappe dans le canal de l'alliance, comme un rapport de combat.
 26. Certains talents de dynastie modifient la portée, la capacité de l'Arsenal, les dégâts et l'interception (voir [Dynastie et talents](/fr/dynasty)).
 
 ## Exemple chiffré
 
 **Remplir un Arsenal balistique niveau {lvl}**
 - Capacité : {lvl} × {SLOTS_PER_LEVEL} = **{N(silo_slots(lvl))} cases**.
-- {nwh} Intercepteurs ({nwh} cases) + {nwh} Ogives longue portée ({nwh * wh[11]} cases) = {nwh + nwh * wh[11]} : l'Arsenal est plein.
+- {nwh} Contre-ogives ({nwh} cases) + {nwh} Ogives longue portée ({nwh * wh[11]} cases) = {nwh + nwh * wh[11]} : l'Arsenal est plein.
 - Coût des {nwh} Ogives : {N(nwh * wh[4][0])} métal, {N(nwh * wh[4][1])} cristal, {N(nwh * wh[4][2])} hydrogène, soit {N(nwh * points(wh))} points militaires, retirés quand elles partent.
 
 **Portée et vol** (Moteur Magnétique {drive})
@@ -524,8 +524,8 @@ def missiles(lang):
 - De [{o2[0]}:{o2[1]}:{o2[2]}] vers [{o2[0]}:{t2[1]}:{t2[2]}] : l'anneau passe par 98, 99, 1, 2, 3, soit **{dist2} systèmes**, à portée dès le Moteur Magnétique 2 ; vol de {dur(flight(dist2), lang)}.
 - Vers [4:40:8] : autre galaxie, **hors de portée**.
 
-**Une salve de {fired} Ogives** tirée avec Systèmes Offensifs {so}, sur une planète qui a {icp} Intercepteurs, 1 Dôme protecteur, 2 Éjecteurs à plasma et 40 Projecteurs balistiques (défenseur à Champs de Protection {shd} et Métallurgie Avancée {arm})
-- Interception : {icp} Ogives abattues, **{impacting} arrivent**. Les {icp} Intercepteurs sont consommés.
+**Une salve de {fired} Ogives** tirée avec Systèmes Offensifs {so}, sur une planète qui a {icp} Contre-ogives, 1 Dôme protecteur, 2 Éjecteurs à plasma et 40 Projecteurs balistiques (défenseur à Champs de Protection {shd} et Métallurgie Avancée {arm})
+- Interception : {icp} Ogives abattues, **{impacting} arrivent**. Les {icp} Contre-ogives sont consommées.
 - Dégâts : {impacting} × 12 000 × {n(1 + 0.1 * so, lang)} = **{N(pool)}**.
 - Résistances : Dôme {N(res['protective_dome'])}, Éjecteur à plasma {N(res['plasma_ejector'])}, Projecteur balistique {N(res['ballistic_projector'])}.
 - Sans cible désignée : {('; ' if not fr else ' ; ').join(s1)}. Les Éjecteurs (il faudrait {N(res['plasma_ejector'])}) sont sautés. Bilan : **{killed_txt(k1)}**, {N(left1)} dégâts perdus.
@@ -537,11 +537,11 @@ def missiles(lang):
 
 {mt}
 
-Les dégâts sont ceux d'une Ogive sans recherche (règle 19). Un Intercepteur ne fait aucun dégât : il ne sert qu'à abattre une Ogive. Le Moteur Magnétique 1 requis pour les Ogives donne déjà une portée de {missile_range(1)} systèmes.
+Les dégâts sont ceux d'une Ogive sans recherche (règle 19). Une Contre-ogive ne fait aucun dégât : elle ne sert qu'à abattre une Ogive. Le Moteur Magnétique 1 requis pour les Ogives donne déjà une portée de {missile_range(1)} systèmes.
 
 ### Arsenal balistique
 
-Prérequis : Dock orbital 1. Le coût double à chaque niveau.
+Prérequis : Dock orbital 1. Le coût double à chaque niveau. L'Arsenal n'a plus de niveau maximal : le tableau s'arrête au niveau {SILO_MAX}.
 
 {stt}
 
@@ -559,13 +559,13 @@ Sur Redline, une galaxie compte 99 systèmes : par le plus court côté de l'ann
 
 ## Pièges fréquents
 
-- **« Intercepteurs » n'est pas l'« Intercepteur »** : le missile (pluriel) et le vaisseau de combat (singulier) n'ont rien à voir.
+- **Les Contre-ogives ne sont pas l'Intercepteur** : le missile et le vaisseau de combat n'ont rien à voir. Les Contre-ogives s'appelaient « Intercepteurs » avant le 15/11/2026.
 - **Pas de missile entre galaxies** : la portée ne compte que les systèmes de votre galaxie.
 - **Le Dôme part en premier** : sans cible désignée, la défense la plus résistante est frappée d'abord. Désignez une cible si vous visez autre chose.
 - **Une salve trop faible passe à côté** : une Ogive seule ne détruit pas un Dôme sans recherche ; ses dégâts vont aux défenses suivantes.
 - **Une salve coûte un créneau d'attaque** : elle compte dans la limite d'attaques sur le joueur, même si elle ne détruit rien.
 - **Fin de la protection de nouveau joueur** : votre première salve y met fin, comme une attaque de flotte.
-- **Les missiles ne défendent pas contre les flottes** : seuls les Intercepteurs servent en défense, et uniquement contre les Ogives.
+- **Les missiles ne défendent pas contre les flottes** : seules les Contre-ogives servent en défense, et uniquement contre les Ogives.
 
 ## Pages liées
 
@@ -577,7 +577,7 @@ Sur Redline, une galaxie compte 99 systèmes : par le plus court côté de l'ann
 - [Maintenance](/fr/misc/maintenance)'''
     return f'''# Missiles
 
-> **In short**: missiles are stored in the Ballistic Arsenal. **Long-Range Warheads** destroy the defenses of an enemy planet in the same galaxy without sending a fleet; their range depends on the Impulse Drive. **Interception Missiles** automatically shoot down, one for one, the Warheads aimed at your planet. Missiles never take part in fleet battles.
+> **In short**: missiles are stored in the Ballistic Arsenal. **Long-Range Warheads** destroy the defenses of an enemy planet in the same galaxy without sending a fleet; their range depends on the Impulse Drive. **Anti-Ballistic Missiles** automatically shoot down, one for one, the Warheads aimed at your planet. Missiles never take part in fleet battles.
 {{.is-info}}
 
 {box(lang, '', 'the attack limit, which also counts missile salvos, may differ from one universe to another.', ('', f'{ATTACKS} attacks per {WINDOW_H} h'), ('', f'{ATTACKS} attacks per {WINDOW_H} h'))}
@@ -587,13 +587,13 @@ Sur Redline, une galaxie compte 99 systèmes : par le plus court côté de l'ann
 ## Rules
 
 ### The Ballistic Arsenal
-1. Missiles are stored in the **Ballistic Arsenal**, which offers **{SLOTS_PER_LEVEL} slots per level** (level {SILO_MAX} at most). It can only be built on a planet.
-2. An **Interception Missile** takes **{ic[11]} slot**, a **Long-Range Warhead** takes **{wh[11]}**.
+1. Missiles are stored in the **Ballistic Arsenal**, which offers **{SLOTS_PER_LEVEL} slots per level** (no maximum level since November 8, 2026). It can only be built on a planet.
+2. An **Anti-Ballistic Missile** takes **{ic[11]} slot**, a **Long-Range Warhead** takes **{wh[11]}**.
 3. Missiles in the queue or under construction already count: an order that would not fit in the free slots is refused before anything is spent.
 4. Missiles take no planet fields. Only the Arsenal itself takes one field per level.
 5. Demolishing an Arsenal level while it is full destroys no missile; you just cannot order more.
 6. Missiles never fire during a battle, do not count towards the planet's defensive power and cannot be destroyed by a salvo.
-7. **Points**: like defenses, 1 point per 1,000 resources, in military points, while they sit in the silo. A missile fired, or an Interception Missile spent, leaves your points.
+7. **Points**: like defenses, 1 point per 1,000 resources, in military points, while they sit in the silo. A missile fired, or an Anti-Ballistic Missile spent, leaves your points.
 
 ### Range and flight
 8. **Range**: with the Impulse Drive at level $N$, a Warhead reaches any planet at most $5 \\times N - 1$ systems away, **in the same galaxy** only.
@@ -605,13 +605,13 @@ Sur Redline, une galaxie compte 99 systèmes : par le plus court côté de l'ann
 ### Targets and restrictions
 12. A salvo leaves from a planet and targets a **planet**: never a moon, an empty slot or one of your own planets.
 13. Forbidden against a member of your alliance, a player **in vacation mode** and a protected player ([Beginner protection](/en/players/beginner-protection)). You cannot fire during your own vacation.
-14. A salvo **counts as an attack** in the [attack limit](/en/players/attack-limit) on the targeted player. Since it cannot be recalled, the slot is spent.
+14. A salvo **counts as an attack** in the [attack limit](/en/players/attack-limit) on the targeted player. Since it cannot be recalled, the slot is spent. The limit is doubled when your two alliances are at war.
 15. Firing **ends your own new-player protection**, for good.
 16. An abandoned planet can be targeted: nobody defends it, and the attack limit does not apply.
 17. During **maintenance**, no launch is accepted; a salvo already in flight lands normally.
 
 ### On impact
-18. **Interception**: each Interception Missile on the target planet shoots down **one Warhead**, automatically, before any damage. It is spent.
+18. **Interception**: each Anti-Ballistic Missile on the target planet shoots down **one Warhead**, automatically, before any damage. It is spent.
 19. **Damage**: each Warhead that gets through brings $12{{,}}000 \\times (1 + 0.1 \\times S)$ damage, pooled for the whole salvo (rounded down).
    - $S$: the shooter's Weapon Systems level.
 20. **Toughness** of a defense: its shield + its combat hull, with the defender's research and bonuses (see [Defenses list](/en/defense/defenses), rule 8).
@@ -619,14 +619,14 @@ Sur Redline, une galaxie compte 99 systèmes : par le plus court côté de l'ann
 22. A defense is only destroyed **whole**. On each line, the salvo destroys as many units as its remaining damage pays for; if it cannot pay for a single one, it moves on to the next, less tough line. Whatever is left at the end is lost.
 23. A salvo **only destroys defenses**: never buildings, the fleet in orbit, resources or the missiles in the silo.
 24. Defenses destroyed by a Warhead are **lost for good**: no free rebuild. Their points are removed.
-25. Both the shooter and the defender get a report: Warheads fired, intercepted, landed, defenses hit and planet of origin.
+25. Both the shooter and the defender get a report: Warheads fired, intercepted, landed, defenses hit and planet of origin. Its recipient can share a strike report in the alliance channel, like a battle report.
 26. Some dynasty talents change the range, the Arsenal capacity, the damage and the interception (see [Dynasty and talents](/en/dynasty)).
 
 ## Worked example
 
 **Filling a level {lvl} Ballistic Arsenal**
 - Capacity: {lvl} × {SLOTS_PER_LEVEL} = **{N(silo_slots(lvl))} slots**.
-- {nwh} Interception Missiles ({nwh} slots) + {nwh} Long-Range Warheads ({nwh * wh[11]} slots) = {nwh + nwh * wh[11]}: the Arsenal is full.
+- {nwh} Anti-Ballistic Missiles ({nwh} slots) + {nwh} Long-Range Warheads ({nwh * wh[11]} slots) = {nwh + nwh * wh[11]}: the Arsenal is full.
 - Cost of the {nwh} Warheads: {N(nwh * wh[4][0])} metal, {N(nwh * wh[4][1])} crystal, {N(nwh * wh[4][2])} hydrogen, that is {N(nwh * points(wh))} military points, removed when they leave.
 
 **Range and flight** (Impulse Drive {drive})
@@ -635,8 +635,8 @@ Sur Redline, une galaxie compte 99 systèmes : par le plus court côté de l'ann
 - From [{o2[0]}:{o2[1]}:{o2[2]}] to [{o2[0]}:{t2[1]}:{t2[2]}]: the ring goes through 98, 99, 1, 2, 3, that is **{dist2} systems**, in range from Impulse Drive 2; flight of {dur(flight(dist2), lang)}.
 - To [4:40:8]: another galaxy, **out of range**.
 
-**A salvo of {fired} Warheads** fired with Weapon Systems {so}, at a planet holding {icp} Interception Missiles, 1 Protective Dome, 2 Plasma Ejectors and 40 Ballistic Projectors (defender at Shielding Technology {shd} and Armor Technology {arm})
-- Interception: {icp} Warheads shot down, **{impacting} land**. The {icp} Interception Missiles are spent.
+**A salvo of {fired} Warheads** fired with Weapon Systems {so}, at a planet holding {icp} Anti-Ballistic Missiles, 1 Protective Dome, 2 Plasma Ejectors and 40 Ballistic Projectors (defender at Shielding Technology {shd} and Armor Technology {arm})
+- Interception: {icp} Warheads shot down, **{impacting} land**. The {icp} Anti-Ballistic Missiles are spent.
 - Damage: {impacting} × 12,000 × {n(1 + 0.1 * so, lang)} = **{N(pool)}**.
 - Toughness: Dome {N(res['protective_dome'])}, Plasma Ejector {N(res['plasma_ejector'])}, Ballistic Projector {N(res['ballistic_projector'])}.
 - No designated target: {('; ' if not fr else ' ; ').join(s1)}. The Ejectors (one would take {N(res['plasma_ejector'])}) are skipped. Result: **{killed_txt(k1)}**, {N(left1)} damage lost.
@@ -648,11 +648,11 @@ Sur Redline, une galaxie compte 99 systèmes : par le plus court côté de l'ann
 
 {mt}
 
-Damage is that of one Warhead with no research (rule 19). An Interception Missile deals no damage: it only shoots down a Warhead. The Impulse Drive 1 required for Warheads already gives a range of {missile_range(1)} systems.
+Damage is that of one Warhead with no research (rule 19). An Anti-Ballistic Missile deals no damage: it only shoots down a Warhead. The Impulse Drive 1 required for Warheads already gives a range of {missile_range(1)} systems.
 
 ### Ballistic Arsenal
 
-Requirement: Orbital Dock 1. The cost doubles at each level.
+Requirement: Orbital Dock 1. The cost doubles at each level. The Arsenal no longer has a maximum level: the table stops at level {SILO_MAX}.
 
 {stt}
 
@@ -670,13 +670,13 @@ On Redline a galaxy has 99 systems: the short way round the ring, none is more t
 
 ## Common pitfalls
 
-- **"Interception Missile" is not the "Interceptor"**: the missile and the combat ship have nothing in common. The game shows the missile as "Interceptors".
+- **Anti-Ballistic Missiles are not the Interceptor**: the missile and the combat ship have nothing in common. The game called these missiles "Interceptors" until 15/11/2026.
 - **No missile across galaxies**: range only counts systems in your own galaxy.
 - **The Dome goes first**: without a designated target, the toughest defense is hit first. Designate a target if you are after something else.
 - **A salvo too weak goes past**: a single Warhead does not destroy a Dome with no research; its damage goes to the next defenses.
 - **A salvo costs an attack slot**: it counts in the attack limit on the player, even if it destroys nothing.
 - **End of new-player protection**: your first salvo ends it, just like a fleet attack.
-- **Missiles do not defend against fleets**: only Interception Missiles help in defense, and only against Warheads.
+- **Missiles do not defend against fleets**: only Anti-Ballistic Missiles help in defense, and only against Warheads.
 
 ## Related pages
 

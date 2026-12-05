@@ -4,7 +4,7 @@ cap = storage(2) + 10000
 hours = cap / 1366
 def body(lang):
     N = lambda x: n(x, lang)
-    rows = [[l, N(storage(l)), N(1000*2**(l-1)), f'{N(1000*2**(l-1))} / {N(500*2**(l-1))}', f'{N(1000*2**(l-1))} / {N(1000*2**(l-1))}'] for l in range(1,21)]
+    rows = [[l, N(storage(l)), N(1000*2**(l-1)), f'{N(1000*2**(l-1))} / {N(500*2**(l-1))}', f'{N(1000*2**(l-1))} / {N(1000*2**(l-1))}'] for l in range(1,26)]
     H = f'{hours:.1f}'.replace('.', ',') if lang=='fr' else f'{hours:.1f}'
     if lang == 'fr':
         return f'''# Le stockage
@@ -17,17 +17,17 @@ def body(lang):
 ## Règles
 
 1. Chaque planète a une **capacité par ressource** : métal, cristal, hydrogène.
-2. La **Base planetaire** fournit **10 000** de capacité pour chaque ressource. Une **lune**, qui n'a ni Base planetaire ni entrepôts, stocke elle aussi 10 000 de chaque ressource.
-3. Chaque entrepôt ajoute sa capacité à une ressource : **Dépôt d'alliages** (métal), **Chambre cristalline** (cristal), **Citerne d'hydrogène** (hydrogène). Au niveau N, il contient 5 000 × partie entière(2,5 × e^(20 × N / 33)), jusqu'au niveau 20.
-4. La production remplit l'entrepôt **jusqu'à sa capacité, jamais au-delà**. Quand le stock **atteint** la capacité, la **production de cette ressource s'arrête** ; elle reprend dès que le stock repasse en dessous.
+2. La **Base planétaire** fournit **10 000** de capacité pour chaque ressource. Une **lune**, qui n'a ni Base planétaire ni entrepôts, stocke elle aussi 10 000 de chaque ressource.
+3. Chaque entrepôt ajoute sa capacité à une ressource : **Dépôt d'alliages** (métal), **Chambre cristalline** (cristal), **Citerne d'hydrogène** (hydrogène). Au niveau N, il contient 5 000 × partie entière(2,5 × e^(20 × N / 33)), sans niveau maximal.
+4. La production remplit l'entrepôt **jusqu'à sa capacité, jamais au-delà**. Quand le stock **atteint** la capacité, la **production de cette ressource s'arrête** ; elle reprend dès que le stock repasse en dessous. Certains talents de dynastie gardent une partie de cette production ou la convertissent en une autre ressource (voir [Dynastie et talents](/fr/dynasty)).
 5. Un stock **au-dessus** de la capacité reste entièrement utilisable : construction, recherche, chantier, transport.
-6. Le **Centre logistique** agrandit la capacité de **10 % par niveau**, jusqu'à +100 % au niveau 10 (voir [Modulateur planétaire et Centre logistique](/fr/economy/terraformer-and-logistics)).
-7. Le talent d'alliance **Entrepôts fédérés** ajoute **10 %** de capacité par niveau (2 niveaux), et certains talents de dynastie en ajoutent aussi.
-8. Ces bonus **s'additionnent** : ils ne se multiplient pas entre eux. Ils s'appliquent à toute la capacité de la planète, **les 10 000 de la Base planetaire compris**.
+6. Le **Centre logistique** agrandit la capacité de **10 % par niveau**, sans plafond (voir [Modulateur planétaire et Centre logistique](/fr/economy/terraformer-and-logistics)).
+7. Le talent d'alliance **Entrepôts fédérés** ajoute **10 %** de capacité par niveau (2 niveaux) ; certains talents de dynastie et l'équipement de l'Arsenal en ajoutent aussi.
+8. Ces bonus **s'additionnent** : ils ne se multiplient pas entre eux. Ils s'appliquent à toute la capacité de la planète, **les 10 000 de la Base planétaire compris**.
 
 ## Exemple chiffré
 
-Dépôt d'alliages niveau 2 : 40 000, plus 10 000 de la Base planetaire, soit **{N(cap)} métal**. Avec une production de 1 366 métal par heure, un stock vide est plein en {N(cap)} / 1 366 = **{H} heures**.
+Dépôt d'alliages niveau 2 : 40 000, plus 10 000 de la Base planétaire, soit **{N(cap)} métal**. Avec une production de 1 366 métal par heure, un stock vide est plein en {N(cap)} / 1 366 = **{H} heures**.
 
 Ajoutez un Centre logistique niveau 3 (+30 %) et Entrepôts fédérés niveau 2 (+20 %) :
 - Bonus total : 30 % + 20 % = **+50 %** (et non 1,3 × 1,2).
@@ -35,7 +35,7 @@ Ajoutez un Centre logistique niveau 3 (+30 %) et Entrepôts fédérés niveau 2 
 
 ## Données détaillées
 
-Capacité d'un entrepôt au niveau N, sans la Base planetaire ni les bonus, et coût pour atteindre ce niveau (métal / cristal) :
+Capacité d'un entrepôt au niveau N, sans la Base planétaire ni les bonus, et coût pour atteindre ce niveau (métal / cristal), jusqu'au niveau 25 ; les niveaux suivants sont dans l'[annexe : les bâtiments niveau par niveau](/fr/economy/building-levels) :
 
 {table(['Niveau', 'Capacité', "Dépôt d'alliages (métal)", 'Chambre cristalline', "Citerne d'hydrogène"], rows)}
 
@@ -63,11 +63,11 @@ Capacité d'un entrepôt au niveau N, sans la Base planetaire ni les bonus, et c
 
 1. Each planet has a **capacity per resource**: metal, crystal, hydrogen.
 2. The **Planetary Base** provides **10,000** capacity for each resource. A **moon**, which has neither a Planetary Base nor storage buildings, also holds 10,000 of each resource.
-3. Each storage building adds its capacity to one resource: **Alloy Depot** (metal), **Crystal Chamber** (crystal), **Hydrogen Tank** (hydrogen). At level N it holds 5,000 × integer part(2.5 × e^(20 × N / 33)), up to level 20.
-4. Production fills storage **up to its capacity, never beyond**. When the stock **reaches** capacity, **production of that resource stops**; it resumes as soon as the stock drops below it.
+3. Each storage building adds its capacity to one resource: **Alloy Depot** (metal), **Crystal Chamber** (crystal), **Hydrogen Tank** (hydrogen). At level N it holds 5,000 × integer part(2.5 × e^(20 × N / 33)), with no maximum level.
+4. Production fills storage **up to its capacity, never beyond**. When the stock **reaches** capacity, **production of that resource stops**; it resumes as soon as the stock drops below it. Some dynasty talents keep part of that production or convert it into another resource (see [Dynasty and talents](/en/dynasty)).
 5. A stock **above** capacity stays fully usable: construction, research, shipyard, transport.
-6. The **Logistics Center** enlarges capacity by **10% per level**, up to +100% at level 10 (see [Planetary Modulator and Logistics Center](/en/economy/terraformer-and-logistics)).
-7. The **Federated warehouses** alliance talent adds **10%** capacity per level (2 levels), and some dynasty talents add more.
+6. The **Logistics Center** enlarges capacity by **10% per level**, with no ceiling (see [Planetary Modulator and Logistics Center](/en/economy/terraformer-and-logistics)).
+7. The **Federated warehouses** alliance talent adds **10%** capacity per level (2 levels); some dynasty talents and Arsenal gear add more.
 8. These bonuses **add up**: they do not multiply each other. They apply to the planet's whole capacity, **the Planetary Base's 10,000 included**.
 
 ## Worked example
@@ -80,7 +80,7 @@ Add a level 3 Logistics Center (+30%) and Federated warehouses level 2 (+20%):
 
 ## Detailed data
 
-Capacity of one storage building at level N, without the Planetary Base or bonuses, and cost to reach that level (metal / crystal):
+Capacity of one storage building at level N, without the Planetary Base or bonuses, and cost to reach that level (metal / crystal), up to level 25; higher levels are in the [appendix: buildings level by level](/en/economy/building-levels):
 
 {table(['Level', 'Capacity', 'Alloy Depot (metal)', 'Crystal Chamber', 'Hydrogen Tank'], rows)}
 

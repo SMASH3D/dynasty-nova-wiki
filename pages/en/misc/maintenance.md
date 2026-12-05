@@ -19,8 +19,8 @@ updated: "2026-10-02T16:38:50.439Z"
 ## Rules
 
 1. Maintenance is **announced** in advance by a banner.
-2. During the maintenance window, **espionage, attacks and missile strikes are suspended** for everyone, on every universe.
-3. **The rest of the game carries on**: production, constructions, research, transports.
+2. During the maintenance window, **espionage, attacks and missile strikes are suspended** for everyone, on every universe. So are moon destruction departures, grouped operation launches and opening a war declaration vote.
+3. **The rest of the game carries on**: production, constructions, research, transports, stationing, recycling and colonization.
 4. **Fleets in flight** arrive normally, including attacks launched before maintenance began: the battle does take place. Only new departures are blocked.
 
 ## Worked example

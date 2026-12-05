@@ -23,6 +23,7 @@ updated: "2026-10-15T18:54:51.824Z"
 2. **Conditions de départ**, toutes nécessaires :
    - aucune de vos flottes n'est en vol ;
    - aucun ordre n'est en cours : bâtiment, recherche, vaisseaux ou défenses ;
+   - aucune [Station de réparation](/fr/economy/repair-station) ne répare de vaisseaux ;
    - aucune attaque n'est en approche.
    Tant qu'une condition manque, le bouton est grisé et le jeu dit ce qu'il faut attendre.
 3. Au départ, chaque planète reçoit ce qu'elle a produit jusqu'à cet instant. Ensuite, la **production tombe à zéro** sur toutes vos planètes et lunes.
@@ -55,6 +56,7 @@ Vous partez le vendredi 18:00 :
 ## Pièges fréquents
 
 - **Préparez le départ** : faites rentrer vos flottes, laissez finir ou annulez vos ordres, sinon le départ est refusé.
+- **Les réparations en cours bloquent aussi le départ** : un joueur battu en défense ne peut pas s'abriter en vacances pendant que sa flotte est remise en état. Attendez la fin des réparations, ou abandonnez les vaisseaux en réparation depuis la page des vaisseaux de la planète : ils sont **perdus**, sans ressource rendue ni champ de débris, et vos points militaires baissent d'autant.
 - **Pas de départ sous la menace** : une attaque déjà lancée contre vous bloque le mode vacances.
 - **Les débris restent recyclables** : un champ de ruines au-dessus de votre planète peut être récupéré par d'autres pendant votre absence.
 - **Pas de production** : vos mines ne travaillent pas pendant les vacances.

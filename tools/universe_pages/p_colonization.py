@@ -40,11 +40,11 @@ def body(lang):
 
 ### À l'arrivée
 7. Le jeu vérifie à nouveau la place de colonie. Si vous n'en avez plus, ou si la position a été prise entre-temps, la flotte fait demi-tour et un rapport vous l'explique.
-8. **Un seul Pionnier spatial est consommé** : il devient la colonie. Les autres vaisseaux de la flotte, autres Pionniers compris, **restent sur la nouvelle colonie** et forment sa première flotte.
+8. **Un seul Pionnier spatial est consommé** : il devient la colonie. Les autres vaisseaux de la flotte, autres Pionniers compris, **restent sur la nouvelle colonie** et forment sa première flotte. Ils ne pourront en repartir qu'une fois un **Dock orbital** construit sur la colonie : aucune flotte ne quitte une planète qui n'en a pas.
 9. La cargaison de toute la flotte est déchargée sur la colonie : ce sont ses **ressources de départ**.
 10. Sur une position libre, la colonie démarre **sans aucun bâtiment**. Construisez d'abord la **Base Coloniale** (gratuite, 10 secondes) : aucun autre bâtiment ne peut être lancé avant elle. En attendant, la colonie stocke déjà 10 000 de chaque ressource.
 11. Sa taille et sa température dépendent de sa position, et elle profite du **bonus de position** (voir [Planètes](/fr/universe/planets)).
-12. Sur une planète **abandonnée**, vous reprenez **tout ce qui reste** : bâtiments, ressources, vaisseaux, défenses, et sa lune avec ce qu'elle porte. La dégradation s'arrête, la production reprend à votre profit (voir [Abandonner une colonie](/fr/universe/abandoning-a-planet)).
+12. Sur une planète **abandonnée**, vous reprenez **tout ce qui reste** : bâtiments, ressources, vaisseaux, défenses, et sa lune avec ce qu'elle porte. La **Base Coloniale** y est toujours debout : l'abandon ne la détruit jamais. La dégradation s'arrête, la production reprend à votre profit (voir [Abandonner une colonie](/fr/universe/abandoning-a-planet)).
 
 ## Exemple chiffré
 
@@ -62,7 +62,7 @@ Vous envoyez 2 Pionniers spatiaux chargés à plein vers une position libre déj
 
 {table(t_head, t_row)}
 
-Les niveaux pairs n'ajoutent pas de planète (le niveau 2 donne autant que le niveau 1).
+Les niveaux pairs n'ajoutent pas de planète (le niveau 2 donne autant que le niveau 1). La Cosmologie Appliquée n'a pas de niveau maximum.
 
 ### Le Pionnier spatial
 
@@ -72,7 +72,7 @@ Les niveaux pairs n'ajoutent pas de planète (le niveau 2 donne autant que le ni
 
 - **Espionnez avant de partir** : sans espionnage de la position, par vous ou votre alliance, la mission est refusée.
 - **Chargez la flotte** : la colonie n'a pas d'autres ressources que celles que vous apportez.
-- **Les escortes ne rentrent pas** : tout vaisseau envoyé avec le Pionnier reste sur la colonie.
+- **Les escortes ne rentrent pas** : tout vaisseau envoyé avec le Pionnier reste sur la colonie, bloqué tant qu'elle n'a pas de Dock orbital (Fabrique d'automates 2 d'abord).
 - **Une colonie de plus tous les deux niveaux** : vérifiez que vous avez une place libre avant d'envoyer le Pionnier, et qu'elle l'est encore à l'arrivée.
 - **Choisissez la position** : près de l'étoile, une petite planète chaude et un bonus de cristal ; au milieu du système, un bonus de métal ; loin, une grande planète froide, meilleure pour l'hydrogène.
 
@@ -112,11 +112,11 @@ Les niveaux pairs n'ajoutent pas de planète (le niveau 2 donne autant que le ni
 
 ### On arrival
 7. The game checks the colony slot again. If you no longer have one, or if the position was taken in the meantime, the fleet turns back and a report tells you why.
-8. **Only one Space Pioneer is used up**: it becomes the colony. The fleet's other ships, other Pioneers included, **stay on the new colony** as its first fleet.
+8. **Only one Space Pioneer is used up**: it becomes the colony. The fleet's other ships, other Pioneers included, **stay on the new colony** as its first fleet. They can only leave once an **Orbital Dock** has been built on the colony: no fleet leaves a planet without one.
 9. The whole fleet's cargo is unloaded on the colony: these are its **starting resources**.
 10. On a free position, the colony starts **with no building at all**. First build the **Colonial Base** (free, 10 seconds): no other building can be started before it. Meanwhile, the colony already stores 10,000 of each resource.
 11. Its size and temperature depend on its position, and it gets the **position bonus** (see [Planets](/en/universe/planets)).
-12. On an **abandoned** planet, you take over **everything left**: buildings, resources, ships, defenses, and its moon with whatever stands on it. The decay stops and output resumes for you (see [Abandoning a colony](/en/universe/abandoning-a-planet)).
+12. On an **abandoned** planet, you take over **everything left**: buildings, resources, ships, defenses, and its moon with whatever stands on it. The **Colonial Base** is always still standing: abandonment never destroys it. The decay stops and output resumes for you (see [Abandoning a colony](/en/universe/abandoning-a-planet)).
 
 ## Worked example
 
@@ -134,7 +134,7 @@ You send 2 fully loaded Space Pioneers to a free position already spied:
 
 {table(t_head, t_row)}
 
-Even levels add no planet (level 2 gives as many as level 1).
+Even levels add no planet (level 2 gives as many as level 1). Astrophysics has no maximum level.
 
 ### The Space Pioneer
 
@@ -144,7 +144,7 @@ Even levels add no planet (level 2 gives as many as level 1).
 
 - **Spy before you leave**: without the position being spied, by you or your alliance, the mission is refused.
 - **Load the fleet**: the colony has no resources other than those you bring.
-- **Escorts do not come back**: every ship sent with the Pioneer stays on the colony.
+- **Escorts do not come back**: every ship sent with the Pioneer stays on the colony, stuck until it has an Orbital Dock (Automaton Factory 2 first).
 - **One more colony every two levels**: check that you have a free slot before sending the Pioneer, and that you still have it on arrival.
 - **Choose the position**: close to the star, a small hot planet and a crystal bonus; in the middle of the system, a metal bonus; far out, a large cold planet, better for hydrogen.
 

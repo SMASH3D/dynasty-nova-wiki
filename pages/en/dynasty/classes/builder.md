@@ -35,7 +35,7 @@ Universe at speed 1. A Mineral Excavator produces 30 × N × 1.1^N metal per hou
 
 **Full Lode on the home planet (Master shaft, the Excavator being the mine of the day)**
 - The Excavator reaches level 21. It produces as a level 24 (21 + 1 from Master shaft + 1 from Mother lode + 1 from Galleries, threshold lowered to 15): 30 × 24 × 1.1^24 = **7,091 metal per hour**, for the energy of a level 21 (1,554). The next day, if it is no longer the mine of the day, it produces as a level 22: 5,372.
-- First pour and Great pours (4 h): 4 × 7,091 = **28,364 metal** paid when the level ends.
+- First pour and Great pours (4 h): 4 × 7,091 = **28,364 metal** paid when the level ends, if the metal storage has room for it.
 - Prospecting at rank 3: 7,091 × 15% = 1,063 (rounded down) more per hour, that is **25,512 metal** over the 24 h, at full energy.
 - Core sampling (production doubled): 7,091 × 4 = **28,364 more metal** in 4 h, at full energy.
 
@@ -186,9 +186,9 @@ graph TB
 | 8 | **Nothing spills** | key | When a storage is full, 50 pts of the value of the overflowing production is converted into the resource of your choice, at equal value: three metal are worth two crystal or one hydrogen. |  |
 | 9 | **Core sampling** | ultimate | Once a day, the mine of your choice produces twice as much for 4 h. You pick the mine and the moment. |  |
 
-- **First pour**: every completed level of a mine pays its hours of production, including the level granted by Master stroke. The payout goes straight into the planet's stock.
+- **First pour**: every completed level of a mine pays its hours of production, including the level granted by Master stroke. The payout goes straight into the planet's stock, without exceeding the storage capacity: what does not fit is lost.
 - **Master shaft** applies to the home planet, **Twin mines** to every colony, from the mine's level 1.
-- **Prospecting**: the draw is made among all standing mines of all your planets (not moons), each with the same chance whatever its level. A new mine of the day is drawn shortly after the 24 h end.
+- **Prospecting**: the draw is made among all standing mines of all your planets (not moons), each with the same chance whatever its level. A new mine of the day is drawn shortly after the 24 h end. A notification tells you which mine was drawn, on which planet and until when; a mine you chose (Chosen lode) is not announced.
 - **Mother lode** only applies to the mine of the day, on its planet, while its day runs; the other mines get nothing from it.
 - **Chosen lode**: your choice replaces the drawn mine and lasts 24 h; you choose again when those 24 h end. Without a choice, the draw goes on.
 - **Double lode**: the cut adds to the other building reductions (Known plans, Tight quote…) and counts when you start the upgrade; the mine must be the mine of the day at that moment.
@@ -207,7 +207,7 @@ graph TB
 | 3 | **A · Continuous pour** | choice | An order that starts on its own after the previous one begins with 10% of its time already done. | |
 |  | **B · Poured foundations** |  | An order you start by hand begins with 5% of its duration already done, 30 min at least, at most 50%. | |
 | 4 | **Catch-up** | 3 ranks | On a colony, a building still below your home planet's level builds 15% faster. | 3 × 5% |
-| 5 | **Night shipyard** | key | Your idle shipyard sets head start aside too, and it can shorten your ships and defenses. |  |
+| 5 | **Night shipyard** | key | Your idle Orbital Dock sets head start aside too, and it can shorten your ships and defenses. |  |
 | 6 | **A · Hour bank** | choice | Head start is no longer paid on its own: you keep it, up to 8 h, and pay it into the order of your choice. | |
 |  | **B · Automatic relay** |  | Head start is still paid into the next order, and you can set aside 1 h more. | |
 | 7 | **Head start plans** | 3 ranks | Your yard sets aside 30% more of its idle time. | 3 × 10% |
@@ -229,20 +229,20 @@ graph TB
 | Row | Node | Type | Effect (full node) | Per rank |
 |---|---|---|---|---|
 | 1 | **Known plans** | key | A building level you already reached on another of your planets costs 10% less. |  |
-| 2 | **Master stroke** | 3 ranks | Each finished building has a 6% chance to reach the next level too, for free. | 3 × 2% |
+| 2 | **Master stroke** | 3 ranks | Each finished building has a 3% chance to reach the next level too, for free. | 3 × 1% |
 | 3 | **A · Tight quote** | choice | Your buildings cost 5% less. | |
 |  | **B · Bulk buying** |  | Your defenses cost 10% less. | |
 | 4 | **Yard archives** | 3 ranks | Levels you already know cost another 15% less. | 3 × 5% |
 | 5 | **Down payment** | key | The resources set aside for the order at the head of your building queue are safe from looting, up to 30% of its cost. |  |
-| 6 | **A · Yard credit** | choice | An order starts even when up to 10% of its resources are missing; the rest is taken from your production. | |
-|  | **B · Metal payment** |  | The crystal or hydrogen an order lacks is paid in metal: 2 metal per missing unit. | |
+| 6 | **A · Yard credit** | choice | A building upgrade starts even when up to 10% of its resources are missing; the rest is taken from your production. Does not apply to research, ships or defenses. | |
+|  | **B · Metal payment** |  | The crystal or hydrogen a building upgrade lacks is paid in metal: 2 metal per missing unit. Does not apply to research, ships or defenses. | |
 | 7 | **Yard vault** | 3 ranks | Down payment shelters another 30% of the order's cost. | 3 × 10% |
 | 8 | **Alliance plans** | key | A level a member of your alliance already reached counts as known for Known plans. |  |
-| 9 | **State order** | ultimate | Once a week, the upgrade of your choice costs 50% less. |  |
+| 9 | **State order** | ultimate | Once a week, the building upgrade of your choice costs 50% less. Does not apply to research, ships or defenses. |  |
 
 - **Known plans**: the level must be reached on **another** of your planets or moons. Building reductions add up (Known plans, Yard archives, Tight quote: 30% at most, 45% on the mine of the day with Double lode); the price is rounded up.
 - **Bulk buying**: 10% on every defence, outside the class's cost cap; ships are no longer covered.
-- **Master stroke**: only after an upgrade (not a demolition), and if the next level is possible (maximum level, free field).
+- **Master stroke**: only after an upgrade (not a demolition), and if the next level is possible (free field, maximum level for the few buildings that have one). A notification announces the free level, the building and the planet. A mine raised this way pays First pour too.
 - **Down payment**: the protected order is the first order **waiting** in the planet's queue, not the running one (already paid), nor a demolition. The sheltered share, at most the stock, is removed from what can be plundered; the plunder rate then applies to the rest.
 - **Yard credit**: you need at least 90% of **each** resource. The whole available stock goes, the shortfall becomes a debt taken from the stock as soon as it fills, before any other spending. No new credit while a debt runs. **Metal payment** pays missing crystal and hydrogen in metal, if there is enough metal. Both only apply to buildings.
 - **State order**: you designate on a planet the next level of a building; the price drops as soon as it is designated, and you can change it until the order is paid. The discount applies to the price already reduced by the other talents.
@@ -266,7 +266,7 @@ The most the talents of both trees can bring this class, lever by lever. Past it
 
 | Build | Split | What it gets |
 |---|---|---|
-| Miner | Lode 15 · Foundry 10 | Core sampling, the mine of the day 3 levels higher from level 15, 4 h of production at every mine level, Prospecting at 15% on one chosen mine (Chosen lode) or −15% on its upgrade (Double lode), Nothing spills; known levels −25% (−30% with Tight quote), Master stroke 6%, Down payment 30% |
+| Miner | Lode 15 · Foundry 10 | Core sampling, the mine of the day 3 levels higher from level 15, 4 h of production at every mine level, Prospecting at 15% on one chosen mine (Chosen lode) or −15% on its upgrade (Double lode), Nothing spills; known levels −25% (−30% with Tight quote), Master stroke 3%, Down payment 30% |
 | Absent Foreman | Yard 15 · Lode 10 | bank of 80% of idle time, 5 h (Automatic relay) or 8 h (Hour bank) per planet, Orbital Dock included, Catch-up 15%, Shared head start, All-out push; 4 h of production at every mine level, Prospecting 15%, Mother lode on the mine of the day |
 | Colonizer | Foundry 15 · Yard 10 | State order, Alliance plans, Down payment up to 60%, known levels −25%; bank of 50% of idle time up to 5 h or 8 h, Catch-up 15% on colonies, Night shipyard |
 
@@ -282,6 +282,7 @@ Before row 7 of the main branch, place at least 2 points in the second one: the 
 - **Known plans only covers a level already reached** on another of your planets (or by a member of your alliance with Alliance plans): your most advanced planet pays full price.
 - **Down payment protects the waiting order**: keep an order queued behind the running one. At most 60% of its cost, never more than the stock; the raider takes their rate on the rest.
 - **Cost reductions do not change points**: points and experience are computed on the catalogue price.
+- **First pour does not fill a full storage**: the payout stops at the capacity, the rest is lost. Empty or enlarge the storage before a big mine level ends.
 
 ## Related pages
 

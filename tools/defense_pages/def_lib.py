@@ -44,7 +44,7 @@ def dur(sec, lang):
     return ' '.join(parts[:2]) if d else ' '.join(parts)
 
 
-# --- Catalogue (table `defense`, semée par les migrations, relevée en base migrée le 15 octobre 2026)
+# --- Catalogue (table `defense`, semée par les migrations, relevée en base migrée le 15 octobre 2026 ; inchangée au 5 décembre 2026, backend b7bdc0cd7)
 # code, nom FR, nom EN (wiki), image, (métal, cristal, hydrogène), structure, bouclier, arme, build_time (s),
 # unique, missile, cases d'Arsenal, prérequis [(type, code, niveau)]
 CAT = [
@@ -64,7 +64,7 @@ CAT = [
      [('b', 'shipyard', 1), ('r', 'shielding', 2)]),
     ('protective_dome', 'Dôme protecteur', 'Protective Dome', 'dome-protecteur', (50000, 50000, 0), 100000, 10000, 1, 144000, True, False, 0,
      [('b', 'shipyard', 6), ('r', 'shielding', 6)]),
-    ('interceptors', 'Intercepteurs', 'Interception Missile', 'intercepteurs', (8000, 2000, 0), 8000, 1, 1, 11520, False, True, 1,
+    ('interceptors', 'Contre-ogives', 'Anti-Ballistic Missiles', 'intercepteurs', (8000, 2000, 0), 8000, 1, 1, 11520, False, True, 1,
      [('b', 'shipyard', 1), ('b', 'missile_silo', 2)]),
     ('long_range_warheads', 'Ogives longue portée', 'Long-Range Warheads', 'ogives-longue-portee', (12500, 2500, 10000), 15000, 1, 12000, 21600, False, True, 2,
      [('b', 'shipyard', 1), ('b', 'missile_silo', 4), ('r', 'impulse_drive', 1)]),
@@ -103,7 +103,8 @@ RF = {
     'protective_dome': [],
 }
 
-# --- Arsenal balistique (table `building`) : coût du niveau 1, facteur 2, niveau max 10, planète seulement
+# --- Arsenal balistique (table `building`) : coût du niveau 1, facteur 2, planète seulement ;
+#     plus de niveau max depuis #749 (8 nov. 2026) : SILO_MAX = dernier niveau affiché
 SILO_BASE = (20000, 20000, 1000)
 SILO_FACTOR = 2
 SILO_MAX = 10
@@ -112,7 +113,7 @@ SYSTEMS_PER_DRIVE_LEVEL = 5   # MissileRange
 SECONDS_PER_SYSTEM = 30       # MissileFlight
 STAT_BONUS = 0.1              # Defense::COMBAT_STAT_BONUS_PER_LEVEL, MissileBarrage::WEAPONS_BONUS_PER_LEVEL
 HULL_DIVISOR = 10             # Defense::COMBAT_HULL_DIVISOR
-DOCK_MAX = 12
+DOCK_MAX = 12                 # dernier niveau de Dock affiché (plus de maximum depuis #749)
 ATTACKS, WINDOW_H = 6, 24     # BashingRule::default() ; Redline identique (DONNEES §2)
 QUEUE_FREE, QUEUE_PREMIUM = 2, 5  # ConstructionQueueCapacity::default() ; Redline identique
 

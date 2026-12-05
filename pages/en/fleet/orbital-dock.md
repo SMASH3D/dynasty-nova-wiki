@@ -13,7 +13,7 @@ updated: "2026-10-15T19:28:26.518Z"
 
 # Orbital Dock (shipyard)
 
-> **In short**: the Orbital Dock builds ships and defenses. Each level speeds production up, and the Molecular Assembler halves it at each level. An order is checked in full when you place it, then each unit is paid when it enters production and delivered as soon as it is done.
+> **In short**: the Orbital Dock builds ships and defenses. Each level speeds production up, and the Molecular Assembler halves it at each level. You only need the first unit of an order in stock: each unit is paid when it enters production and delivered as soon as it is done.
 {.is-info}
 
 > Ships are not translated in the game yet: it shows their French name in every language. The English names used here are provisional (see [Ships list](/en/fleet/ships)).
@@ -32,7 +32,7 @@ updated: "2026-10-15T19:28:26.518Z"
 ## Rules
 
 ### The building
-1. The Orbital Dock is built on a planet **or a moon**. Requirement: Automaton Factory 2. Maximum level: **12**. You need at least level 1 to order a ship or a defense, on top of each unit's own requirements.
+1. The Orbital Dock is built on a planet **or a moon**. Requirement: Automaton Factory 2. It has **no maximum level**: its cost, which doubles at each level, is the only limit. You need at least level 1 to order a ship or a defense, on top of each unit's own requirements.
 2. On a moon the Dock works without a Molecular Assembler, which can only be built on a planet.
 
 ### Queues
@@ -41,11 +41,12 @@ updated: "2026-10-15T19:28:26.518Z"
 5. An order holds at least 1 unit and at most **1,000,000**.
 
 ### Payment and delivery
-6. An order is only accepted if the base can **pay for all of it** when you place it.
-7. Each unit is then **paid when it enters production**, not before. If the first one cannot be paid at start, the order is dropped at no cost.
-8. Units are **delivered one by one**, each as soon as it is done, and bring their military points at once.
-9. After each delivery the next unit is paid. If the base can no longer pay for it, the order **stops there**: delivered units are kept, the others cost nothing.
-10. **Time per unit**, in seconds, never under one second:
+6. Each unit is **paid when it enters production**, not before. The base's stock never has to cover the whole order.
+7. If the queue is free, the order starts at once: only the **first unit** must be in stock, and it is paid right away.
+8. An order placed **behind another one** is accepted without looking at the stock: the resources may arrive before its turn, by transport or from the mines. When it reaches the head of the queue, its first unit is paid; if the base cannot pay for it, the whole order is dropped at no cost. The same goes for units added to an existing order (rule 4).
+9. Units are **delivered one by one**, each as soon as it is done, and bring their military points at once.
+10. After each delivery the next unit is paid. If the base can no longer pay for it, the order **stops there**: delivered units are kept, the others cost nothing.
+11. **Time per unit**, in seconds, never under one second:
 
 $$t = \frac{T}{(1 + D) \times 2^{A}} \div v$$
 
@@ -55,16 +56,16 @@ $$t = \frac{T}{(1 + D) \times 2^{A}} \div v$$
 - $A$: the base's Molecular Assembler level;
 - $v$: the universe's shipyard speed.
 
-Talent speed bonuses then divide this time, as for buildings (see [Economy formulas](/en/economy/formulas)). The time per unit is set when the order starts; the order lasts that time × the number of units.
+Talent speed bonuses then divide this time, as for buildings (see [Economy formulas](/en/economy/formulas)). The time per unit is set when the order starts; the order lasts that time × the number of units. The queue shows the countdown of the unit in production on top of the order's.
 
 ### Cancelling
-11. Cancelling a **waiting** order costs nothing and refunds nothing.
-12. Cancelling a **running** order refunds **80%** of the unit paid but not yet delivered; delivered units are kept, the next ones cost nothing. Talents raise this rate, up to 95%.
-13. You can also ask to **stop after the current unit**: it finishes as usual, the rest of the order is dropped at no cost.
+12. Cancelling a **waiting** order costs nothing and refunds nothing.
+13. Cancelling a **running** order refunds **80%** of the unit paid but not yet delivered; delivered units are kept, the next ones cost nothing. Talents raise this rate, up to 95%.
+14. You can also ask to **stop after the current unit**: it finishes as usual, the rest of the order is dropped at no cost.
 
 ### While building
-14. As long as the Dock has a ship or defense order, waiting or running, it can be **neither upgraded nor demolished**.
-15. While the Dock is being upgraded, no ship or defense can be ordered there. Other buildings go up as usual.
+15. As long as the Dock has a ship or defense order, waiting or running, it can be **neither upgraded nor demolished**.
+16. While the Dock is being upgraded, no ship or defense can be ordered there. Other buildings go up as usual.
 
 ## Worked example
 
@@ -99,7 +100,7 @@ The Orbital Dock itself: level 1 costs 400 metal, 200 crystal and 100 hydrogen, 
 
 ## Common pitfalls
 
-- **Keep resources for what comes next**: a long order stops as soon as a unit can no longer be paid.
+- **Keep resources for what comes next**: you may queue an order your stock does not cover yet, but it stops as soon as a unit can no longer be paid, and it is dropped if the first one cannot be paid when its turn comes.
 - **Queues are not shared**: ships and defenses progress at the same time, but each queue is capped at 2 orders (5 with Premium).
 - **Do not upgrade the Dock mid-production**: it is refused while an order waits or runs.
 - **A moon builds slower**: there is no Molecular Assembler on a moon.

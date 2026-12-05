@@ -50,7 +50,7 @@ It depends on Astrophysics: 2 planets at level 1, then one more every two levels
 Your fleet slots are full: you have 1 + your Quantum Computing level, expeditions included. See [Fleet movement](/en/fleet/movement).
 
 **Can I make a grouped attack or defend an ally?**
-No: these missions do not exist. See [Missions](/en/fleet/missions).
+Yes, in universes that open garrisons and grouped operations (closed by default). You can stand guard over a member of your alliance, or of an alliance bound to yours by an alliance pact (**Garrison** mission), raise a **call for help**, or lead a **grouped operation** with other players. See [Missions](/en/fleet/missions).
 
 **Does staying longer on an expedition bring back more?**
 Yes: each hour of hold beyond the first adds 15% to the find, but the fleet stays away longer and burns more hydrogen on site. See [Expeditions](/en/fleet/expeditions).
@@ -67,6 +67,9 @@ Turn on vacation mode: nobody can attack you, and your inactivity does not count
 
 **Do Stellar Points give an advantage?**
 In PvP universes, the shop only sells cosmetics; Stellar Points also pay for planet renaming and Premium. See [Premium, shop and Stellar Points](/en/misc/premium).
+
+**How do I earn Stellar Points without paying?**
+The shop's **daily point** (1 a day, 5 on the 7th day in a row), referral, alliance missions and the gift codes posted on the game's social networks. See [Premium, shop and Stellar Points](/en/misc/premium#stellar-points).
 
 ## Related pages
 

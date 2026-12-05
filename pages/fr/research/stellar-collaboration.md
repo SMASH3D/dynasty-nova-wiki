@@ -21,13 +21,13 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 ## Règles
 
-1. Prérequis : **Centre d'innovation 10, Calcul Quantique 8, Pliage Spatial 8**. Niveau maximum : 10.
+1. Prérequis : **Centre d'innovation 10, Calcul Quantique 8, Pliage Spatial 8**. Pas de niveau maximum.
 2. Au **niveau N**, une recherche met en réseau jusqu'à **N Centres d'innovation** de vos **autres** planètes du même univers.
 3. Un Centre n'est retenu que si son niveau est **au moins égal** à celui de la planète qui lance la recherche. Parmi ceux-là, les **plus avancés** passent en premier.
 4. **Niveau effectif** = Centre de la planète qui lance la recherche + somme des Centres retenus. C'est lui qui entre dans la formule de durée (voir [Liste des technologies](/fr/research/technologies)).
 5. Le réseau est fixé **au lancement** de l'étude, ou quand une étude en file prend son tour. Améliorer un Centre ensuite ne change pas une étude déjà lancée. Un Centre en travaux compte à son niveau actuel.
 6. La Collaboration Stellaire **ne change pas le coût** des recherches, et les Centres mis en réseau restent libres : ils ne sont ni bloqués ni consommés.
-7. Une seule étude avance à la fois dans l'empire : le réseau accélère cette étude, il n'en lance pas d'autres.
+7. Le réseau accélère l'étude, il n'en lance pas d'autres. Avec le Second centre d'innovation, chacune des deux études a son propre réseau, calculé depuis la planète qui l'a lancée.
 
 ### Talents du Théoricien
 
@@ -75,6 +75,8 @@ Niveau effectif et vitesse par rapport au Centre local seul, quand tous les Cent
 | 10 | 88 (×9,89) | 110 (×10,09) | 132 (×10,23) |
 
 ### Coût de la Collaboration Stellaire
+
+La Collaboration Stellaire n'a pas de niveau maximum ; le tableau s'arrête au niveau 10. Chaque niveau coûte le double du précédent.
 
 | Niveau | Métal | Cristal | Hydrogène | Durée avec un Centre 10 seul | Points |
 |---|---|---|---|---|---|

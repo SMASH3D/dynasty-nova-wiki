@@ -18,7 +18,7 @@ def body(lang):
     if fr:
         return f'''# Dock orbital (chantier)
 
-> **En bref** : le Dock orbital construit les vaisseaux et les défenses. Chaque niveau accélère la production, l'Assembleur moléculaire la divise par deux à chaque niveau. Une commande est vérifiée en entier quand vous la passez, puis chaque unité est payée au moment où elle entre en production et livrée dès qu'elle est terminée.
+> **En bref** : le Dock orbital construit les vaisseaux et les défenses. Chaque niveau accélère la production, l'Assembleur moléculaire la divise par deux à chaque niveau. Il suffit d'avoir en stock la première unité d'une commande : chaque unité est payée au moment où elle entre en production et livrée dès qu'elle est terminée.
 {{.is-info}}
 
 > **Paramètre d'univers** : la vitesse de chantier divise la durée de construction des vaisseaux et des défenses.
@@ -34,7 +34,7 @@ def body(lang):
 ## Règles
 
 ### Le bâtiment
-1. Le Dock orbital se construit sur une planète **ou une lune**. Prérequis : Fabrique d'automates 2. Niveau maximum : **12**. Il faut au moins le niveau 1 pour commander un vaisseau ou une défense, en plus des prérequis propres à chaque unité.
+1. Le Dock orbital se construit sur une planète **ou une lune**. Prérequis : Fabrique d'automates 2. Il n'a **pas de niveau maximum** : son coût, qui double à chaque niveau, est la seule limite. Il faut au moins le niveau 1 pour commander un vaisseau ou une défense, en plus des prérequis propres à chaque unité.
 2. Sur une lune, le Dock travaille sans Assembleur moléculaire, qui ne se construit que sur une planète.
 
 ### Les files
@@ -43,11 +43,12 @@ def body(lang):
 5. Une commande compte au moins 1 unité et au plus **1 000 000**.
 
 ### Paiement et livraison
-6. Une commande n'est acceptée que si la base peut la **payer en entier** au moment où vous la passez.
-7. Chaque unité est ensuite **payée au moment où elle entre en production**, pas avant. Si la première ne peut pas être payée au lancement, l'ordre est abandonné sans frais.
-8. Les unités sont **livrées une par une**, chacune dès qu'elle est terminée, et rapportent aussitôt leurs points militaires.
-9. Après chaque livraison, l'unité suivante est payée. Si la base ne peut plus la payer, la commande **s'arrête là** : les unités déjà livrées sont gardées, les autres ne coûtent rien.
-10. **Durée d'une unité**, en secondes, jamais moins d'une seconde :
+6. Chaque unité est **payée au moment où elle entre en production**, pas avant. Le stock de la base n'a jamais besoin de couvrir toute la commande.
+7. Si la file est libre, la commande démarre aussitôt : seule la **première unité** doit être en stock, et elle est payée tout de suite.
+8. Une commande placée **derrière une autre** est acceptée sans regarder le stock : les ressources peuvent arriver d'ici son tour, par un transport ou les mines. Quand elle arrive en tête de file, sa première unité est payée ; si la base ne peut pas la payer, la commande entière est abandonnée sans frais. Il en va de même des unités ajoutées à un ordre existant (règle 4).
+9. Les unités sont **livrées une par une**, chacune dès qu'elle est terminée, et rapportent aussitôt leurs points militaires.
+10. Après chaque livraison, l'unité suivante est payée. Si la base ne peut plus la payer, la commande **s'arrête là** : les unités déjà livrées sont gardées, les autres ne coûtent rien.
+11. **Durée d'une unité**, en secondes, jamais moins d'une seconde :
 
 $$t = \\frac{{T}}{{(1 + D) \\times 2^{{A}}}} \\div v$$
 
@@ -57,16 +58,16 @@ $$t = \\frac{{T}}{{(1 + D) \\times 2^{{A}}}} \\div v$$
 - $A$ : niveau de l'Assembleur moléculaire de la base ;
 - $v$ : vitesse de chantier de l'univers.
 
-Les bonus de vitesse des talents divisent ensuite cette durée, comme pour les bâtiments (voir [Formules de l'économie](/fr/economy/formulas)). La durée d'une unité est fixée quand la commande démarre ; la commande dure cette durée × le nombre d'unités.
+Les bonus de vitesse des talents divisent ensuite cette durée, comme pour les bâtiments (voir [Formules de l'économie](/fr/economy/formulas)). La durée d'une unité est fixée quand la commande démarre ; la commande dure cette durée × le nombre d'unités. La file affiche le compte à rebours de l'unité en cours en plus de celui de la commande.
 
 ### Annuler
-11. Annuler un ordre **en attente** ne coûte rien et ne rend rien.
-12. Annuler une commande **en cours** rend **80 %** de l'unité payée mais pas encore livrée ; les unités livrées sont gardées, les suivantes ne coûtent rien. Des talents montent ce taux, jusqu'à 95 %.
-13. Vous pouvez aussi demander d'**arrêter après l'unité en cours** : elle se termine normalement, le reste de la commande est abandonné sans frais.
+12. Annuler un ordre **en attente** ne coûte rien et ne rend rien.
+13. Annuler une commande **en cours** rend **80 %** de l'unité payée mais pas encore livrée ; les unités livrées sont gardées, les suivantes ne coûtent rien. Des talents montent ce taux, jusqu'à 95 %.
+14. Vous pouvez aussi demander d'**arrêter après l'unité en cours** : elle se termine normalement, le reste de la commande est abandonné sans frais.
 
 ### Pendant les travaux
-14. Tant que le Dock a une commande de vaisseaux ou de défenses, en attente ou en cours, il ne peut être **ni amélioré ni démoli**.
-15. Pendant que le Dock est en travaux, aucun vaisseau ni aucune défense ne peut y être commandé. Les autres bâtiments se construisent normalement.
+15. Tant que le Dock a une commande de vaisseaux ou de défenses, en attente ou en cours, il ne peut être **ni amélioré ni démoli**.
+16. Pendant que le Dock est en travaux, aucun vaisseau ni aucune défense ne peut y être commandé. Les autres bâtiments se construisent normalement.
 
 ## Exemple chiffré
 
@@ -86,7 +87,7 @@ Le Dock orbital lui-même : coût du niveau 1 de 400 métal, 200 cristal et 100 
 
 ## Pièges fréquents
 
-- **Gardez les ressources pour la suite** : une commande longue s'arrête dès qu'une unité ne peut plus être payée.
+- **Gardez les ressources pour la suite** : vous pouvez mettre en file une commande que votre stock ne couvre pas encore, mais elle s'arrête dès qu'une unité ne peut plus être payée, et elle est abandonnée si la première ne l'est pas à son tour.
 - **Les files ne se partagent pas** : vaisseaux et défenses avancent en même temps, mais chaque file est limitée à 2 ordres (5 en Premium).
 - **Ne lancez pas l'amélioration du Dock en pleine production** : elle est refusée tant qu'une commande attend ou tourne.
 - **Une lune construit plus lentement** : pas d'Assembleur moléculaire sur une lune.
@@ -102,7 +103,7 @@ Le Dock orbital lui-même : coût du niveau 1 de 400 métal, 200 cristal et 100 
 '''
     return f'''# Orbital Dock (shipyard)
 
-> **In short**: the Orbital Dock builds ships and defenses. Each level speeds production up, and the Molecular Assembler halves it at each level. An order is checked in full when you place it, then each unit is paid when it enters production and delivered as soon as it is done.
+> **In short**: the Orbital Dock builds ships and defenses. Each level speeds production up, and the Molecular Assembler halves it at each level. You only need the first unit of an order in stock: each unit is paid when it enters production and delivered as soon as it is done.
 {{.is-info}}
 
 > Ships are not translated in the game yet: it shows their French name in every language. The English names used here are provisional (see [Ships list](/en/fleet/ships)).
@@ -121,7 +122,7 @@ Le Dock orbital lui-même : coût du niveau 1 de 400 métal, 200 cristal et 100 
 ## Rules
 
 ### The building
-1. The Orbital Dock is built on a planet **or a moon**. Requirement: Automaton Factory 2. Maximum level: **12**. You need at least level 1 to order a ship or a defense, on top of each unit's own requirements.
+1. The Orbital Dock is built on a planet **or a moon**. Requirement: Automaton Factory 2. It has **no maximum level**: its cost, which doubles at each level, is the only limit. You need at least level 1 to order a ship or a defense, on top of each unit's own requirements.
 2. On a moon the Dock works without a Molecular Assembler, which can only be built on a planet.
 
 ### Queues
@@ -130,11 +131,12 @@ Le Dock orbital lui-même : coût du niveau 1 de 400 métal, 200 cristal et 100 
 5. An order holds at least 1 unit and at most **1,000,000**.
 
 ### Payment and delivery
-6. An order is only accepted if the base can **pay for all of it** when you place it.
-7. Each unit is then **paid when it enters production**, not before. If the first one cannot be paid at start, the order is dropped at no cost.
-8. Units are **delivered one by one**, each as soon as it is done, and bring their military points at once.
-9. After each delivery the next unit is paid. If the base can no longer pay for it, the order **stops there**: delivered units are kept, the others cost nothing.
-10. **Time per unit**, in seconds, never under one second:
+6. Each unit is **paid when it enters production**, not before. The base's stock never has to cover the whole order.
+7. If the queue is free, the order starts at once: only the **first unit** must be in stock, and it is paid right away.
+8. An order placed **behind another one** is accepted without looking at the stock: the resources may arrive before its turn, by transport or from the mines. When it reaches the head of the queue, its first unit is paid; if the base cannot pay for it, the whole order is dropped at no cost. The same goes for units added to an existing order (rule 4).
+9. Units are **delivered one by one**, each as soon as it is done, and bring their military points at once.
+10. After each delivery the next unit is paid. If the base can no longer pay for it, the order **stops there**: delivered units are kept, the others cost nothing.
+11. **Time per unit**, in seconds, never under one second:
 
 $$t = \\frac{{T}}{{(1 + D) \\times 2^{{A}}}} \\div v$$
 
@@ -144,16 +146,16 @@ $$t = \\frac{{T}}{{(1 + D) \\times 2^{{A}}}} \\div v$$
 - $A$: the base's Molecular Assembler level;
 - $v$: the universe's shipyard speed.
 
-Talent speed bonuses then divide this time, as for buildings (see [Economy formulas](/en/economy/formulas)). The time per unit is set when the order starts; the order lasts that time × the number of units.
+Talent speed bonuses then divide this time, as for buildings (see [Economy formulas](/en/economy/formulas)). The time per unit is set when the order starts; the order lasts that time × the number of units. The queue shows the countdown of the unit in production on top of the order's.
 
 ### Cancelling
-11. Cancelling a **waiting** order costs nothing and refunds nothing.
-12. Cancelling a **running** order refunds **80%** of the unit paid but not yet delivered; delivered units are kept, the next ones cost nothing. Talents raise this rate, up to 95%.
-13. You can also ask to **stop after the current unit**: it finishes as usual, the rest of the order is dropped at no cost.
+12. Cancelling a **waiting** order costs nothing and refunds nothing.
+13. Cancelling a **running** order refunds **80%** of the unit paid but not yet delivered; delivered units are kept, the next ones cost nothing. Talents raise this rate, up to 95%.
+14. You can also ask to **stop after the current unit**: it finishes as usual, the rest of the order is dropped at no cost.
 
 ### While building
-14. As long as the Dock has a ship or defense order, waiting or running, it can be **neither upgraded nor demolished**.
-15. While the Dock is being upgraded, no ship or defense can be ordered there. Other buildings go up as usual.
+15. As long as the Dock has a ship or defense order, waiting or running, it can be **neither upgraded nor demolished**.
+16. While the Dock is being upgraded, no ship or defense can be ordered there. Other buildings go up as usual.
 
 ## Worked example
 
@@ -173,7 +175,7 @@ The Orbital Dock itself: level 1 costs 400 metal, 200 crystal and 100 hydrogen, 
 
 ## Common pitfalls
 
-- **Keep resources for what comes next**: a long order stops as soon as a unit can no longer be paid.
+- **Keep resources for what comes next**: you may queue an order your stock does not cover yet, but it stops as soon as a unit can no longer be paid, and it is dropped if the first one cannot be paid when its turn comes.
 - **Queues are not shared**: ships and defenses progress at the same time, but each queue is capped at 2 orders (5 with Premium).
 - **Do not upgrade the Dock mid-production**: it is refused while an order waits or runs.
 - **A moon builds slower**: there is no Molecular Assembler on a moon.

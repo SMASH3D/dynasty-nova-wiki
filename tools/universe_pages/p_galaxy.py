@@ -12,7 +12,7 @@ def body(lang):
         badges = [
             ['Haut gauche', 'Nouveau joueur', f'Joueur dans ses {NEWCOMER_DAYS} premiers jours dans l\'univers : ni attaque ni missiles'],
             ['Haut gauche', 'Débutant protégé / Trop fort pour vous', 'Écart de points trop grand entre vous (voir [Protection des débutants](/fr/players/beginner-protection))'],
-            ['Haut gauche', 'Attaques restantes : x / y', 'Attaques qu\'il vous reste contre ce joueur dans la fenêtre en cours, affiché dès la première attaque'],
+            ['Haut gauche', 'Attaques restantes : x / y', 'Attaques qu\'il vous reste contre ce joueur dans la fenêtre en cours, affiché dès la première attaque ; la limite double entre deux alliances en guerre'],
             ['Haut droit', 'Champ de ruines', 'Débris en orbite, à recycler'],
             ['Bas droit', 'Espionnée récemment', 'Vous l\'avez espionnée il y a moins de 5 minutes'],
             ['Bas droit', 'Découverte par un membre de l\'alliance', 'Case révélée par l\'espionnage d\'un membre de votre alliance'],
@@ -61,17 +61,22 @@ def body(lang):
 14. **Station stellaire** (position {P + 2} sur Redline) : une par système. Le bouton **« Ouvrir la station »** mène à la [Banque stellaire](/fr/economy/stellar-bank) et, si vous avez une alliance, à sa trésorerie.
 
 ### Agir depuis une case
-15. **Espionnage rapide** : le bouton de la ligne envoie **un Éclaireur** à vitesse maximale depuis votre planète actuelle. Il faut un Éclaireur disponible sur cette planète.
-16. **Fiche de la case** : un clic ouvre la fiche, avec les missions possibles (espionner, attaquer, coloniser, transporter, recycler, frappe de missiles ; sur une lune : espionner, attaquer, détruire, transporter ; déployer sur vos propres planètes et lunes).
-17. **Coloniser** et **recycler** demandent une case déjà espionnée, par vous ou par votre alliance.
-18. **Partager une position** avec votre alliance : chaque membre l'ouvre dans sa propre vue galaxie, avec ce qu'il a le droit d'y voir. Le message reste **30 jours** dans le canal.
-19. Une **étoile** ajoute la position (ou la lune) à vos **favoris**.
-20. Vous pouvez écrire au propriétaire d'une planète découverte, sauf à un adversaire contrôlé par le jeu.
-21. Si vous êtes en mode vacances, aucune mission n'est proposée.
+15. **Espionnage rapide** : les **jumelles** de la ligne envoient des Éclaireurs depuis votre planète actuelle, d'un clic. Vous réglez le nombre d'Éclaireurs (1 à 10) et la vitesse (10 à 100 %, par paliers de 10) avec le bouton en tête de la liste du système ou dans Réglages > Préférences, à la ligne « Espionnage rapide ». Par défaut : 1 Éclaireur à 100 %. Les jumelles des favoris utilisent le même réglage.
+16. S'il manque des Éclaireurs à quai, les jumelles envoient ceux qui restent ; sans aucun Éclaireur sur la planète, elles ne fonctionnent pas.
+17. **Fiche de la case** : un clic ouvre la fiche, avec les missions possibles (espionner, attaquer, coloniser, transporter, recycler, frappe de missiles ; sur une lune : espionner, attaquer, détruire, transporter ; stationner sur vos propres planètes et lunes ; garnison chez un allié, quand l'univers et votre alliance l'ont ouverte).
+18. Depuis une planète ou une lune **sans Dock orbital**, aucune flotte ne peut partir : la fiche ne propose pas les missions avec retour.
+19. **Coloniser** et **recycler** demandent une case déjà espionnée, par vous ou par votre alliance.
+20. **Lancer un groupe** : si vous avez enregistré des **groupes de flotte** (page Flotte), un bouton à côté des jumelles lance l'un d'eux sur la case en un clic.
+21. **Partager une position** avec votre alliance : chaque membre l'ouvre dans sa propre vue galaxie, avec ce qu'il a le droit d'y voir. Le message reste **30 jours** dans le canal.
+22. Une **étoile** ajoute la position (ou la lune) à vos **favoris**.
+23. Le **pseudo** du propriétaire ouvre sa fiche de joueur, d'où vous pouvez lui écrire (sauf à un adversaire contrôlé par le jeu).
+24. Si vous êtes en mode vacances, aucune mission n'est proposée.
 
 ## Exemple chiffré
 
 Sur Redline, vous pouvez attaquer un même joueur **{MAXA} fois par {WIN} heures**. Vous l'avez déjà attaqué deux fois : sur sa ligne, le badge affiche **« Attaques restantes : {MAXA - 2} / {MAXA} »**. Après {MAXA - 2} autres attaques, il affichera 0 / {MAXA} et toute nouvelle attaque sera refusée jusqu'à ce que la première sorte de la fenêtre de {WIN} heures.
+
+Si son alliance est en guerre avec la vôtre, la limite double : le badge affiche **« Attaques restantes : {2 * MAXA - 2} / {2 * MAXA} »** après vos deux attaques.
 
 ## Données détaillées
 
@@ -86,7 +91,7 @@ Chaque coin de la vignette n'affiche qu'un badge à la fois.
 - **Une case illisible ne dit rien** : elle peut cacher un joueur comme être vide. Envoyez un Éclaireur avant de conclure.
 - **Pas de colonisation à l'aveugle** : une position jamais espionnée ne peut pas être colonisée.
 - **Le compteur d'attaques est par joueur** : il compte toutes ses planètes ensemble.
-- **L'espionnage rapide part de la planète sélectionnée** : sans Éclaireur sur cette planète, le bouton ne fonctionne pas.
+- **L'espionnage rapide part de la planète sélectionnée** : sans Éclaireur sur cette planète, les jumelles ne fonctionnent pas. Avec moins d'Éclaireurs que le réglage, le rapport sera moins profond.
 - **Les débris sont à tout le monde** : un champ de ruines repéré revient au premier qui le recycle.
 
 ## Pages liées
@@ -101,7 +106,7 @@ Chaque coin de la vignette n'affiche qu'un badge à la fois.
     badges = [
         ['Top left', 'New player', f'Player in their first {NEWCOMER_DAYS} days in the universe: no attacks, no missiles'],
         ['Top left', 'Protected beginner / Too strong for you', 'Points gap between you too wide (see [Beginner protection](/en/players/beginner-protection))'],
-        ['Top left', 'Attacks remaining: x / y', 'Attacks you have left against this player in the current window, shown from the first attack on'],
+        ['Top left', 'Attacks remaining: x / y', 'Attacks you have left against this player in the current window, shown from the first attack on; the limit doubles between two alliances at war'],
         ['Top right', 'Debris field', 'Debris in orbit, to be recycled'],
         ['Bottom right', 'Spied recently', 'You spied it less than 5 minutes ago'],
         ['Bottom right', 'Discovered by an alliance member', 'Cell revealed by a member of your alliance spying it'],
@@ -150,17 +155,22 @@ Chaque coin de la vignette n'affiche qu'un badge à la fois.
 14. **Stellar Station** (position {P + 2} on Redline): one per system. The **"Open the station"** button leads to the [Stellar Bank](/en/economy/stellar-bank) and, if you have an alliance, to its treasury.
 
 ### Acting from a cell
-15. **Quick spy**: the button on the line sends **one Scout** at full speed from your current planet. You need a Scout available on that planet.
-16. **Cell card**: a click opens the card, with the possible missions (spy, attack, colonize, transport, recycle, missile strike; on a moon: spy, attack, destroy, transport; deploy on your own planets and moons).
-17. **Colonizing** and **recycling** require a cell already spied, by you or by your alliance.
-18. **Share a position** with your alliance: each member opens it in their own galaxy view, with what they are allowed to see there. The message stays **30 days** in the channel.
-19. A **star** adds the position (or the moon) to your **bookmarks**.
-20. You can write to the owner of a discovered planet, except to an opponent controlled by the game.
-21. While you are in vacation mode, no mission is offered.
+15. **Quick spy**: the **binoculars** on the line send Scouts from your current planet in one click. You set the number of Scouts (1 to 10) and the speed (10 to 100%, in steps of 10) with the button at the top of the system list or in Settings > Preferences, on the "Quick spy" line. Default: 1 Scout at 100%. The binoculars on bookmarks use the same setting.
+16. If the dock is short of Scouts, the binoculars send the ones left; with no Scout at all on the planet, they do not work.
+17. **Cell card**: a click opens the card, with the possible missions (spy, attack, colonize, transport, recycle, missile strike; on a moon: spy, attack, destroy, transport; stationing on your own planets and moons; garrison at an ally's, once the universe and your alliance have opened it).
+18. From a planet or moon **without an Orbital Dock**, no fleet can leave: the card does not offer the missions that come back.
+19. **Colonizing** and **recycling** require a cell already spied, by you or by your alliance.
+20. **Launch a group**: if you have saved **fleet groups** (Fleet page), a button next to the binoculars launches one of them at the cell in one click.
+21. **Share a position** with your alliance: each member opens it in their own galaxy view, with what they are allowed to see there. The message stays **30 days** in the channel.
+22. A **star** adds the position (or the moon) to your **bookmarks**.
+23. The owner's **name** opens their player card, from which you can write to them (except to an opponent controlled by the game).
+24. While you are in vacation mode, no mission is offered.
 
 ## Worked example
 
 On Redline you can attack the same player **{MAXA} times per {WIN} hours**. You have already attacked them twice: on their line, the badge reads **"Attacks remaining: {MAXA - 2} / {MAXA}"**. After {MAXA - 2} more attacks it will read 0 / {MAXA}, and any new attack will be refused until the first one leaves the {WIN}-hour window.
+
+If their alliance is at war with yours, the limit doubles: after your two attacks the badge reads **"Attacks remaining: {2 * MAXA - 2} / {2 * MAXA}"**.
 
 ## Detailed data
 
@@ -175,7 +185,7 @@ Each corner of the thumbnail shows one badge at a time.
 - **An unreadable cell says nothing**: it may hide a player or be empty. Send a Scout before concluding.
 - **No blind colonizing**: a position never spied cannot be colonized.
 - **The attack counter is per player**: it counts all their planets together.
-- **Quick spy leaves from the selected planet**: without a Scout on that planet, the button does not work.
+- **Quick spy leaves from the selected planet**: without a Scout on that planet, the binoculars do not work. With fewer Scouts than the setting, the report will be shallower.
 - **Debris belongs to everyone**: a debris field you spot goes to whoever recycles it first.
 
 ## Related pages

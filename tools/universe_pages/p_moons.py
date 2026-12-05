@@ -33,14 +33,14 @@ def body(lang):
     if fr:
         cat = [
             ['Base lunaire', f'{N(lb1[0])} / {N(lb1[1])} / {N(lb1[2])}', '×2', 'aucun', 'aucun (le diamètre plafonne les cases)'],
-            ['Phalange de capteur', f'{N(ph1[0])} / {N(ph1[1])} / {N(ph1[2])}', '×2', 'Base lunaire 1', 'aucun'],
+            ['Phalange de capteurs', f'{N(ph1[0])} / {N(ph1[1])} / {N(ph1[2])}', '×2', 'Base lunaire 1', 'aucun'],
             ['Porte de saut', f'{N(jg1[0])} / {N(jg1[1])} / {N(jg1[2])}', '×2', 'Base lunaire 1, Pliage Spatial 7', 'aucun'],
-            ["Fabrique d'automates", '400 / 120 / 200', '×2', 'Base lunaire 1', '10'],
-            ['Dock orbital', '400 / 200 / 100', '×2', "Base lunaire 1, Fabrique d'automates 2", '12'],
+            ["Fabrique d'automates", '400 / 120 / 200', '×2', 'Base lunaire 1', 'aucun'],
+            ['Dock orbital', '400 / 200 / 100', '×2', "Base lunaire 1, Fabrique d'automates 2", 'aucun'],
         ]
         return f'''# Les lunes
 
-> **En bref** : une lune peut naître des débris d'un combat livré au-dessus d'une planète. Elle revient toujours au propriétaire de la planète, quel que soit le vainqueur. Elle commence avec une seule case : la Base lunaire en ouvre d'autres, dans la limite fixée par son diamètre. Une lune accueille la Phalange de capteur et la Porte de saut, et ne peut pas être scannée par une phalange.
+> **En bref** : une lune peut naître des débris d'un combat livré au-dessus d'une planète. Elle revient toujours au propriétaire de la planète, quel que soit le vainqueur. Elle commence avec une seule case : la Base lunaire en ouvre d'autres, dans la limite fixée par son diamètre. Une lune accueille la Phalange de capteurs et la Porte de saut, et ne peut pas être scannée par une phalange.
 {{.is-info}}
 
 > **Paramètre d'univers** : la chance maximale de former une lune et la quantité de débris qui l'atteint peuvent être différentes selon l'univers.
@@ -63,14 +63,15 @@ def body(lang):
 9. La **Base lunaire** se construit en premier : aucun autre bâtiment ne peut être lancé sur la lune avant elle. Elle ne se démolit pas.
 10. Chaque niveau de Base lunaire **ouvre {LUNAR_BASE_FIELDS} cases et en occupe une**, soit 2 cases nettes par niveau.
 11. Les cases d'une lune ne dépassent jamais son **plafond** : partie entière((diamètre / 1 000)²). Au-delà, monter la Base lunaire n'ouvre plus rien. Un talent de dynastie lève ce plafond.
-12. Bâtiments possibles sur une lune : Base lunaire, Phalange de capteur, Porte de saut, Fabrique d'automates, Dock orbital (tableau ci-dessous).
+12. Bâtiments possibles sur une lune : Base lunaire, Phalange de capteurs, Porte de saut, Fabrique d'automates, Dock orbital (tableau ci-dessous).
 13. Une lune **ne produit rien** et stocke 10 000 de chaque ressource (voir [Le stockage](/fr/economy/storage)).
 
 ### Vivre avec une lune
 14. Le vol entre une planète et sa lune a une distance de **5** : un trajet très court, mais un vrai vol.
 15. Une lune peut être espionnée, attaquée, détruite par des Colossus stellaires (voir [Destruction de lune](/fr/combat/moon-destruction)), et recevoir des transports. Elle ne se colonise pas, et elle n'occupe pas de place de colonie.
-16. Une **Phalange de capteur** ne peut jamais scanner une lune : une flotte qui y stationne reste invisible.
-17. Abandonner une planète abandonne aussi sa lune et tout ce qu'elle porte ; recoloniser cette planète la rend avec sa lune.
+16. Une **Phalange de capteurs** ne peut jamais scanner une lune : une flotte qui y stationne reste invisible.
+17. Sans **Dock orbital** (niveau 1 au moins), une lune ne peut ni accueillir une flotte en Stationnement, ni en laisser partir une : une flotte rappelée n'aurait nulle part où se poser. Le Dock orbital demande la Fabrique d'automates niveau 2.
+18. Abandonner une planète abandonne aussi sa lune et tout ce qu'elle porte ; recoloniser cette planète la rend avec sa lune.
 
 ## Formules
 
@@ -120,12 +121,13 @@ Coût du niveau N : coût du niveau 1 × 2^(N − 1). Les cases ouvertes sont pl
 - **Les défenses ne laissent pas de débris** dans un univers réglé par défaut : seuls les vaisseaux détruits nourrissent la chance de lune.
 - **Une petite lune reste petite** : son plafond est fixé à sa naissance, et la Base lunaire ne le dépasse pas.
 - **Une lune n'est pas un abri contre tout** : invisible à la phalange, elle peut quand même être attaquée ou détruite.
+- **Pas de flotte sur la lune sans Dock orbital** : construisez la Fabrique d'automates niveau 2 puis le Dock orbital avant d'y abriter vos vaisseaux.
 
 ## Pages liées
 
 - [Champs de débris](/fr/combat/debris)
 - [Destruction de lune](/fr/combat/moon-destruction)
-- [Phalange de capteur](/fr/espionage/sensor-phalanx)
+- [Phalange de capteurs](/fr/espionage/sensor-phalanx)
 - [Porte de saut](/fr/fleet/jump-gate)
 - [Liste des bâtiments](/fr/economy/buildings)
 '''
@@ -133,8 +135,8 @@ Coût du niveau N : coût du niveau 1 × 2^(N − 1). Les cases ouvertes sont pl
         ['Lunar base', f'{N(lb1[0])} / {N(lb1[1])} / {N(lb1[2])}', '×2', 'none', 'none (the diameter caps the fields)'],
         ['Sensor phalanx', f'{N(ph1[0])} / {N(ph1[1])} / {N(ph1[2])}', '×2', 'Lunar base 1', 'none'],
         ['Jump gate', f'{N(jg1[0])} / {N(jg1[1])} / {N(jg1[2])}', '×2', 'Lunar base 1, Hyperspace Technology 7', 'none'],
-        ['Automaton Factory', '400 / 120 / 200', '×2', 'Lunar base 1', '10'],
-        ['Orbital Dock', '400 / 200 / 100', '×2', 'Lunar base 1, Automaton Factory 2', '12'],
+        ['Automaton Factory', '400 / 120 / 200', '×2', 'Lunar base 1', 'none'],
+        ['Orbital Dock', '400 / 200 / 100', '×2', 'Lunar base 1, Automaton Factory 2', 'none'],
     ]
     return f'''# Moons
 
@@ -168,7 +170,8 @@ Coût du niveau N : coût du niveau 1 × 2^(N − 1). Les cases ouvertes sont pl
 14. The flight between a planet and its moon has a distance of **5**: a very short trip, but a real flight.
 15. A moon can be spied on, attacked, destroyed by Stellar Colossi (see [Moon destruction](/en/combat/moon-destruction)), and receive transports. It cannot be colonized, and it does not take a colony slot.
 16. A **Sensor phalanx** can never scan a moon: a fleet stationed there stays invisible.
-17. Abandoning a planet also abandons its moon and everything on it; recolonizing that planet hands it back with its moon.
+17. Without an **Orbital Dock** (level 1 at least), a moon can neither take in a fleet on Stationing nor let one leave: a recalled fleet would have nowhere to land. The Orbital Dock requires the Automaton Factory at level 2.
+18. Abandoning a planet also abandons its moon and everything on it; recolonizing that planet hands it back with its moon.
 
 ## Formulas
 
@@ -218,6 +221,7 @@ Cost of level N: level 1 cost × 2^(N − 1). Fields opened are capped by the mo
 - **Defenses leave no debris** in a universe with default settings: only destroyed ships feed the moon chance.
 - **A small moon stays small**: its cap is set at birth, and the Lunar base never goes past it.
 - **A moon is not a shelter from everything**: invisible to the phalanx, it can still be attacked or destroyed.
+- **No fleet on the moon without an Orbital Dock**: build the Automaton Factory to level 2, then the Orbital Dock, before sheltering your ships there.
 
 ## Related pages
 
@@ -231,4 +235,4 @@ Cost of level N: level 1 cost × 2^(N − 1). Fields opened are capped by the mo
 
 if __name__ == '__main__':
     for lang in ('fr', 'en'):
-        write(lang, 'universe/moons', body(lang), published=False)
+        write(lang, 'universe/moons', body(lang))

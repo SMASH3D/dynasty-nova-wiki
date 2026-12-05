@@ -23,7 +23,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 ### Envoyer des sondes
 
-1. L'espionnage se fait en mission **Espionnage**, avec des **Éclaireurs seulement** : aucun autre vaisseau ne peut les accompagner. Le bouton d'espionnage rapide de la [vue galaxie](/fr/universe/galaxy-view) lance la même mission.
+1. L'espionnage se fait en mission **Espionnage**, avec des **Éclaireurs seulement** : aucun autre vaisseau ne peut les accompagner. Les jumelles de la [vue galaxie](/fr/universe/galaxy-view) et des favoris lancent la même mission d'un clic, avec le nombre d'Éclaireurs (1 à 10) et la vitesse que vous avez réglés.
 2. Vous pouvez espionner toute **planète ou lune** qui n'est pas à vous : un joueur protégé, un membre de votre alliance, une planète inhabitée ou abandonnée. L'espace lointain ne s'espionne pas.
 3. L'espionnage **ne compte pas** dans la limite d'attaques et ne met pas fin à votre protection.
 4. L'hydrogène facturé pour une mission d'espionnage baisse de **5 %** par niveau de **Renseignement Tactique**, jusqu'à **la moitié** au niveau 10 (arrondi à l'unité inférieure). La consommation du vol, elle, ne change pas.
@@ -60,7 +60,7 @@ $$C = (2 \times R_d - R_a) \times V \times 0{,}05$$
 
 - $C$ : chance, en pourcentage, que la vague soit abattue ;
 - $R_d$ et $R_a$ : les niveaux de la règle 10 ;
-- $V$ : nombre de vaisseaux stationnés sur la planète ou la lune espionnée.
+- $V$ : nombre de vaisseaux du propriétaire stationnés sur la planète ou la lune espionnée. Les garnisons d'alliés qui y montent la garde ne comptent pas.
 
 16. Le risque est **nul** si votre niveau atteint le **double** de celui de la cible, s'il n'y a **aucun vaisseau** en orbite (les défenses ne comptent pas), ou si la cible est inhabitée, abandonnée ou en vacances.
 17. **Un seul tirage pour toute la vague** : toutes les sondes sont abattues, ou aucune. Le nombre d'Éclaireurs ne change pas le risque. Il n'y a pas de combat. Exceptions : certains talents de l'[Ombre](/fr/dynasty/classes/shadow) ramènent une partie d'une vague prise.
@@ -103,7 +103,7 @@ Hydrogène facturé pour une mission d'espionnage, selon votre niveau de Renseig
 |---|---|---|---|---|---|---|
 | Facturé | 100 % | 95 % | 90 % | 85 % | 80 % | 75 % |
 
-| Niveau | 6 | 7 | 8 | 9 | 10 | 11 à 15 |
+| Niveau | 6 | 7 | 8 | 9 | 10 | 11 et plus |
 |---|---|---|---|---|---|---|
 | Facturé | 70 % | 65 % | 60 % | 55 % | 50 % | 50 % |
 

@@ -26,7 +26,7 @@ updated: "2026-10-30T20:31:33.918Z"
 
 ### Le pseudo
 5. Changer de pseudo est **gratuit**, au plus **une fois tous les 7 jours**. Le premier changement est possible à tout moment ; ensuite, l'onglet Compte affiche la date du prochain.
-6. Le nouveau pseudo suit les règles de l'inscription : **5 à 50 caractères**, sans espace. Il ne doit être ni pris par un autre compte, ni réservé.
+6. Le nouveau pseudo suit les règles de l'inscription : **5 à 50 caractères**, sans espace et sans « @ » : le pseudo est visible de tous, ce n'est pas une adresse e-mail. Il ne doit être ni pris par un autre compte, ni réservé.
 7. Votre pseudo est aussi votre **identifiant de connexion** : dès le changement, vous vous connectez avec le nouveau, l'ancien ne fonctionne plus. Un mail vous rappelle le nouveau pseudo.
 8. Pendant **30 jours**, votre profil affiche « Anciennement » suivi de votre ancien pseudo, et **personne d'autre ne peut le prendre**. Vous pouvez le reprendre vous-même pendant ces 30 jours, si les 7 jours depuis votre dernier changement sont passés.
 9. Les rapports déjà écrits gardent l'ancien pseudo. Pendant ces 30 jours, cliquer dessus **ouvre toujours votre profil**, sous votre nouveau pseudo.

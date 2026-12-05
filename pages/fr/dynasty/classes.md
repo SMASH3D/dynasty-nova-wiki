@@ -55,6 +55,7 @@ updated: "2026-10-15T18:57:35.140Z"
 14. L'**arbre de classe est vidé** : tous ses points vous reviennent. Vos nouveaux points de classe dépendent de la maîtrise de la nouvelle classe. Sa prochaine réinitialisation redevient gratuite.
 15. L'**arbre commun ne bouge pas**.
 16. La dynastie ne change jamais.
+17. Quand un rééquilibrage affaiblit une classe, le jeu peut offrir à ses joueurs un **changement de classe gratuit**, sans délai, affiché « Offert jusqu'au » suivi de la date. Il sert une fois. Fin novembre 2026, la baisse de Coup de maître a offert ce changement à chaque Bâtisseur, pendant 14 jours à compter de sa mise en ligne.
 
 ## Exemple chiffré
 
@@ -67,7 +68,7 @@ updated: "2026-10-15T18:57:35.140Z"
 ## Pièges fréquents
 
 - **Changer de classe pour essayer** : l'arbre de classe repart presque de zéro avec une classe neuve. Lisez d'abord sa page.
-- **Oublier le délai** : après un changement, il faut attendre 7 jours avant le suivant.
+- **Oublier le délai** : après un changement, il faut attendre 7 jours avant le suivant, sauf changement offert par un rééquilibrage.
 - **Changer pendant un raid** : une flotte ennemie en approche, ou l'une de vos attaques en route, bloque le changement jusqu'à l'impact.
 - **Croire que l'arbre commun est perdu** : il ne bouge jamais quand vous changez de classe.
 

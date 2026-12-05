@@ -167,7 +167,7 @@
    "levers": {
     "mines_production": "+{{value}} de production sur les trois mines",
     "mines_throttle_ignored": "Les trois mines ignorent {{value}} de plus de l'étranglement énergétique",
-    "hydrogen_temperature_amplitude": "Le bonus de froid du synthétiseur d'hydrogène gagne {{value}} d'amplitude",
+    "hydrogen_temperature_amplitude": "Le bonus de froid du Condensateur d'hydrogène gagne {{value}} d'amplitude",
     "plasma_effect": "+{{value}} de l'effet du bonus plasma",
     "mine_bonus_level_one": "La mine du jour produit comme si elle avait +{{value}} niveau de plus encore",
     "mine_bonus_level_other": "La mine du jour produit comme si elle avait +{{value}} niveaux de plus encore",
@@ -201,7 +201,7 @@
     "prospection_window": "Mine du jour pendant {{value}}",
     "prospection_choice": "Vous choisissez chaque jour la mine de Prospection",
     "prospected_mine_cost_reduction": "−{{value}} sur l'amélioration de la mine du jour, tant que son jour court",
-    "night_shipyard": "Le chantier spatial vide met aussi de l'avance de côté, versée aux vaisseaux et défenses",
+    "night_shipyard": "Le Dock orbital vide met aussi de l'avance de côté, versée aux vaisseaux et défenses",
     "head_start_bank": "L'avance est gardée jusqu'à {{value}} et versée sur l'ordre de votre choix",
     "shared_head_start": "L'avance d'une planète peut être versée sur un ordre d'une autre de vos planètes",
     "shared_head_start_ceiling": "Au plus {{value}} d'un ordre payé par l'avance d'une autre planète",
@@ -220,13 +220,13 @@
     "espionage_level_one": "+{{value}} niveau de profondeur pour vos rapports d'espionnage, jamais pour le jet de détection",
     "espionage_level_other": "+{{value}} niveaux de profondeur pour vos rapports d'espionnage, jamais pour le jet de détection",
     "solar_production": "+{{value}} d'énergie des centrales solaires",
-    "satellite_production": "+{{value}} d'énergie des satellites solaires",
+    "satellite_production": "+{{value}} d'énergie des Collecteurs solaires",
     "solar_temperature_amplitude": "Le bonus de chaleur de la centrale solaire et des satellites gagne {{value}} d'amplitude",
     "solar_temperature_smoothing": "La centrale solaire lit une température du jour rapprochée de {{value}} de l'écart qui la sépare du maximum du mois",
-    "satellite_cost_reduction": "−{{value}} de coût des satellites solaires",
+    "satellite_cost_reduction": "−{{value}} de coût des Collecteurs solaires",
     "fusion_hydrogen_consumption": "−{{value}} de consommation d'hydrogène de la centrale à fusion",
     "mine_energy_draw": "−{{value}} d'énergie consommée par les mines",
-    "satellite_repair": "+{{value}} de satellites solaires détruits en défense relevés gratuitement, sur la part que les débris n'ont pas prise",
+    "satellite_repair": "+{{value}} de Collecteurs solaires détruits en défense relevés gratuitement, sur la part que les débris n'ont pas prise",
     "fusion_operating_rate": "La centrale à fusion se règle comme une mine : ralentie, elle brûle d'autant moins d'hydrogène",
     "mine_overclock": "Une mine en surrégime tourne à {{value}} de son plein régime",
     "load_priority": "Sur chaque base, une mine désignée est servie en premier : elle tourne à plein tant que l'énergie couvre sa consommation, les autres se partagent le reste",
@@ -362,16 +362,16 @@
     "express_rebuild_window": "Reconstruction express ouverte pendant {{value}} après une bataille",
     "reservist_recall": "Chaque attaque subie avance la file de défenses de la planète de {{value}}",
     "reformed_line": "Pendant {{value}} après une attaque subie, les défenses qu'une nouvelle attaque détruit sur la planète sont réparées",
-    "interceptor_survival": "{{value}} de chances qu'un intercepteur reste au silo après son interception",
+    "interceptor_survival": "{{value}} de chances qu'une contre-ogive reste au silo après son interception",
     "dock_min_repair_time": "−{{value}} sur la durée minimale de réparation au dock",
     "missile_retaliation_range": "Pendant {{value}}, une base qui a frappé l'une de vos bases est à portée de vos missiles, d'où qu'elle soit",
     "missile_range_one": "+{{value}} système de portée des missiles",
     "missile_range_other": "+{{value}} systèmes de portée des missiles",
     "position_bonus_amplitude": "Le bonus de position dans le système gagne {{value}} d'amplitude",
     "mother_base_position_bonus": "La planète mère reçoit {{value}} du bonus de position de sa place dans le système",
-    "field_buildings_cost_reduction": "−{{value}} de coût du terraformeur et de la base lunaire",
+    "field_buildings_cost_reduction": "−{{value}} de coût du Modulateur planétaire et de la Base lunaire",
     "defense_loss_refund": "Une défense perdue pour de bon en bataille rend {{value}} de ce qu'elle a coûté",
-    "satellite_temperature_amplitude": "La part de l'énergie des satellites solaires qui vient de la température gagne {{value}} d'amplitude",
+    "satellite_temperature_amplitude": "La part de l'énergie des Collecteurs solaires qui vient de la température gagne {{value}} d'amplitude",
     "planet_fields_one": "+{{value}} champ sur chaque planète",
     "planet_fields_other": "+{{value}} champs sur chaque planète",
     "fleet_speed": "+{{value}} de vitesse de flotte",
@@ -490,7 +490,7 @@
     "electrolysis_crystal": "Cristal par unité d'électrolyse : {{value}}",
     "electrolysis_hydrogen": "Hydrogène par unité d'électrolyse : {{value}}",
     "electrolysis_cap": "Plafond de l'électrolyse, en multiple de la mine de la ressource : {{value}}",
-    "satellite_cluster_launch": "Les satellites solaires se construisent sur leur propre file, à côté du chantier spatial",
+    "satellite_cluster_launch": "Les Collecteurs solaires se construisent sur leur propre file, à côté de celle du Dock orbital",
     "cold_fusion": "Bases dont la centrale à fusion ne brûle plus d'hydrogène : {{value}}",
     "plant_build_speed": "+{{value}} de vitesse de construction des centrales solaires et à fusion",
     "throttle_recovered_points": "Le délestage peut rattraper {{value}} d'énergie de plus",
@@ -503,7 +503,7 @@
     "fleet_burst_cycle": "Postcombustion revient toutes les {{value}}",
     "fleet_burst_recharge": "Postcombustion se recharge {{value}} plus vite",
     "fleet_burst_min_remaining": "Postcombustion ne laisse jamais un trajet sous {{value}}",
-    "flight_relaunch": "Une flotte partie à vitesse réduite peut repasser à pleine vitesse en vol, l'hydrogène en plus payé à la relance",
+    "flight_relaunch": "Une flotte partie à vitesse réduite peut repasser à pleine vitesse en vol, sauf une attaque, un espionnage, une destruction ou une expédition à l'aller ; l'hydrogène en plus payé à la relance",
     "flight_slowdown": "Une flotte qui rentre ou en mission pacifique peut ralentir en vol, l'hydrogène économisé rendu",
     "flight_slowdown_min_speed": "Vitesse minimale d'une flotte mise en attente : {{value}}",
     "emergency_takeoff": "Une fois toutes les {{value}}, votre flotte à quai décolle seule devant une attaque qui la menace",
@@ -578,20 +578,20 @@
     "revolution_cycle": "Révolution disponible toutes les {{value}}",
     "temperature_amplitude": "Les bonus de température (le froid pour l'hydrogène, la chaleur pour le solaire) gagnent {{value}} d'amplitude",
     "solar_peak_temperature": "La centrale solaire produit toujours comme au plus chaud du mois",
-    "hydrogen_synthesis_floor": "Le synthétiseur d'hydrogène ne descend jamais sous {{value}} sur une planète trop chaude",
+    "hydrogen_synthesis_floor": "Le Condensateur d'hydrogène ne descend jamais sous {{value}} sur une planète trop chaude",
     "solar_plant_floor": "La centrale solaire ne descend jamais sous {{value}}",
     "climate_shift": "La température de chaque planète peut être décalée de {{value}} vers le froid ou le chaud",
     "climate_shift_cycle": "Le décalage de température d'une planète se règle à nouveau après {{value}}",
-    "satellite_temperature_offset": "Les satellites solaires produisent comme si la planète était {{value}} plus chaude",
-    "hydrogen_reads_min_temperature": "Le synthétiseur d'hydrogène lit la température la plus froide de la planète",
+    "satellite_temperature_offset": "Les Collecteurs solaires produisent comme si la planète était {{value}} plus chaude",
+    "hydrogen_reads_min_temperature": "Le Condensateur d'hydrogène lit la température la plus froide de la planète",
     "metal_position_bonus_amplitude": "Le bonus de position des mines de métal gagne {{value}} d'amplitude",
     "crystal_position_bonus_amplitude": "Le bonus de position des mines de cristal gagne {{value}} d'amplitude",
     "position_bonus_floor": "Chaque planète a au moins {{value}} de bonus de position sur ses mines de métal et de cristal",
     "moon_diameter_unbound": "Les lunes ne sont plus limitées par leur diamètre",
-    "terraformer_fields_one": "+{{value}} case par niveau de terraformeur",
-    "terraformer_fields_other": "+{{value}} cases par niveau de terraformeur",
-    "terraformer_base_fields_one": "Chaque niveau de terraformeur donne {{value}} case",
-    "terraformer_base_fields_other": "Chaque niveau de terraformeur donne {{value}} cases",
+    "terraformer_fields_one": "+{{value}} case par niveau de Modulateur planétaire",
+    "terraformer_fields_other": "+{{value}} cases par niveau de Modulateur planétaire",
+    "terraformer_base_fields_one": "Chaque niveau de Modulateur planétaire donne {{value}} case",
+    "terraformer_base_fields_other": "Chaque niveau de Modulateur planétaire donne {{value}} cases",
     "transplantation": "Une colonie peut être déplacée dans son système, une fois toutes les {{value}}",
     "fallow_mine_production": "+{{value}} de production des mines sur une planète en friche",
     "fallow_building_speed": "+{{value}} de vitesse de construction des bâtiments sur une planète en friche",
@@ -690,7 +690,7 @@
     },
     "common_exploration_4": {
      "name": "Pillards d'abandonnés",
-     "description": "Contre un joueur inactif, un monde en ruine ou un empire sans maître, vous pillez {{value}} de ressources en plus."
+     "description": "Contre un joueur inactif, un monde en ruine ou une base sans maître, vous pillez {{value}} de ressources en plus."
     },
     "common_exploration_5": {
      "name": "Arpenteurs",
@@ -722,7 +722,7 @@
     },
     "common_exploration_9": {
      "name": "Pillage organisé",
-     "description": "Contre un joueur inactif, un monde en ruine ou un empire sans maître, vous pillez {{value}} de ressources en plus."
+     "description": "Contre un joueur inactif, un monde en ruine ou une base sans maître, vous pillez {{value}} de ressources en plus."
     },
     "common_exploration_10": {
      "name": "Second centre d'innovation",
@@ -806,7 +806,7 @@
     },
     "shadow_infiltration_5": {
      "name": "Regard en orbite",
-     "description": "Une vague lit aussi l'autre corps de la case — la lune d'une planète, la planète d'une lune —, {{value}} niveaux plus bas, dans un second rapport. C'est là que se cachent les flottes à l'abri."
+     "description": "Une vague lit aussi l'autre corps de la case (la lune d'une planète, la planète d'une lune), {{value}} niveaux plus bas, dans un second rapport. C'est là que se cachent les flottes à l'abri."
     },
     "shadow_infiltration_6": {
      "option1": {
@@ -1145,7 +1145,7 @@
     },
     "builder_yard_5": {
      "name": "Chantier spatial de nuit",
-     "description": "Votre chantier spatial vide met lui aussi de l'avance de côté, et elle peut raccourcir vos vaisseaux et défenses."
+     "description": "Votre Dock orbital vide met lui aussi de l'avance de côté, et elle peut raccourcir vos vaisseaux et défenses."
     },
     "builder_yard_6": {
      "option1": {
@@ -1198,11 +1198,11 @@
     "builder_foundry_6": {
      "option1": {
       "name": "Crédit de chantier",
-      "description": "Un ordre démarre même s'il manque jusqu'à {{value}} de ses ressources ; le reste est prélevé sur votre production."
+      "description": "Une amélioration de bâtiment démarre même s'il manque jusqu'à {{value}} de ses ressources ; le reste est prélevé sur votre production. Ne vaut pas pour les recherches, les vaisseaux ni les défenses."
      },
      "option2": {
       "name": "Paiement en métal",
-      "description": "Le cristal ou l'hydrogène qui manque à un ordre se paie en métal : {{number}} de métal par unité manquante."
+      "description": "Le cristal ou l'hydrogène qui manque à une amélioration de bâtiment se paie en métal : {{number}} de métal par unité manquante. Ne vaut pas pour les recherches, les vaisseaux ni les défenses."
      }
     },
     "builder_foundry_7": {
@@ -1215,7 +1215,7 @@
     },
     "builder_foundry_9": {
      "name": "Commande d'État",
-     "description": "Une fois {{every2}}, l'amélioration de votre choix coûte {{value}} de moins."
+     "description": "Une fois {{every2}}, l'amélioration du bâtiment de votre choix coûte {{value}} de moins. Ne vaut pas pour les recherches, les vaisseaux ni les défenses."
     },
     "energist_overdrive_1": {
      "name": "Surrégime",
@@ -1267,11 +1267,11 @@
     },
     "energist_plants_1": {
      "name": "La nuit est courte",
-     "description": "Après une défense, {{number}} % de vos satellites solaires détruits sont relevés gratuitement, sur la part qui ne part pas en débris."
+     "description": "Après une défense, {{number}} % de vos Collecteurs solaires détruits sont relevés gratuitement, sur la part qui ne part pas en débris."
     },
     "energist_plants_2": {
      "name": "Voilure",
-     "description": "Vos satellites solaires produisent {{value}} d'énergie en plus."
+     "description": "Vos Collecteurs solaires produisent {{value}} d'énergie en plus."
     },
     "energist_plants_3": {
      "option1": {
@@ -1298,7 +1298,7 @@
      },
      "option2": {
       "name": "Essaim",
-      "description": "Vos satellites solaires coûtent {{value}} de moins."
+      "description": "Vos Collecteurs solaires coûtent {{value}} de moins."
      }
     },
     "energist_plants_7": {
@@ -1307,7 +1307,7 @@
     },
     "energist_plants_8": {
      "name": "Lancement en grappe",
-     "description": "Vos satellites solaires se construisent sur leur propre file, à côté du chantier spatial : il reste libre pour vos vaisseaux pendant qu'une grappe se monte."
+     "description": "Vos Collecteurs solaires se construisent sur leur propre file, à côté de celle du Dock orbital : il reste libre pour vos vaisseaux pendant qu'une grappe se monte."
     },
     "energist_plants_9": {
      "name": "Fusion à froid",
@@ -1315,7 +1315,7 @@
     },
     "energist_continuity_1": {
      "name": "Report de charge",
-     "description": "Un niveau de mine qui s'achève ne tire sa nouvelle consommation que {{value}} plus tard : le temps de monter la centrale qui va avec."
+     "description": "Chaque niveau de mine qui s'achève ne tire sa nouvelle consommation que {{value}} plus tard, même si vous en enchaînez plusieurs : le temps de monter la centrale qui va avec."
     },
     "energist_continuity_2": {
      "name": "Délestage",
@@ -1399,7 +1399,7 @@
     },
     "archivist_memory_7": {
      "name": "Lancée",
-     "description": "L'Élan donne {{value}} d'avance en plus au niveau suivant."
+     "description": "L'Élan donne {{value}} d'avance en plus au niveau suivant, s'il est connu."
     },
     "archivist_memory_8": {
      "name": "Mémoire vive",
@@ -1534,7 +1534,7 @@
     "navigator_thrust_6": {
      "option1": {
       "name": "Relance",
-      "description": "Une flotte partie à vitesse réduite peut repasser à pleine vitesse en vol ; l'hydrogène en plus se paie à la relance."
+      "description": "Une flotte partie à vitesse réduite peut repasser à pleine vitesse en vol, sauf une attaque, un espionnage, une destruction ou une expédition à l'aller. Le retard d'une expédition n'est jamais raccourci. L'hydrogène en plus se paie à la relance."
      },
      "option2": {
       "name": "Mise en attente",
@@ -1749,7 +1749,7 @@
     },
     "veteran_silo_1": {
      "name": "Fosses profondes",
-     "description": "Votre silo à missiles stocke {{value}} de missiles en plus."
+     "description": "Votre Arsenal balistique stocke {{value}} de missiles en plus."
     },
     "veteran_silo_2": {
      "name": "Charge creuse",
@@ -1758,7 +1758,7 @@
     "veteran_silo_3": {
      "option1": {
       "name": "Casemates",
-      "description": "Votre silo à missiles stocke encore {{value}} de missiles en plus."
+      "description": "Votre Arsenal balistique stocke encore {{value}} de missiles en plus."
      },
      "option2": {
       "name": "Allonge",
@@ -1808,7 +1808,7 @@
     "symbiote_thermal_3": {
      "option1": {
       "name": "Pôle froid",
-      "description": "Le bonus de froid de votre synthétiseur d'hydrogène est encore {{value}} plus fort."
+      "description": "Le bonus de froid de votre Condensateur d'hydrogène est encore {{value}} plus fort."
      },
      "option2": {
       "name": "Pôle chaud",
@@ -1817,7 +1817,7 @@
     },
     "symbiote_thermal_4": {
      "name": "Peau de lumière",
-     "description": "La part de l'énergie de vos satellites solaires qui vient de la température est {{value}} plus forte."
+     "description": "La part de l'énergie de vos Collecteurs solaires qui vient de la température est {{value}} plus forte."
     },
     "symbiote_thermal_5": {
      "name": "La saison longue",
@@ -1826,7 +1826,7 @@
     "symbiote_thermal_6": {
      "option1": {
       "name": "Racines profondes",
-      "description": "Sur une planète trop chaude, le rendement de votre synthétiseur d'hydrogène ne descend jamais sous {{value}}."
+      "description": "Sur une planète trop chaude, le rendement de votre Condensateur d'hydrogène ne descend jamais sous {{value}}."
      },
      "option2": {
       "name": "Soleil d'hiver",
@@ -1839,11 +1839,11 @@
     },
     "symbiote_thermal_8": {
      "name": "Satellites d'altitude",
-     "description": "Vos satellites solaires produisent comme si la planète était {{value}} plus chaude."
+     "description": "Vos Collecteurs solaires produisent comme si la planète était {{value}} plus chaude."
     },
     "symbiote_thermal_9": {
      "name": "Les deux saisons",
-     "description": "Votre synthétiseur d'hydrogène lit la température la plus froide de la planète, et non la plus chaude."
+     "description": "Votre Condensateur d'hydrogène lit la température la plus froide de la planète, et non la plus chaude."
     },
     "symbiote_growth_1": {
      "name": "Racines",
@@ -1883,12 +1883,12 @@
     },
     "symbiote_growth_7": {
      "name": "Sol vivant",
-     "description": "Votre terraformeur et votre base lunaire coûtent {{value}} de moins."
+     "description": "Votre Modulateur planétaire et votre Base lunaire coûtent {{value}} de moins."
     },
     "symbiote_growth_8": {
      "name": "Terraformeur vivant",
-     "description_one": "Chaque niveau de terraformeur donne +{{value}} case en plus de ses {{value2}}.",
-     "description_other": "Chaque niveau de terraformeur donne +{{value}} cases en plus de ses {{value2}}."
+     "description_one": "Chaque niveau de Modulateur planétaire donne +{{value}} case en plus de ses {{value2}}.",
+     "description_other": "Chaque niveau de Modulateur planétaire donne +{{value}} cases en plus de ses {{value2}}."
     },
     "symbiote_growth_9": {
      "name": "Transplantation",
@@ -2147,11 +2147,11 @@
     "theorist_network_3": {
      "option1": {
       "name": "Antenne lointaine",
-      "description": "Le réseau d'étude accepte les centres d'innovation jusqu'à {{number}} niveaux sous celui qui étudie : pour un empire de jeunes colonies."
+      "description": "Le réseau d'étude accepte les centres d'innovation jusqu'à {{number}} niveaux sous celui qui étudie : pour une dynastie aux colonies jeunes."
      },
      "option2": {
       "name": "Labo-mère",
-      "description": "Le centre d'innovation qui étudie compte {{number}} niveaux de plus : pour un empire compact."
+      "description": "Le centre d'innovation qui étudie compte {{number}} niveaux de plus : pour une dynastie aux bases groupées."
      }
     },
     "theorist_network_4": {
@@ -2242,14 +2242,14 @@
     "name": "L'Héritage",
     "people": "Humains, augmentés, cyborgs, clones",
     "motto": "On ne laisse personne derrière.",
-    "fiction": "L'Héritage n'est pas un empire, c'est une dette. Quand l'Ancienne Terre est devenue inhabitable, ce qui a été emporté n'était ni l'or ni les armes : c'étaient les archives. Des chansons, des recettes, le bruit de la pluie sur une tôle. Les descendants de ces convois ont fait de la conservation une politique et de la logistique une religion — on ne perd rien, on ne jette rien, on ne laisse personne. Cela produit une civilisation obstinée plutôt que brillante. L'Héritage ne gagne pas parce qu'il invente le plus vite, mais parce qu'il répare, récupère et recommence plus longtemps que les autres. Ses vaisseaux sont réparés cinq fois, ses vétérans refusent les décorations, ses mineurs ne changent jamais de rotation. Sa faiblesse est son conservatisme : ce qui a marché une fois est réputé sacré.",
+    "fiction": "L'Héritage n'est pas un empire, c'est une dette. Quand l'Ancienne Terre est devenue inhabitable, ce qui a été emporté n'était ni l'or ni les armes : c'étaient les archives. Des chansons, des recettes, le bruit de la pluie sur une tôle. Les descendants de ces convois ont fait de la conservation une politique et de la logistique une religion. On ne perd rien, on ne jette rien, on ne laisse personne. Cela produit une civilisation obstinée plutôt que brillante. L'Héritage ne gagne pas parce qu'il invente le plus vite, mais parce qu'il répare, récupère et recommence plus longtemps que les autres. Ses vaisseaux sont réparés cinq fois, ses vétérans refusent les décorations, ses mineurs ne changent jamais de rotation. Sa faiblesse est son conservatisme : ce qui a marché une fois est réputé sacré.",
     "visualIdentity": "Métal usé, orange industriel, bleu-argent d'uniforme, or de médaille. Des visages marqués, des cicatrices, des implants qui se voient. Des astéroïdes, des passerelles, des ateliers, des lunes cratérisées."
    },
    "accord": {
     "name": "L'Accord",
     "people": "Xénos de multiples espèces",
     "motto": "S'accorder, ou trembler.",
-    "fiction": "L'Accord n'est pas une espèce, c'est un protocole. Les Uxari ne parlent pas : ils s'accordent, sur des fréquences que l'oreille humaine prend pour du silence, et deux Uxari en désaccord font trembler les cloisons. Ce mode de résolution — se mettre au diapason plutôt que se soumettre — a été adopté par une douzaine d'espèces qui n'ont en commun ni air, ni durée de vie, ni notion de promesse. Il en résulte une civilisation patiente et hétérogène, où un parasite royal, une prêtresse lunaire et un forgeron de magma siègent au même accord sans se ressembler. L'Accord ne construit pas plus vite : il attend mieux, écoute plus loin et s'adapte à ce que les autres subissent. Sa faiblesse est la lenteur de décision — un accord se renégocie, et cela prend parfois une décennie.",
+    "fiction": "L'Accord n'est pas une espèce, c'est un protocole. Les Uxari ne parlent pas : ils s'accordent, sur des fréquences que l'oreille humaine prend pour du silence, et deux Uxari en désaccord font trembler les cloisons. Ce mode de résolution, se mettre au diapason plutôt que se soumettre, a été adopté par une douzaine d'espèces qui n'ont en commun ni air, ni durée de vie, ni notion de promesse. Il en résulte une civilisation patiente et hétérogène, où un parasite royal, une prêtresse lunaire et un forgeron de magma siègent au même accord sans se ressembler. L'Accord ne construit pas plus vite : il attend mieux, écoute plus loin et s'adapte à ce que les autres subissent. Sa faiblesse est la lenteur de décision : un accord se renégocie, et cela prend parfois une décennie.",
     "visualIdentity": "Bioluminescence, turquoise et violet, vert chlorophylle, or solaire. Des peaux translucides, des chitines, des tentacules, des yeux sans pupille. Des jungles, des ruches, des récifs, des sphères de Dyson, des lunes mortes."
    },
    "choir": {
@@ -2286,7 +2286,7 @@
     "name": "Énergéticien",
     "motto": "Le pouls",
     "role": "Le maître de l'énergie : un seul levier qui fait tourner vos trois mines à la fois.",
-    "description": "L'énergie n'est ni stockée ni dépensée : elle étrangle. Le rapport entre l'énergie produite et l'énergie consommée règle vos trois mines à la fois — l'Énergéticien est la seule classe dont le bonus se répercute partout d'un coup."
+    "description": "L'énergie n'est ni stockée ni dépensée : elle étrangle. Le rapport entre l'énergie produite et l'énergie consommée règle vos trois mines à la fois. L'Énergéticien est la seule classe dont le bonus se répercute partout d'un coup."
    },
    "theorist": {
     "name": "Théoricien",
@@ -2304,7 +2304,7 @@
     "name": "Navigateur",
     "motto": "Arriver",
     "role": "Arriver le premier : la vitesse, le carburant et la soute.",
-    "description": "Le temps de vol, le carburant et la soute. Trois leviers que rien ne partage avec le combat, et qui décident pourtant de la moitié des batailles — parce qu'arriver plus tôt, c'est arriver avant la flotte adverse."
+    "description": "Le temps de vol, le carburant et la soute. Trois leviers que rien ne partage avec le combat, et qui décident pourtant de la moitié des batailles : parce qu'arriver plus tôt, c'est arriver avant la flotte adverse."
    },
    "shadow": {
     "name": "Ombre",
@@ -2343,13 +2343,13 @@
     "common": {
      "tab": "Commun",
      "name": "Arbre commun",
-     "banner": "Arbre commun — {{points}} points, un par niveau. Il ne change pas quand vous changez de classe.",
+     "banner": "Arbre commun · {{points}} points, un par niveau. Il ne change pas quand vous changez de classe.",
      "respecTitle": "Réinitialiser l'arbre commun ?"
     },
     "class": {
      "tab": "Classe",
      "name": "Arbre de classe",
-     "banner": "Arbre de classe — {{points}} points, gagnés en jouant votre classe.",
+     "banner": "Arbre de classe · {{points}} points, gagnés en jouant votre classe.",
      "respecTitle": "Réinitialiser l'arbre de classe ?"
     },
     "abilities": {
@@ -2373,7 +2373,7 @@
     "ranks": "Nœud à rangs",
     "key": "Nœud clé",
     "choice": "Nœud de choix",
-    "capstone": "Capstone de branche"
+    "capstone": "Clé de voûte de la branche"
    },
    "rank": "Rang {{rank}}/{{max}}",
    "current": "Actuel",
@@ -2446,7 +2446,7 @@
     "hostileFleetIncoming": "Une flotte ennemie se dirige vers l'une de vos planètes : votre arbre reste tel quel jusqu'à son arrivée.",
     "combatFleetInFlight": "Une de vos flottes d'attaque est en vol : votre arbre reste tel quel jusqu'à son arrivée.",
     "respecCooldown": "L'arbre a été réinitialisé il y a moins d'un jour : attendez la fin du délai.",
-    "notEnoughStellarPoints": "Vous n'avez pas assez de Points Stellaires.",
+    "notEnoughStellarPoints": "Vous n'avez pas assez de points stellaires.",
     "constructionInProgress": "Un ordre est en production : un build enregistré ne s'applique qu'une fois celui-ci terminé.",
     "buildOverMastery": "Ce build demande plus de points que la maîtrise de votre classe ne vous permet d’en dépenser.",
     "buildOfOtherClass": "Ce build appartient à une autre classe.",
@@ -2467,17 +2467,17 @@
    "respec": {
     "button": "Réinitialiser l'arbre ({{price}})",
     "free": "gratuit",
-    "cost": "{{cost}} Points Stellaires",
+    "cost": "{{cost}} points stellaires",
     "cooldown": "Prochaine réinitialisation dans {{time}}",
     "nothingToReset": "Aucun point dépensé : rien à réinitialiser.",
     "confirmBody_one": "{{count}} point dépensé vous revient, à placer de nouveau comme vous le voulez.",
     "confirmBody_other": "Les {{count}} points dépensés vous reviennent, à répartir de nouveau comme vous le voulez.",
-    "confirmFree": "Cette première réinitialisation est gratuite ; les suivantes coûteront {{cost}} Points Stellaires, avec un délai entre deux.",
-    "confirmPaid": "Elle coûte {{cost}} Points Stellaires, et la suivante n'ouvrira qu'après un délai.",
+    "confirmFree": "Cette première réinitialisation est gratuite ; les suivantes coûteront {{cost}} points stellaires, avec un délai entre deux.",
+    "confirmPaid": "Elle coûte {{cost}} points stellaires, et la suivante n'ouvrira qu'après un délai.",
     "confirm": "Réinitialiser ({{price}})",
     "cancel": "Annuler",
-    "explainFree": "Les points validés ne se retirent plus un à un : la réinitialisation les libère tous. La première est gratuite, les suivantes coûtent {{cost}} Points Stellaires.",
-    "explainPaid": "Les points validés ne se retirent plus un à un : la réinitialisation les libère tous, pour {{cost}} Points Stellaires.",
+    "explainFree": "Les points validés ne se retirent plus un à un : la réinitialisation les libère tous. La première est gratuite, les suivantes coûtent {{cost}} points stellaires.",
+    "explainPaid": "Les points validés ne se retirent plus un à un : la réinitialisation les libère tous, pour {{cost}} points stellaires.",
     "pendingDropped_one": "{{count}} point en attente est abandonné aussi.",
     "pendingDropped_other": "Vos {{count}} points en attente sont abandonnés aussi."
    },
@@ -2521,7 +2521,7 @@
    },
    "ultimate": {
     "badge": "Niveau {{level}}",
-    "title": "Ultime — deux conditions",
+    "title": "Ultime : deux conditions",
     "level": "Niveau de joueur {{required}} (vous êtes niveau {{level}})",
     "branch": "Tous les nœuds au-dessus de lui dans la branche {{branch}} complets"
    },
@@ -2589,12 +2589,12 @@
      "resourceBar": "Se règle dans la fenêtre du métal, du cristal ou de l'hydrogène de la barre de ressources.",
      "abandonedRaid": "Se déclenche seule quand vous pillez une planète abandonnée.",
      "missileStrike": "Se tire depuis la galaxie, en lançant des missiles sur une planète.",
-     "silo": "Se règle sur le silo à missiles, page Défenses.",
+     "silo": "Se règle sur le Arsenal balistique, page Défenses.",
      "debrisCell": "Se pose sur un champ de débris, depuis sa case dans la galaxie.",
      "spySend": "Accompagne vos sondes d'espionnage, envoyées depuis la galaxie.",
      "reports": "S'utilise depuis vos rapports d'espionnage.",
      "reportsSelection": "Sélectionnez des rapports d'espionnage sur la page Rapports pour préparer la tournée.",
-     "phalanx": "Fonctionne avec la phalange de capteur de vos lunes.",
+     "phalanx": "Fonctionne avec la phalange de capteurs de vos lunes.",
      "auto": "Se déclenche seule : rien à faire."
     },
     "goTo": {
@@ -2785,7 +2785,7 @@
    "levers": {
     "mines_production": "+{{value}} production on all three mines",
     "mines_throttle_ignored": "All three mines ignore a further {{value}} of the energy shortfall",
-    "hydrogen_temperature_amplitude": "The hydrogen synthesizer's cold bonus gains {{value}} amplitude",
+    "hydrogen_temperature_amplitude": "The Hydrogen Condenser's cold bonus gains {{value}} amplitude",
     "plasma_effect": "+{{value}} to the effect of the plasma bonus",
     "mine_bonus_level_one": "The mine of the day produces as if it had +{{value}} more level",
     "mine_bonus_level_other": "The mine of the day produces as if it had +{{value}} more levels",
@@ -2819,7 +2819,7 @@
     "prospection_window": "Mine of the day for {{value}}",
     "prospection_choice": "You pick the Prospecting mine every day",
     "prospected_mine_cost_reduction": "−{{value}} on upgrading the mine of the day, while its day runs",
-    "night_shipyard": "An idle shipyard sets head start aside too, paid into ships and defenses",
+    "night_shipyard": "An idle Orbital Dock sets head start aside too, paid into ships and defenses",
     "head_start_bank": "Head start is kept up to {{value}} and paid into the order of your choice",
     "shared_head_start": "A planet's head start can be paid into an order on another of your planets",
     "shared_head_start_ceiling": "At most {{value}} of an order paid by another planet's head start",
@@ -2838,13 +2838,13 @@
     "espionage_level_one": "+{{value}} level of depth for your spy reports, never for the detection roll",
     "espionage_level_other": "+{{value}} levels of depth for your spy reports, never for the detection roll",
     "solar_production": "+{{value}} solar plant energy",
-    "satellite_production": "+{{value}} solar satellite energy",
+    "satellite_production": "+{{value}} Solar Collector energy",
     "solar_temperature_amplitude": "The heat bonus of the solar plant and satellites gains {{value}} amplitude",
     "solar_temperature_smoothing": "The solar plant reads a temperature of the day that closes {{value}} of the gap to the month's maximum",
-    "satellite_cost_reduction": "−{{value}} solar satellite cost",
+    "satellite_cost_reduction": "−{{value}} Solar Collector cost",
     "fusion_hydrogen_consumption": "−{{value}} fusion plant hydrogen consumption",
     "mine_energy_draw": "−{{value}} energy drawn by the mines",
-    "satellite_repair": "+{{value}} of the solar satellites destroyed in defense restored for free, on the share the debris did not take",
+    "satellite_repair": "+{{value}} of the Solar Collectors destroyed in defense restored for free, on the share the debris did not take",
     "fusion_operating_rate": "The fusion plant's operating rate can be adjusted like a mine's: slowed down, it burns that much less hydrogen",
     "mine_overclock": "An overclocked mine runs at {{value}} of its full rate",
     "load_priority": "On each base, a mine of your choice is served first: it runs at full power as long as energy covers its draw, the others share the rest",
@@ -2914,7 +2914,7 @@
     "loss_indemnity": "+{{value}} of the value of ships lost paid at once",
     "defeat_lessons": "+{{value}} combat research speed after a battle lost",
     "defeat_lessons_window": "For {{value}} after the battle",
-    "registry_shipyard_lane": "The registry rebuilds on its own shipyard line",
+    "registry_shipyard_lane": "The registry rebuilds on its own Orbital Dock line",
     "combat_recycling": "The recyclers of an attack fleet harvest the battle's debris on arrival, after the loot",
     "loading_priority": "Loot and debris that do not fit in the hold load in the order of your choice, instead of pro rata",
     "ruin_loot_rate": "+{{value}} loot rate against an abandoned planet",
@@ -2980,16 +2980,16 @@
     "express_rebuild_window": "Express rebuild open for {{value}} after a battle",
     "reservist_recall": "Each attack suffered moves the planet's defense queue {{value}} forward",
     "reformed_line": "For {{value}} after an attack suffered, the defenses a new attack destroys on the planet are repaired",
-    "interceptor_survival": "{{value}} chance that an interceptor stays in the silo after intercepting",
+    "interceptor_survival": "{{value}} chance that an anti-ballistic missile stays in the silo after intercepting",
     "dock_min_repair_time": "−{{value}} off the dock's shortest repair time",
     "missile_retaliation_range": "For {{value}}, a base that struck one of your bases is within range of your missiles, wherever it is",
     "missile_range_one": "+{{value}} system of missile range",
     "missile_range_other": "+{{value}} systems of missile range",
     "position_bonus_amplitude": "The system position bonus gains {{value}} amplitude",
     "mother_base_position_bonus": "The mother planet receives {{value}} of the position bonus of its place in the system",
-    "field_buildings_cost_reduction": "−{{value}} terraformer and lunar base cost",
+    "field_buildings_cost_reduction": "−{{value}} Planetary Modulator and Lunar Base cost",
     "defense_loss_refund": "A defense lost for good in battle gives back {{value}} of what it cost",
-    "satellite_temperature_amplitude": "The share of solar satellites' energy that comes from temperature gains {{value}} amplitude",
+    "satellite_temperature_amplitude": "The share of Solar Collectors' energy that comes from temperature gains {{value}} amplitude",
     "planet_fields_one": "+{{value}} field on every planet",
     "planet_fields_other": "+{{value}} fields on every planet",
     "fleet_speed": "+{{value}} fleet speed",
@@ -3108,7 +3108,7 @@
     "electrolysis_crystal": "Crystal per unit of electrolysis: {{value}}",
     "electrolysis_hydrogen": "Hydrogen per unit of electrolysis: {{value}}",
     "electrolysis_cap": "Electrolysis cap, as a multiple of the resource's mine: {{value}}",
-    "satellite_cluster_launch": "Solar satellites are built on their own line, beside the shipyard",
+    "satellite_cluster_launch": "Solar Collectors are built on their own line, beside the Orbital Dock's",
     "cold_fusion": "Bases whose fusion plant burns no hydrogen: {{value}}",
     "plant_build_speed": "+{{value}} solar and fusion plant construction speed",
     "throttle_recovered_points": "Load shedding can win back {{value}} more energy",
@@ -3121,7 +3121,7 @@
     "fleet_burst_cycle": "Afterburner comes back every {{value}}",
     "fleet_burst_recharge": "Afterburner recharges {{value}} sooner",
     "fleet_burst_min_remaining": "Afterburner never leaves a trip under {{value}}",
-    "flight_relaunch": "A fleet sent at reduced speed can go back to full speed in flight, the extra hydrogen paid then",
+    "flight_relaunch": "A fleet sent at reduced speed can go back to full speed in flight, except an attack, a spy run, a destroy run or an expedition on its way out; the extra hydrogen paid then",
     "flight_slowdown": "A fleet flying home or on a peaceful mission can slow down in flight, the hydrogen saved given back",
     "flight_slowdown_min_speed": "Lowest speed of a fleet in a holding pattern: {{value}}",
     "emergency_takeoff": "Once every {{value}}, your docked fleet takes off on its own ahead of an attack that threatens it",
@@ -3196,20 +3196,20 @@
     "revolution_cycle": "Revolution available every {{value}}",
     "temperature_amplitude": "The temperature bonuses (cold for hydrogen, heat for solar) gain {{value}} amplitude",
     "solar_peak_temperature": "The solar plant always produces as at the month's hottest",
-    "hydrogen_synthesis_floor": "The hydrogen synthesizer never drops below {{value}} on a planet too hot for it",
+    "hydrogen_synthesis_floor": "The Hydrogen Condenser never drops below {{value}} on a planet too hot for it",
     "solar_plant_floor": "The solar plant never drops below {{value}}",
     "climate_shift": "Each planet's temperature can be shifted by {{value}} toward the cold or the heat",
     "climate_shift_cycle": "A planet's temperature shift can be set again after {{value}}",
-    "satellite_temperature_offset": "Solar satellites produce as if the planet were {{value}} hotter",
-    "hydrogen_reads_min_temperature": "The hydrogen synthesizer reads the planet's coldest temperature",
+    "satellite_temperature_offset": "Solar Collectors produce as if the planet were {{value}} hotter",
+    "hydrogen_reads_min_temperature": "The Hydrogen Condenser reads the planet's coldest temperature",
     "metal_position_bonus_amplitude": "The metal mines' position bonus gains {{value}} amplitude",
     "crystal_position_bonus_amplitude": "The crystal mines' position bonus gains {{value}} amplitude",
     "position_bonus_floor": "Every planet gets at least {{value}} position bonus on its metal and crystal mines",
     "moon_diameter_unbound": "Moons are no longer bounded by their diameter",
-    "terraformer_fields_one": "+{{value}} field per terraformer level",
-    "terraformer_fields_other": "+{{value}} fields per terraformer level",
-    "terraformer_base_fields_one": "Each terraformer level gives {{value}} field",
-    "terraformer_base_fields_other": "Each terraformer level gives {{value}} fields",
+    "terraformer_fields_one": "+{{value}} field per Planetary Modulator level",
+    "terraformer_fields_other": "+{{value}} fields per Planetary Modulator level",
+    "terraformer_base_fields_one": "Each Planetary Modulator level gives {{value}} field",
+    "terraformer_base_fields_other": "Each Planetary Modulator level gives {{value}} fields",
     "transplantation": "A colony can move within its system, once every {{value}}",
     "fallow_mine_production": "+{{value}} mine production on a fallow planet",
     "fallow_building_speed": "+{{value}} building speed on a fallow planet",
@@ -3308,7 +3308,7 @@
     },
     "common_exploration_4": {
      "name": "Derelict Raiders",
-     "description": "Against an inactive player, a ruined world or a masterless empire, you plunder {{value}} more resources."
+     "description": "Against an inactive player, a ruined world or a masterless base, you plunder {{value}} more resources."
     },
     "common_exploration_5": {
      "name": "Surveyors",
@@ -3340,7 +3340,7 @@
     },
     "common_exploration_9": {
      "name": "Organised Plunder",
-     "description": "Against an inactive player, a ruined world or a masterless empire, you plunder {{value}} more resources."
+     "description": "Against an inactive player, a ruined world or a masterless base, you plunder {{value}} more resources."
     },
     "common_exploration_10": {
      "name": "Second Innovation Center",
@@ -3424,7 +3424,7 @@
     },
     "shadow_infiltration_5": {
      "name": "Orbital Glance",
-     "description": "A wave also reads the other body of the cell — a planet's moon, a moon's planet —, {{value}} levels lower, in a second report. That is where sheltered fleets hide."
+     "description": "A wave also reads the other body of the cell (a planet's moon, a moon's planet), {{value}} levels lower, in a second report. That is where sheltered fleets hide."
     },
     "shadow_infiltration_6": {
      "option1": {
@@ -3763,7 +3763,7 @@
     },
     "builder_yard_5": {
      "name": "Night shipyard",
-     "description": "Your idle shipyard sets head start aside too, and it can shorten your ships and defenses."
+     "description": "Your idle Orbital Dock sets head start aside too, and it can shorten your ships and defenses."
     },
     "builder_yard_6": {
      "option1": {
@@ -3816,11 +3816,11 @@
     "builder_foundry_6": {
      "option1": {
       "name": "Yard credit",
-      "description": "An order starts even when up to {{value}} of its resources are missing; the rest is taken from your production."
+      "description": "A building upgrade starts even when up to {{value}} of its resources are missing; the rest is taken from your production. Does not apply to research, ships or defenses."
      },
      "option2": {
       "name": "Metal payment",
-      "description": "The crystal or hydrogen an order lacks is paid in metal: {{number}} metal per missing unit."
+      "description": "The crystal or hydrogen a building upgrade lacks is paid in metal: {{number}} metal per missing unit. Does not apply to research, ships or defenses."
      }
     },
     "builder_foundry_7": {
@@ -3833,7 +3833,7 @@
     },
     "builder_foundry_9": {
      "name": "State order",
-     "description": "Once {{every2}}, the upgrade of your choice costs {{value}} less."
+     "description": "Once {{every2}}, the building upgrade of your choice costs {{value}} less. Does not apply to research, ships or defenses."
     },
     "energist_overdrive_1": {
      "name": "Overdrive",
@@ -3885,11 +3885,11 @@
     },
     "energist_plants_1": {
      "name": "The Night Is Short",
-     "description": "After a defense, {{number}}% of your destroyed solar satellites are raised again for free, on the share that does not go to debris."
+     "description": "After a defense, {{number}}% of your destroyed Solar Collectors are raised again for free, on the share that does not go to debris."
     },
     "energist_plants_2": {
      "name": "Sails",
-     "description": "Your solar satellites produce {{value}} more energy."
+     "description": "Your Solar Collectors produce {{value}} more energy."
     },
     "energist_plants_3": {
      "option1": {
@@ -3916,7 +3916,7 @@
      },
      "option2": {
       "name": "Swarm",
-      "description": "Your solar satellites cost {{value}} less."
+      "description": "Your Solar Collectors cost {{value}} less."
      }
     },
     "energist_plants_7": {
@@ -3925,7 +3925,7 @@
     },
     "energist_plants_8": {
      "name": "Cluster Launch",
-     "description": "Your solar satellites are built on their own line, beside the shipyard: it stays free for your ships while a cluster goes up."
+     "description": "Your Solar Collectors are built on their own line, beside the Orbital Dock's: it stays free for your ships while a cluster goes up."
     },
     "energist_plants_9": {
      "name": "Cold Fusion",
@@ -3933,7 +3933,7 @@
     },
     "energist_continuity_1": {
      "name": "Deferred Load",
-     "description": "A mine level just completed draws its new consumption only {{value}} later: time to raise the plant that goes with it."
+     "description": "Each mine level just completed draws its new consumption only {{value}} later, even when you chain several: time to raise the plant that goes with them."
     },
     "energist_continuity_2": {
      "name": "Load Shedding",
@@ -4017,7 +4017,7 @@
     },
     "archivist_memory_7": {
      "name": "Headway",
-     "description": "Momentum gives the next level {{value}} more head start."
+     "description": "Momentum gives the next level, if known, {{value}} more head start."
     },
     "archivist_memory_8": {
      "name": "Working Memory",
@@ -4121,7 +4121,7 @@
     },
     "archivist_registry_9": {
      "name": "Relief Yard",
-     "description": "The registry rebuilds on a second shipyard line, alongside your normal one: no more choosing between rearming and building on."
+     "description": "The registry rebuilds on a second Orbital Dock line, alongside your normal one: no more choosing between rearming and building on."
     },
     "navigator_thrust_1": {
      "name": "Afterburner",
@@ -4152,7 +4152,7 @@
     "navigator_thrust_6": {
      "option1": {
       "name": "Relaunch",
-      "description": "A fleet sent at reduced speed can go back to full speed in flight; the extra hydrogen is paid when it does."
+      "description": "A fleet sent at reduced speed can go back to full speed in flight, except an attack, a spy run, a destroy run or an expedition on its way out. An expedition's delay is never shortened. The extra hydrogen is paid when it does."
      },
      "option2": {
       "name": "Holding Pattern",
@@ -4426,7 +4426,7 @@
     "symbiote_thermal_3": {
      "option1": {
       "name": "Cold Pole",
-      "description": "Your hydrogen synthesizer's cold bonus is {{value}} stronger still."
+      "description": "Your Hydrogen Condenser's cold bonus is {{value}} stronger still."
      },
      "option2": {
       "name": "Hot Pole",
@@ -4435,7 +4435,7 @@
     },
     "symbiote_thermal_4": {
      "name": "Skin of Light",
-     "description": "The share of your solar satellites' energy that comes from temperature is {{value}} stronger."
+     "description": "The share of your Solar Collectors' energy that comes from temperature is {{value}} stronger."
     },
     "symbiote_thermal_5": {
      "name": "The Long Season",
@@ -4444,7 +4444,7 @@
     "symbiote_thermal_6": {
      "option1": {
       "name": "Deep Roots",
-      "description": "On a planet too hot for it, your hydrogen synthesizer's yield never drops below {{value}}."
+      "description": "On a planet too hot for it, your Hydrogen Condenser's yield never drops below {{value}}."
      },
      "option2": {
       "name": "Winter Sun",
@@ -4457,11 +4457,11 @@
     },
     "symbiote_thermal_8": {
      "name": "High-Altitude Satellites",
-     "description": "Your solar satellites produce as if the planet were {{value}} hotter."
+     "description": "Your Solar Collectors produce as if the planet were {{value}} hotter."
     },
     "symbiote_thermal_9": {
      "name": "The Two Seasons",
-     "description": "Your hydrogen synthesizer reads the planet's coldest temperature, not its hottest."
+     "description": "Your Hydrogen Condenser reads the planet's coldest temperature, not its hottest."
     },
     "symbiote_growth_1": {
      "name": "Roots",
@@ -4501,12 +4501,12 @@
     },
     "symbiote_growth_7": {
      "name": "Living Soil",
-     "description": "Your terraformer and lunar base cost {{value}} less."
+     "description": "Your Planetary Modulator and Lunar Base cost {{value}} less."
     },
     "symbiote_growth_8": {
      "name": "Living Terraformer",
-     "description_one": "Each terraformer level gives +{{value}} field on top of its {{value2}}.",
-     "description_other": "Each terraformer level gives +{{value}} fields on top of its {{value2}}."
+     "description_one": "Each Planetary Modulator level gives +{{value}} field on top of its {{value2}}.",
+     "description_other": "Each Planetary Modulator level gives +{{value}} fields on top of its {{value2}}."
     },
     "symbiote_growth_9": {
      "name": "Transplantation",
@@ -4765,11 +4765,11 @@
     "theorist_network_3": {
      "option1": {
       "name": "Distant Antenna",
-      "description": "The study network accepts labs up to {{number}} levels below the studying one: for an empire of young colonies."
+      "description": "The study network accepts labs up to {{number}} levels below the studying one: for a dynasty of young colonies."
      },
      "option2": {
       "name": "Mother Lab",
-      "description": "The studying lab counts {{number}} levels higher: for a compact empire."
+      "description": "The studying lab counts {{number}} levels higher: for a dynasty with few, close bases."
      }
     },
     "theorist_network_4": {
@@ -4860,14 +4860,14 @@
     "name": "The Heritage",
     "people": "Humans, the augmented, cyborgs, clones",
     "motto": "No one gets left behind.",
-    "fiction": "The Heritage is not an empire, it is a debt. When Old Earth became uninhabitable, what was carried away was neither gold nor weapons: it was the archives. Songs, recipes, the sound of rain on a metal roof. The descendants of those convoys made preservation a policy and logistics a religion — nothing is lost, nothing is thrown away, no one is left. The result is a stubborn civilisation rather than a brilliant one. The Heritage does not win because it invents fastest, but because it repairs, salvages and starts over for longer than anyone else. Its ships are repaired five times, its veterans refuse medals, its miners never change rotation. Its weakness is its conservatism: what worked once is held sacred.",
+    "fiction": "The Heritage is not an empire, it is a debt. When Old Earth became uninhabitable, what was carried away was neither gold nor weapons: it was the archives. Songs, recipes, the sound of rain on a metal roof. The descendants of those convoys made preservation a policy and logistics a religion. Nothing is lost, nothing is thrown away, no one is left. The result is a stubborn civilisation rather than a brilliant one. The Heritage does not win because it invents fastest, but because it repairs, salvages and starts over for longer than anyone else. Its ships are repaired five times, its veterans refuse medals, its miners never change rotation. Its weakness is its conservatism: what worked once is held sacred.",
     "visualIdentity": "Worn metal, industrial orange, the blue-silver of uniforms, the gold of medals. Weathered faces, scars, implants that show. Asteroids, gangways, workshops, cratered moons."
    },
    "accord": {
     "name": "The Accord",
     "people": "Xenos of many species",
     "motto": "Attune, or tremble.",
-    "fiction": "The Accord is not a species, it is a protocol. The Uxari do not speak: they attune, on frequencies the human ear mistakes for silence, and two Uxari in disagreement make the bulkheads shake. This way of settling things — coming into tune rather than submitting — was adopted by a dozen species that share neither air, nor lifespan, nor any notion of a promise. The result is a patient, mixed civilisation, where a royal parasite, a lunar priestess and a magma smith sit in the same accord without resembling one another. The Accord does not build faster: it waits better, listens further and adapts to what others endure. Its weakness is slow decision-making — an accord gets renegotiated, and that sometimes takes a decade.",
+    "fiction": "The Accord is not a species, it is a protocol. The Uxari do not speak: they attune, on frequencies the human ear mistakes for silence, and two Uxari in disagreement make the bulkheads shake. This way of settling things, coming into tune rather than submitting, was adopted by a dozen species that share neither air, nor lifespan, nor any notion of a promise. The result is a patient, mixed civilisation, where a royal parasite, a lunar priestess and a magma smith sit in the same accord without resembling one another. The Accord does not build faster: it waits better, listens further and adapts to what others endure. Its weakness is slow decision-making: an accord gets renegotiated, and that sometimes takes a decade.",
     "visualIdentity": "Bioluminescence, turquoise and violet, chlorophyll green, solar gold. Translucent skins, chitin, tentacles, pupilless eyes. Jungles, hives, reefs, Dyson spheres, dead moons."
    },
    "choir": {
@@ -4904,7 +4904,7 @@
     "name": "Energetician",
     "motto": "The pulse",
     "role": "The master of energy: one lever that drives all three of your mines at once.",
-    "description": "Energy is neither stored nor spent: it chokes. The ratio between energy produced and energy consumed drives all three mines at once — the Energetician is the only class whose bonus spreads everywhere in one go."
+    "description": "Energy is neither stored nor spent: it chokes. The ratio between energy produced and energy consumed drives all three mines at once. The Energetician is the only class whose bonus spreads everywhere in one go."
    },
    "theorist": {
     "name": "Theorist",
@@ -4922,12 +4922,12 @@
     "name": "Navigator",
     "motto": "Arrive",
     "role": "Arrive first: speed, fuel and cargo hold.",
-    "description": "Flight time, fuel and cargo. Three levers that share nothing with combat, and yet decide half of all battles — because arriving earlier means arriving before the enemy fleet."
+    "description": "Flight time, fuel and cargo. Three levers that share nothing with combat, and yet decide half of all battles: because arriving earlier means arriving before the enemy fleet."
    },
    "shadow": {
     "name": "Shadow",
     "motto": "Know without being seen",
-    "role": "Intelligence both ways: see into other empires, stay unseen in your own.",
+    "role": "Intelligence both ways: see into other dynasties, stay unseen in your own.",
     "description": "Espionage is a complete system: report depth, counter-espionage, intrusion detection. The Shadow plays intelligence both ways."
    },
    "archivist": {
@@ -4961,13 +4961,13 @@
     "common": {
      "tab": "Common",
      "name": "Common tree",
-     "banner": "Common tree — {{points}} points, one per level. It stays as it is when you change class.",
+     "banner": "Common tree · {{points}} points, one per level. It stays as it is when you change class.",
      "respecTitle": "Reset the common tree?"
     },
     "class": {
      "tab": "Class",
      "name": "Class tree",
-     "banner": "Class tree — {{points}} points, earned by playing your class.",
+     "banner": "Class tree · {{points}} points, earned by playing your class.",
      "respecTitle": "Reset the class tree?"
     },
     "abilities": {
@@ -5139,7 +5139,7 @@
    },
    "ultimate": {
     "badge": "Level {{level}}",
-    "title": "Ultimate — two conditions",
+    "title": "Ultimate: two conditions",
     "level": "Player level {{required}} (you are level {{level}})",
     "branch": "Every node above it in the {{branch}} branch complete"
    },

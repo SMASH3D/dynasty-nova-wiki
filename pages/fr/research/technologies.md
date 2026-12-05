@@ -14,11 +14,19 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 # Liste des technologies
 
-> **En bref** : les 17 technologies se recherchent dans un Centre d'innovation. Un niveau acquis vaut pour toutes vos planètes de l'univers. Elles débloquent bâtiments, vaisseaux et défenses, et donnent des bonus permanents : production, énergie, vitesse, soute, combat, espionnage, colonies, emplacements de flotte. Une seule étude avance à la fois dans tout l'empire.
+> **En bref** : les 17 technologies se recherchent dans un Centre d'innovation. Un niveau acquis vaut pour toutes vos planètes de l'univers. Elles débloquent bâtiments, vaisseaux et défenses, et donnent des bonus permanents : production, énergie, vitesse, soute, combat, espionnage, colonies, emplacements de flotte. Une seule étude avance à la fois dans tout l'empire, et toutes vos planètes partagent une seule file de recherche. Aucune technologie n'a de niveau maximum, sauf la Diplomatie Stellaire (niveau 8).
 {.is-info}
 
 > **Paramètre d'univers** : la vitesse de recherche divise la durée des recherches.
 > Par défaut : **×1** · Redline : **×1**
+{.is-info}
+
+> **Paramètre d'univers** : taille de la file de recherche, l'étude en cours comprise (la même que celle d'une file de construction).
+> Par défaut : **2 ordres**, **5 en Premium** · Redline : **2 ordres**, **5 en Premium**
+{.is-info}
+
+> **Paramètre d'univers** : le **Courant porteur** accélère les recherches des joueurs en retard sur l'univers. Il est coupé par défaut et se règle par univers.
+> Par défaut : **coupé** · Redline : **à confirmer**
 {.is-info}
 
 ## Règles
@@ -28,14 +36,21 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 3. **Coût** du niveau N = coût du niveau 1 × facteur^(N − 1), arrondi à l'inférieur pour chaque ressource. La recherche est **payée au lancement**.
 4. **Durée** (formule plus bas) : elle ne dépend que du métal et du cristal du niveau, du **niveau effectif** du Centre d'innovation et de la vitesse de recherche de l'univers. L'hydrogène ne la change pas.
 5. **Niveau effectif** = Centre d'innovation de la planète qui lance la recherche, plus les Centres mis en réseau par la [Collaboration Stellaire](/fr/research/stellar-collaboration). Il est fixé au lancement.
-6. **Bonus de vitesse** (alliance, talents) : la durée est divisée par (1 + bonus). Les talents de vitesse de recherche plafonnent à 25 %, alliance et talents ensemble à 45 % ; quelques talents de classe s'y ajoutent au-delà (voir [Le Théoricien](/fr/dynasty/classes/theorist) et les autres classes). Une réduction de coût par un talent ne raccourcit pas la durée : celle-ci se calcule sur le coût du catalogue.
-7. **Une seule étude à la fois pour tout l'empire.** Chaque planète a sa propre file de recherche (même taille que les [files de construction](/fr/economy/build-queue)) ; les études en file, toutes planètes confondues, passent à tour de rôle dans l'ordre où elles ont été placées. Une étude en file n'est payée qu'à son tour ; si sa planète n'a pas les ressources à ce moment-là, elle est abandonnée sans frais.
-8. **Second centre d'innovation** (talent ultime de l'arbre commun) : une seconde étude peut avancer en même temps que la première, à 50 % de la vitesse normale. Elle doit porter sur une autre technologie, et ne démarre en parallèle que si aucune étude n'attend en file (voir [L'arbre commun](/fr/dynasty/common-tree)).
+6. **Bonus de vitesse** : la durée est divisée par (1 + bonus). Les talents de vitesse de recherche plafonnent à 25 %, alliance et talents ensemble à 45 %. S'ajoutent au-delà de ce plafond : l'équipement de l'Arsenal, le Courant porteur (encart plus haut) et quelques talents de classe (voir [Le Théoricien](/fr/dynasty/classes/theorist) et [L'Archiviste](/fr/dynasty/classes/archivist)). Une réduction de coût par un talent ne raccourcit pas la durée : celle-ci se calcule sur le coût du catalogue.
+7. **Une seule étude à la fois et une seule file de recherche pour tout l'empire.** Les études placées depuis toutes vos planètes de l'univers partagent la même file (taille dans l'encart plus haut, l'étude en cours comprise). Elles démarrent à tour de rôle, dans l'ordre où elles ont été placées, chacune sur la planète qui l'a placée. Une étude en file n'est payée qu'à son tour ; si sa planète n'a pas les ressources à ce moment-là, elle est abandonnée sans frais.
+8. **Second centre d'innovation** (talent ultime de l'[arbre commun](/fr/dynasty/common-tree)) : deux études avancent en même temps, dans deux laboratoires. Le premier travaille à pleine vitesse, le second à 50 % (80 % avec le talent Centre d'innovation jumeau du Théoricien, qui ouvre aussi à lui seul un second laboratoire à 40 %).
+   - Les deux études portent sur des technologies différentes.
+   - Une étude lancée à la main démarre aussitôt dans le laboratoire libre si aucune étude n'attend en file ; sinon elle prend place dans la file.
+   - Quand un laboratoire se libère, la prochaine étude de la file y démarre. Une étude d'une technologie déjà à l'étude attend son tour.
+   - Une étude garde jusqu'au bout l'allure du laboratoire où elle a démarré. Quand le premier laboratoire se libère, l'étude suivante y démarre à pleine vitesse, même si le second travaille encore.
+   - L'étude du second laboratoire ne prend pas de place dans la file : avec les deux laboratoires occupés et une file de 2 ordres, une étude peut encore attendre.
+   - La page Recherche affiche aussi la durée qu'aurait l'étude si elle partait maintenant dans le second laboratoire.
 9. **Points** : 1 point de recherche par tranche de 1 000 ressources dépensées (métal, cristal et hydrogène).
 10. **Manipulation Gravitationnelle** se paie en **énergie** : la production d'énergie de la planète qui lance la recherche doit atteindre le seuil demandé, rien n'est consommé. Elle ne prend aucun temps et ne rapporte aucun point.
 11. **Annulation** : comme pour un bâtiment, 80 % du coût × part du temps restant (voir [Files de construction](/fr/economy/build-queue)).
 12. Tant que le Centre d'innovation d'une planète est **en chantier**, le jeu n'y lance ni n'y met en file aucune recherche.
-13. Chaque technologie a un **niveau maximum**.
+13. **Pas de niveau maximum**, sauf pour la Diplomatie Stellaire (niveau 8) : seul le coût, qui double à chaque niveau (×1,75 pour Cosmologie Appliquée, ×3 pour Manipulation Gravitationnelle), freine la progression.
+14. La vue **Empire**, onglet **Technologies**, rassemble toutes les technologies : ce que vaut chacune pour l'empire au niveau actuel et au suivant, et le coût et la durée du niveau suivant depuis chaque planète équipée d'un Centre d'innovation, réseau compris.
 
 ### Formule de durée
 
@@ -67,6 +82,7 @@ Renseignement Tactique niveau 4, lancé depuis une planète dont le Centre d'inn
 - Coût : 200 × 2^3 = **1 600 métal**, **8 000 cristal** et **1 600 hydrogène**.
 - Durée : (1 600 + 8 000) / (1 000 × (1 + 4)) = 1,92 h, soit **1 h 55 min 12 s**.
 - Avec 15 % de vitesse de recherche (talents) : 6 912 × 100 / 115, arrondi au supérieur, soit **1 h 40 min 11 s**.
+- Dans le second laboratoire, à 50 % et sans bonus : 6 912 × 100 / 50, soit **3 h 50 min 24 s**.
 - Points de recherche gagnés : (1 600 + 8 000 + 1 600) / 1 000 = **11,2**.
 
 Manipulation Gravitationnelle : le niveau 1 demande une production d'énergie de **300 000**, le niveau 2 **900 000**, le niveau 3 **2 700 000** (facteur 3).
@@ -85,7 +101,7 @@ Maîtrise du Plasma niveau 1, sur une planète avec Excavateur minéral et Extra
 | <img src="/images/illustrations/research/pliage-spatial.jpg" width="48" alt="Pliage Spatial"> Pliage Spatial | +5 % de capacité de soute par niveau (transport, pillage, recyclage, trouvailles d'expédition). Niveau 7 requis pour la Porte de saut. |
 | <img src="/images/illustrations/research/maitrise-du-plasma.jpg" width="48" alt="Maîtrise du Plasma"> Maîtrise du Plasma | Par niveau : 1 % de métal, 0,66 % de cristal et 0,33 % d'hydrogène en plus, calculés sur la production brute des mines de chaque planète (Base planétaire exclue). |
 | <img src="/images/illustrations/research/propulseur-chimique.jpg" width="48" alt="Propulseur Chimique"> Propulseur Chimique | +10 % de vitesse par niveau pour les vaisseaux qui volent au Propulseur Chimique. |
-| <img src="/images/illustrations/research/moteur-magnetique.jpg" width="48" alt="Moteur Magnétique"> Moteur Magnétique | +20 % de vitesse par niveau pour les vaisseaux qui volent au Moteur Magnétique. Portée des Ogives longue portée : 5 × niveau − 1 systèmes. Au niveau 5, la Navette de fret passe à ce moteur. |
+| <img src="/images/illustrations/research/moteur-magnetique.jpg" width="48" alt="Moteur Magnétique"> Moteur Magnétique | +20 % de vitesse par niveau pour les vaisseaux qui volent au Moteur Magnétique. Portée des Ogives longue portée : 5 × niveau − 1 systèmes. La Navette de fret passe à ce moteur au niveau 5, le Récupérateur au niveau 17. |
 | <img src="/images/illustrations/research/navigation-transdimensionnelle.jpg" width="48" alt="Navigation Transdimensionnelle"> Navigation Transdimensionnelle | +30 % de vitesse par niveau pour les vaisseaux qui volent à la Navigation Transdimensionnelle. Le Frappe-orbital y passe au niveau 8, le Récupérateur au niveau 15. |
 | <img src="/images/illustrations/research/systemes-offensifs.jpg" width="48" alt="Systèmes Offensifs"> Systèmes Offensifs | +10 % d'attaque par niveau pour vos vaisseaux et vos défenses, et +10 % de dégâts par niveau pour vos Ogives longue portée. |
 | <img src="/images/illustrations/research/champs-de-protection.jpg" width="48" alt="Champs de Protection"> Champs de Protection | +10 % de bouclier par niveau pour vos vaisseaux et vos défenses. |
@@ -101,22 +117,22 @@ Maîtrise du Plasma niveau 1, sur une planète avec Excavateur minéral et Extra
 
 | Technologie | Rubrique en jeu | Coût du niveau 1 (métal / cristal / hydrogène) | Facteur | Niveau max | Prérequis |
 |---|---|---|---|---|---|
-| Science Énergétique | Recherche Fondamentale | 0 / 800 / 400 | 2 | 25 | Centre d'innovation 1 |
-| Systèmes Photoniques | Recherche Fondamentale | 200 / 100 / 0 | 2 | 20 | Centre d'innovation 1, Science Énergétique 2 |
-| Manipulation Ionique | Recherche Fondamentale | 1 000 / 300 / 100 | 2 | 15 | Centre d'innovation 4, Science Énergétique 4, Systèmes Photoniques 5 |
-| Pliage Spatial | Recherche Fondamentale | 0 / 4 000 / 2 000 | 2 | 15 | Centre d'innovation 7, Science Énergétique 5, Systèmes Photoniques 7, Manipulation Ionique 5 |
-| Maîtrise du Plasma | Recherche Fondamentale | 2 000 / 4 000 / 1 000 | 2 | 20 | Centre d'innovation 4, Science Énergétique 8, Systèmes Photoniques 10, Manipulation Ionique 5 |
-| Propulseur Chimique | Recherche en Propulsion | 400 / 0 / 600 | 2 | 15 | Centre d'innovation 1, Science Énergétique 1 |
-| Moteur Magnétique | Recherche en Propulsion | 2 000 / 4 000 / 600 | 2 | 15 | Centre d'innovation 2, Science Énergétique 1, Propulseur Chimique 3 |
-| Navigation Transdimensionnelle | Recherche en Propulsion | 10 000 / 20 000 / 6 000 | 2 | 15 | Centre d'innovation 7, Science Énergétique 1, Pliage Spatial 3 |
-| Systèmes Offensifs | Recherche de Combat | 800 / 200 / 0 | 2 | 20 | Centre d'innovation 4 |
-| Champs de Protection | Recherche de Combat | 200 / 600 / 0 | 2 | 20 | Centre d'innovation 6, Science Énergétique 3 |
-| Métallurgie Avancée | Recherche de Combat | 1 000 / 0 / 0 | 2 | 20 | Centre d'innovation 2 |
-| Renseignement Tactique | Recherche Stratégique | 200 / 1 000 / 200 | 2 | 15 | Centre d'innovation 3 |
-| Calcul Quantique | Recherche Stratégique | 0 / 400 / 600 | 2 | 20 | Centre d'innovation 1 |
-| Cosmologie Appliquée | Recherche Stratégique | 4 000 / 8 000 / 4 000 | 1,75 | 20 | Centre d'innovation 3, Renseignement Tactique 4, Moteur Magnétique 3 |
-| Collaboration Stellaire | Recherche Stratégique | 240 000 / 400 000 / 160 000 | 2 | 10 | Centre d'innovation 10, Calcul Quantique 8, Pliage Spatial 8 |
-| Manipulation Gravitationnelle | Recherche Stratégique | 300 000 énergie requise | 3 | 10 | Centre d'innovation 12, Science Énergétique 12, Systèmes Photoniques 12, Manipulation Ionique 8 |
+| Science Énergétique | Recherche Fondamentale | 0 / 800 / 400 | 2 | aucun | Centre d'innovation 1 |
+| Systèmes Photoniques | Recherche Fondamentale | 200 / 100 / 0 | 2 | aucun | Centre d'innovation 1, Science Énergétique 2 |
+| Manipulation Ionique | Recherche Fondamentale | 1 000 / 300 / 100 | 2 | aucun | Centre d'innovation 4, Science Énergétique 4, Systèmes Photoniques 5 |
+| Pliage Spatial | Recherche Fondamentale | 0 / 4 000 / 2 000 | 2 | aucun | Centre d'innovation 7, Science Énergétique 5, Systèmes Photoniques 7, Manipulation Ionique 5 |
+| Maîtrise du Plasma | Recherche Fondamentale | 2 000 / 4 000 / 1 000 | 2 | aucun | Centre d'innovation 4, Science Énergétique 8, Systèmes Photoniques 10, Manipulation Ionique 5 |
+| Propulseur Chimique | Recherche en Propulsion | 400 / 0 / 600 | 2 | aucun | Centre d'innovation 1, Science Énergétique 1 |
+| Moteur Magnétique | Recherche en Propulsion | 2 000 / 4 000 / 600 | 2 | aucun | Centre d'innovation 2, Science Énergétique 1, Propulseur Chimique 3 |
+| Navigation Transdimensionnelle | Recherche en Propulsion | 10 000 / 20 000 / 6 000 | 2 | aucun | Centre d'innovation 7, Science Énergétique 1, Pliage Spatial 3 |
+| Systèmes Offensifs | Recherche de Combat | 800 / 200 / 0 | 2 | aucun | Centre d'innovation 4 |
+| Champs de Protection | Recherche de Combat | 200 / 600 / 0 | 2 | aucun | Centre d'innovation 6, Science Énergétique 3 |
+| Métallurgie Avancée | Recherche de Combat | 1 000 / 0 / 0 | 2 | aucun | Centre d'innovation 2 |
+| Renseignement Tactique | Recherche Stratégique | 200 / 1 000 / 200 | 2 | aucun | Centre d'innovation 3 |
+| Calcul Quantique | Recherche Stratégique | 0 / 400 / 600 | 2 | aucun | Centre d'innovation 1 |
+| Cosmologie Appliquée | Recherche Stratégique | 4 000 / 8 000 / 4 000 | 1,75 | aucun | Centre d'innovation 3, Renseignement Tactique 4, Moteur Magnétique 3 |
+| Collaboration Stellaire | Recherche Stratégique | 240 000 / 400 000 / 160 000 | 2 | aucun | Centre d'innovation 10, Calcul Quantique 8, Pliage Spatial 8 |
+| Manipulation Gravitationnelle | Recherche Stratégique | 300 000 énergie requise | 3 | aucun | Centre d'innovation 12, Science Énergétique 12, Systèmes Photoniques 12, Manipulation Ionique 8 |
 | Diplomatie Stellaire | Recherche Stratégique | 5 000 / 10 000 / 5 000 | 2 | 8 | Centre d'innovation 5, Calcul Quantique 4 |
 
 Le coût du niveau N se calcule avec le facteur : par exemple, Systèmes Offensifs niveau 5 coûte 800 × 2^4 = 12 800 métal et 3 200 cristal. Les tables complètes niveau par niveau sont prévues sur des pages à part.
@@ -147,7 +163,7 @@ Le coût du niveau N se calcule avec le facteur : par exemple, Systèmes Offensi
 | 19 | 11 | 4 | 19 h |
 | 20 | 11 | 4 | 20 h |
 
-Planètes au total = 1 + partie entière((niveau + 1) / 2). Expéditions simultanées = partie entière(√niveau), prises sur vos emplacements de flotte. Maintien maximal = niveau, en heures.
+Planètes au total = 1 + partie entière((niveau + 1) / 2). Expéditions simultanées = partie entière(√niveau), prises sur vos emplacements de flotte. Maintien maximal = niveau, en heures. La Cosmologie Appliquée n'a pas de niveau maximum : au-delà du niveau 20, les mêmes formules continuent.
 
 ### Diplomatie Stellaire
 
@@ -159,12 +175,13 @@ Seul compte le niveau du **fondateur** de l'alliance. La capacité monte dès qu
 
 ### Changement de moteur
 
-Trois vaisseaux changent de moteur quand une technologie de propulsion atteint un niveau donné. Leur vitesse de base et leur consommation deviennent alors celles du nouveau moteur, et c'est la technologie de ce moteur qui les accélère.
+Trois vaisseaux changent de moteur quand une technologie de propulsion atteint un niveau donné. Leur vitesse de base et leur consommation deviennent alors celles du nouveau moteur, et c'est la technologie de ce moteur qui les accélère. Chaque seuil vaut seul : le Récupérateur passe à la Navigation Transdimensionnelle dès son niveau 15, même sans Moteur Magnétique 17. S'il a les deux, le moteur le plus avancé l'emporte.
 
 | Vaisseau | Moteur de départ | Change de moteur à | Vitesse de base | Consommation de base |
 |---|---|---|---|---|
 | Navette de fret | Propulseur Chimique | Moteur Magnétique 5 | 5 000 → 10 000 | 10 → 20 |
 | Frappe-orbital | Moteur Magnétique | Navigation Transdimensionnelle 8 | 4 000 → 5 000 | 700 → 700 |
+| Récupérateur | Propulseur Chimique | Moteur Magnétique 17 | 2 000 → 4 000 | 300 → 600 |
 | Récupérateur | Propulseur Chimique | Navigation Transdimensionnelle 15 | 2 000 → 6 000 | 300 → 900 |
 
 ## Pièges fréquents
@@ -172,6 +189,7 @@ Trois vaisseaux changent de moteur quand une technologie de propulsion atteint u
 - **Le Centre de la planète compte** : la durée et les prérequis se lisent sur la planète qui lance la recherche. Lancez depuis votre meilleur Centre ; une colonie au Centre trop faible ne peut pas lancer une technologie qui en demande davantage.
 - **L'hydrogène n'allonge pas la recherche** : seuls le métal et le cristal entrent dans la durée. L'hydrogène compte dans les points.
 - **Une étude en file n'est pas payée** : préparez les ressources sur la bonne planète avant son tour.
+- **La file de recherche est commune** : avec 2 ordres, vous avez 2 études au total (l'étude en cours comprise, celle du second laboratoire en plus), pas 2 par planète.
 - **Calcul Quantique limite vos flottes** : avec le niveau 2, vous n'avez que 3 flottes en vol, expéditions comprises.
 - **Une colonie de plus tous les deux niveaux** : Cosmologie Appliquée 2 ne donne pas de planète de plus que le niveau 1.
 - **Science Énergétique n'améliore que le Réacteur thermonucléaire**, pas les Capteurs photovoltaïques ni les Collecteurs solaires.

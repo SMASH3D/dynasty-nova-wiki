@@ -176,7 +176,7 @@ graph TB
 |  | **B · Hunting Route** |  | Your espionage runs and attacks on abandoned targets go 10% faster. | |
 | 4 | **Full Afterburner** | 3 ranks | Afterburner cuts 15% more of the remaining trip. | 3 × 5% |
 | 5 | **Tight Formation** | key | In a mixed fleet, your slow ships fly 15% faster, never faster than the fastest. |  |
-| 6 | **A · Relaunch** | choice | A fleet sent at reduced speed can go back to full speed in flight; the extra hydrogen is paid when it does. | |
+| 6 | **A · Relaunch** | choice | A fleet sent at reduced speed can go back to full speed in flight, except an attack, a spy run, a destroy run or an expedition on its way out. An expedition's delay is never shortened. The extra hydrogen is paid when it does. | |
 |  | **B · Holding Pattern** |  | A fleet flying home or on a peaceful mission can slow down in flight to as low as 10% of its speed; the hydrogen saved comes back to you. | |
 | 7 | **Slipstream** | 3 ranks | Tight Formation gains 15% more. | 3 × 5% |
 | 8 | **Emergency Takeoff** | key | Once a day, when an attack weighing at least 5% of your docked fleet comes at one of your planets, the fleet takes off on its own 3 min before impact, to your nearest planet. It comes back at random 1 h to 3 h later, a window you can set. |  |
@@ -189,7 +189,7 @@ graph TB
 - **Relaunch**: only up to 100%. The remaining time is multiplied by the old speed / 100 (on a round trip flying out, the way back too); the extra hydrogen is taken from the base.
 - **Holding Pattern**: down to 10% at the lowest; the hydrogen saved goes back into the fleet's hold.
 - Neither Relaunch nor Holding Pattern applies to an Attack, Espionage, Moon destruction or Expedition on its way out; both apply to any return.
-- **Emergency Takeoff**: the threat is measured by the ships' total cost (metal, crystal, hydrogen), Solar Collectors excluded; a Scout counts like any other ship. The fleet leaves as a Transport at 100%, with no resources, for your nearest other planet (never a moon, nor the planet of the same cell), up to 3 min before impact. Nothing leaves if you have no other planet or if the base lacks the flight's hydrogen. The return window can be set between 15 min and 24 h; a return never flies faster than the way out, so it may land after the window when the refuge planet is far.
+- **Emergency Takeoff**: the threat is measured by the ships' total cost (metal, crystal, hydrogen), Solar Collectors excluded; a Scout counts like any other ship. The fleet leaves as a Transport at 100%, with no resources, for your nearest other planet (never a moon, nor the planet of the same cell), up to 3 min before impact. Nothing leaves if you have no other planet or if the base lacks the flight's hydrogen. The return window can be set between 15 min and 24 h; a return never flies faster than the way out, so it may land after the window when the refuge planet is far. A notification tells you of the takeoff: origin planet, refuge, ships, time of the dodged impact and time of the return.
 - **Return Jump**: any fleet flying home, whatever its mission. Each charge comes back 24 h after it was used.
 
 ### Lines

@@ -16,17 +16,18 @@ updated: "2026-10-02T16:37:25.500Z"
 > **In short**: you start with a mother planet, a few resources and 7 days of protection. Follow the quests: they make you build in the right order and give you resources. Keep an eye on three things: energy, storage and your protection.
 {.is-info}
 
-> **Universe setting**: starting resources and the length of new player protection may differ from one universe to another.
-> Redline: **500 metal and 500 crystal** to start, **7 days** of protection
+> **Universe setting**: starting resources may differ from one universe to another.
+> Default: set when the universe is created · Redline: **500 metal and 500 crystal**
 {.is-info}
 
 ## Rules
 
 1. When you join a universe, you get a **mother planet** with **163 fields**, placed preferably in the middle of its system, with a **Planetary Base** already built.
-2. You are **protected from attacks for 7 days** (new player protection). The remaining time shows at the top of the screen. Launching an attack or a missile salvo ends it for good.
-3. On top of that, **beginner protection** based on points applies: a player much stronger or much weaker than you cannot attack you (see [Beginner protection](/en/players/beginner-protection)).
-4. Resources (metal, crystal, hydrogen) are produced **continuously** by your mines, even while you are offline.
-5. **Quests** give the recommended build order and resource packs (see [The tutorial](/en/getting-started/tutorial-quests)).
+2. You choose your **dynasty**, then your **class**. The choice only applies to this universe. The dynasty can never be changed (see [Dynasty and talents](/en/dynasty)).
+3. You are **protected from attacks for 7 days** (new player protection), in every universe. The remaining time shows at the top of the screen. Launching an attack, even within a grouped operation, or a missile salvo ends it for good.
+4. On top of that, **beginner protection** based on points applies: a player much stronger or much weaker than you cannot attack you (see [Beginner protection](/en/players/beginner-protection)).
+5. Resources (metal, crystal, hydrogen) are produced **continuously** by your mines, even while you are offline.
+6. **Quests** give the recommended build order and resource packs (see [The tutorial](/en/getting-started/tutorial-quests)).
 
 ## Worked example
 
@@ -74,4 +75,5 @@ Completing grade 1 gives you 2,634 metal, 859 crystal, 200 hydrogen and 100 expe
 - [Energy](/en/economy/energy)
 - [Beginner protection](/en/players/beginner-protection)
 - [Vacation mode](/en/players/vacation-mode)
+- [Dynasty and talents](/en/dynasty)
 - Community Discord: https://discord.gg/nmt2bse7cR

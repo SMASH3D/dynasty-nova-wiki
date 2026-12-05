@@ -26,7 +26,7 @@ updated: "2026-10-30T20:31:15.516Z"
 
 ### The pseudo
 5. Changing your pseudo is **free**, at most **once every 7 days**. The first change is possible at any time; after that, the Account tab shows the date of the next one.
-6. The new pseudo follows the registration rules: **5 to 50 characters**, no space. It must be neither taken by another account nor reserved.
+6. The new pseudo follows the registration rules: **5 to 50 characters**, no space and no "@": your pseudo is visible to everyone, it is not an email address. It must be neither taken by another account nor reserved.
 7. Your pseudo is also your **login**: from the change on, you sign in with the new one, the former one no longer works. An email reminds you of the new pseudo.
 8. For **30 days**, your profile shows "Formerly" followed by your former pseudo, and **nobody else can take it**. You can take it back yourself during those 30 days, once 7 days have passed since your last change.
 9. Reports already written keep the former pseudo. During those 30 days, clicking it **still opens your profile**, under your new pseudo.

@@ -24,7 +24,7 @@ updated: "2026-10-21T16:00:56.948Z"
 - [Inactivité](/fr/players/inactivity) : Ce que coûte une absence sans mode vacances.
 - [Supprimer son compte](/fr/players/account-deletion) : la demande, l'annulation et ce qui disparaît.
 - [Alliances](/fr/players/alliances) : Fonder, rejoindre, rangs et sièges.
-- [Pactes, fair-play et guerres](/fr/players/pacts-and-wars) : Diplomatie entre alliances.
+- [Pactes, fair-play et guerres](/fr/players/pacts-and-wars) : Diplomatie entre alliances, buts de guerre et traités.
 - [Missions et station d'alliance](/fr/players/alliance-missions) : Trésorerie, entraide, station et missions.
 - [Messagerie et rapports](/fr/players/messages-and-reports) : Chat, rapports gardés 7 jours, partage et réglages.
 - [Règlement](/fr/players/game-rules)

@@ -31,6 +31,12 @@ updated: "2026-10-21T16:00:40.477Z"
 ### Ce qui modifie le pillage
 10. Les talents de [dynastie et de classe](/fr/dynasty/talents) peuvent changer ces règles : le défenseur peut mettre une part de son stock à l'abri (le taux qu'il subit ne descend jamais sous **30 %**) ; l'attaquant peut piller davantage sur toute victoire (Amiral) ou sur une planète abandonnée, piller un peu sur un match nul, agrandir ses soutes ou choisir l'ordre de chargement.
 
+### Opération groupée
+11. Une **opération groupée** pille au taux de 50 %, modifié par la moyenne des talents « Part du butin » des participants, pondérée par ce que chacun a engagé ; l'abri du défenseur et le plancher de 30 % s'appliquent ensuite.
+12. Chaque participant a droit à une **part proportionnelle à la valeur de ses vaisseaux engagés** au début du combat (comptée en points militaires), chargée dans sa soute libre.
+13. Ce qu'une soute ne peut pas prendre va aux participants qui ont encore de la place, **au prorata de cette place**. Ce qui ne rentre nulle part reste sur la planète.
+14. Chacun rentre ensuite directement chez lui avec sa part. Les **garnisons** qui défendent une planète ne sont jamais pillées : elles ne transportent rien.
+
 ## Exemple chiffré
 
 La cible stocke 100 000 métal, 60 000 cristal et 20 000 hydrogène.
@@ -39,6 +45,11 @@ La cible stocke 100 000 métal, 60 000 cristal et 20 000 hydrogène.
 - Avec 50 Assaillants seulement (5 000 de soute) : la soute ne prend que 5 000 sur 90 000.
 - Avec 45 000 de soute libre, soit la moitié du butin : **25 000 métal, 15 000 cristal et 5 000 hydrogène**.
 - Après un premier raid complet (90 000 emportés), il reste 50 000 métal, 30 000 cristal et 10 000 hydrogène : une seconde attaque juste après, sans production entre-temps, ne peut plus emporter que **45 000**.
+
+**Opération groupée** sur la même cible : butin de 90 000. Le participant A a engagé 600 points militaires et a 27 000 de soute libre ; B en a engagé 400 et a 100 000 de soute.
+- Parts : A 54 000, B 36 000.
+- A ne peut charger que 27 000 : **15 000 métal, 9 000 cristal, 3 000 hydrogène**.
+- B charge sa part, puis le surplus de A : **35 000 métal, 21 000 cristal, 7 000 hydrogène**, soit 63 000. Tout le butin est emporté.
 
 ## Données détaillées
 

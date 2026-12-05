@@ -23,7 +23,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 ## Règles
 
-1. Les vaisseaux se construisent au **Dock orbital**, sur une planète ou une lune. Une commande n'est acceptée que si la base peut la payer en entier ; chaque unité est ensuite payée au moment où elle entre en production (voir [Dock orbital](/fr/fleet/orbital-dock)).
+1. Les vaisseaux se construisent au **Dock orbital**, sur une planète ou une lune. Chaque unité est payée au moment où elle entre en production : il suffit d'avoir la première en stock, et une commande mise en file derrière une autre peut attendre que les ressources arrivent (voir [Dock orbital](/fr/fleet/orbital-dock)).
 2. Un vaisseau coûte **toujours le même prix**, quel que soit le nombre déjà construit.
 3. Le jeu les classe en trois familles : **Vaisseaux Civils**, **Vaisseaux de Combat** et **Vaisseaux Spéciaux**.
 4. Chaque vaisseau a un **moteur d'origine**. La Navette de fret, le Récupérateur et le Frappe-orbital **passent d'eux-mêmes à un meilleur moteur** quand la recherche de ce moteur atteint un niveau donné : leur vitesse de base et leur consommation changent avec lui (table plus bas). Si plusieurs objectifs sont atteints, le moteur le plus avancé l'emporte.

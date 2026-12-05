@@ -174,11 +174,11 @@ graph TB
 | 5 | **Élan** | clé | Quand vous terminez un niveau connu, le niveau suivant de la même recherche, s'il est connu, démarre avec 10 % de son temps déjà fait. |  |
 | 6 | **A · Retard comblé** | choix | Sur une recherche où vous avez 5 niveaux de retard ou plus sur le niveau le plus répandu, Fonds d'archives compte deux fois. | |
 |  | **B · Au coude à coude** |  | Tout niveau que détient le joueur classé juste au-dessus de vous compte comme connu. | |
-| 7 | **Lancée** | 3 rangs | L'Élan donne 15 % d'avance en plus au niveau suivant. | 3 × 5 % |
+| 7 | **Lancée** | 3 rangs | L'Élan donne 15 % d'avance en plus au niveau suivant, s'il est connu. | 3 × 5 % |
 | 8 | **Mémoire vive** | clé | Un niveau connu se lance sans le niveau de centre d'innovation requis : il suffit d'avoir les autres prérequis. |  |
 | 9 | **Bibliothèque universelle** | ultime | Un niveau compte comme connu dès qu'un seul joueur de l'univers le détient. Seul le premier à l'atteindre n'en profite pas sur cette recherche. |  |
 
-- **Bibliothèque d'alliance** : un niveau qu'un autre membre de votre alliance détient, à ce niveau ou plus haut. **Au coude à coude** : le joueur classé juste au-dessus de vous au classement général. Ces deux listes sont relevées une fois par jour.
+- **Bibliothèque d'alliance** : un niveau qu'un autre membre de votre alliance détient, à ce niveau ou plus haut. **Au coude à coude** : le joueur classé juste au-dessus de vous au classement général. Les niveaux de votre alliance sont relus aussitôt : quand vous validez vos talents ou appliquez un build, quand un membre arrive ou part, quand un allié termine une recherche. Le joueur classé au-dessus de vous est relevé une fois par jour.
 - **Élan** : le niveau achevé doit être connu, et le suivant connu au moment où vous le lancez. L'avance est une part de la durée réelle de l'étude et s'ajoute au-delà du plafond des avances du Théoricien. Un seul élan à la fois : achever un autre niveau connu le remplace.
 - **Retard comblé** : le niveau le plus répandu est celui que le plus de joueurs comptés détiennent exactement (le plus bas en cas d'égalité). Seule la part de Fonds d'archives compte double : 10 + 15 × 2 = 40 %.
 - **Mémoire vive** lève seulement le niveau de Centre d'innovation demandé : la planète doit tout de même avoir un Centre d'innovation.

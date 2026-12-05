@@ -40,11 +40,11 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
 
 ### On arrival
 7. The game checks the colony slot again. If you no longer have one, or if the position was taken in the meantime, the fleet turns back and a report tells you why.
-8. **Only one Space Pioneer is used up**: it becomes the colony. The fleet's other ships, other Pioneers included, **stay on the new colony** as its first fleet.
+8. **Only one Space Pioneer is used up**: it becomes the colony. The fleet's other ships, other Pioneers included, **stay on the new colony** as its first fleet. They can only leave once an **Orbital Dock** has been built on the colony: no fleet leaves a planet without one.
 9. The whole fleet's cargo is unloaded on the colony: these are its **starting resources**.
 10. On a free position, the colony starts **with no building at all**. First build the **Colonial Base** (free, 10 seconds): no other building can be started before it. Meanwhile, the colony already stores 10,000 of each resource.
 11. Its size and temperature depend on its position, and it gets the **position bonus** (see [Planets](/en/universe/planets)).
-12. On an **abandoned** planet, you take over **everything left**: buildings, resources, ships, defenses, and its moon with whatever stands on it. The decay stops and output resumes for you (see [Abandoning a colony](/en/universe/abandoning-a-planet)).
+12. On an **abandoned** planet, you take over **everything left**: buildings, resources, ships, defenses, and its moon with whatever stands on it. The **Colonial Base** is always still standing: abandonment never destroys it. The decay stops and output resumes for you (see [Abandoning a colony](/en/universe/abandoning-a-planet)).
 
 ## Worked example
 
@@ -64,7 +64,7 @@ You send 2 fully loaded Space Pioneers to a free position already spied:
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Total planets | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 
-Even levels add no planet (level 2 gives as many as level 1).
+Even levels add no planet (level 2 gives as many as level 1). Astrophysics has no maximum level.
 
 ### The Space Pioneer
 
@@ -76,7 +76,7 @@ Even levels add no planet (level 2 gives as many as level 1).
 
 - **Spy before you leave**: without the position being spied, by you or your alliance, the mission is refused.
 - **Load the fleet**: the colony has no resources other than those you bring.
-- **Escorts do not come back**: every ship sent with the Pioneer stays on the colony.
+- **Escorts do not come back**: every ship sent with the Pioneer stays on the colony, stuck until it has an Orbital Dock (Automaton Factory 2 first).
 - **One more colony every two levels**: check that you have a free slot before sending the Pioneer, and that you still have it on arrival.
 - **Choose the position**: close to the star, a small hot planet and a crystal bonus; in the middle of the system, a metal bonus; far out, a large cold planet, better for hydrogen.
 
