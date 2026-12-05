@@ -158,3 +158,24 @@ def fit(load, room):
 
 def cargo(code, qty, hyperspace=0):
     return php_round(SHIP[code][7] * (1.0 + CARGO_PER_LEVEL * max(0, hyperspace))) * qty
+
+# --- Opération groupée (OperationLoot::share(), overflowShares(), GroupedOperationResolver) ---
+def op_loot(plunderable, engaged, holds):
+    """Part de chacun au prorata des points engagés, chargée dans sa soute libre ;
+    le surplus va aux soutes restantes au prorata de la place. Renvoie (chargé par flotte, reste)."""
+    total = sum(engaged)
+    carried = []
+    for e, h in zip(engaged, holds):
+        share = tuple(fl(r * (e / total)) for r in plunderable)
+        carried.append(fit(share, h))
+    rooms = [h - sum(c) for c, h in zip(carried, holds)]
+    left = tuple(p - sum(c[i] for c in carried) for i, p in enumerate(plunderable))
+    room_total = sum(r for r in rooms if r > 0)
+    for k, r in enumerate(rooms):
+        if r <= 0 or room_total <= 0:
+            continue
+        extra = tuple(fl(x * r / room_total) for x in left)
+        got = fit(extra, r)
+        carried[k] = tuple(a + b for a, b in zip(carried[k], got))
+    rest = tuple(p - sum(c[i] for c in carried) for i, p in enumerate(plunderable))
+    return carried, rest

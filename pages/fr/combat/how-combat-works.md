@@ -22,7 +22,7 @@ updated: "2026-10-15T18:53:54.172Z"
 1. Chaque unité combat avec trois valeurs : **attaque**, **bouclier** et **coque**. Elles partent des statistiques du catalogue ([vaisseaux](/fr/fleet/ships), [défenses](/fr/defense/defenses)) et montent avec trois recherches, de **10 % par niveau** : Systèmes Offensifs pour l'attaque, Champs de Protection pour le bouclier, Métallurgie Avancée pour la coque.
 2. La **coque de combat** vaut le dixième de la structure.
 3. Les talents d'alliance **Doctrine d'armement** et **Doctrine de protection** ajoutent chacun **5 %** : le premier à l'attaque, le second au bouclier et à la coque. Ils s'appliquent après la recherche, à partir de la fin de la période d'intégration du membre.
-4. Les talents de [dynastie et de classe](/fr/dynasty/talents) peuvent ajouter leurs propres pourcentages. Ils s'additionnent à la Doctrine et le total est appliqué en une fois.
+4. Les talents de [dynastie et de classe](/fr/dynasty/talents) peuvent ajouter leurs propres pourcentages. Ils s'additionnent à la Doctrine et le total est appliqué en une fois. L'équipement porté dans l'Arsenal (onglet du profil) ajoute lui aussi ses pourcentages, de la même façon.
 
 $$A = \mathrm{arr}\left(A_0 (1 + 0{,}1\,W)\right) \times \left(1 + \frac{b_A}{100}\right) \qquad B = \mathrm{arr}\left(B_0 (1 + 0{,}1\,S)\right) \times \left(1 + \frac{b_P}{100}\right) \qquad C = \frac{\mathrm{arr}\left(T (1 + 0{,}1\,M)\right)}{10} \times \left(1 + \frac{b_P}{100}\right)$$
 
@@ -55,6 +55,11 @@ $$A = \mathrm{arr}\left(A_0 (1 + 0{,}1\,W)\right) \times \left(1 + \frac{b_A}{10
 
 ### Le hasard
 19. Le hasard d'un combat (cibles, tirs rapides, explosions) est fixé à l'arrivée de la flotte : rejoué, le même combat donne exactement le même résultat, tir pour tir. Les tirages qui suivent (reconstruction des défenses, lune) sont eux aussi fixés par ce combat.
+
+### Plusieurs joueurs dans un camp
+20. Quand les **garnisons** de vos alliés montent la garde sur la planète attaquée, ou quand une **opération groupée** attaque, un camp réunit plusieurs joueurs. Il n'y a toujours qu'**un seul combat**, avec les mêmes règles.
+21. Les unités de chaque joueur combattent avec **ses propres** recherches, Doctrines et talents, jamais avec ceux de l'hôte ou du chef d'opération.
+22. Le résultat (victoire, défaite, match nul) vaut pour **tout le camp**. Chacun perd ses propres unités.
 
 ## Exemple chiffré
 

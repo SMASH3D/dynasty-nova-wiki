@@ -12,6 +12,9 @@ def body(lang):
     left = tuple(s - l for s, l in zip(stock, lt))
     lt2 = loot(left)
     hf = cargo('heavy_fighter', 50)
+    op_eng, op_holds = (600, 400), (27000, 100000)
+    op_c, op_rest = op_loot(lt, op_eng, op_holds)
+    op_share = [tuple(fl(r * e / sum(op_eng)) for r in lt) for e in op_eng]
     cargo_rows = [[name(u[0], lang), N(u[7]), N(cargo(u[0], 1, 5)), N(cargo(u[0], 1, 10))] for u in SHIPS if u[7] > 0]
     res = 'métal, cristal, hydrogène'
     if lang == 'fr':
@@ -35,6 +38,12 @@ def body(lang):
 ### Ce qui modifie le pillage
 10. Les talents de [dynastie et de classe](/fr/dynasty/talents) peuvent changer ces règles : le défenseur peut mettre une part de son stock à l'abri (le taux qu'il subit ne descend jamais sous **{P(LOOT_FLOOR)}**) ; l'attaquant peut piller davantage sur toute victoire (Amiral) ou sur une planète abandonnée, piller un peu sur un match nul, agrandir ses soutes ou choisir l'ordre de chargement.
 
+### Opération groupée
+11. Une **opération groupée** pille au taux de {P(LOOT)}, modifié par la moyenne des talents « Part du butin » des participants, pondérée par ce que chacun a engagé ; l'abri du défenseur et le plancher de {P(LOOT_FLOOR)} s'appliquent ensuite.
+12. Chaque participant a droit à une **part proportionnelle à ses points militaires engagés** au début du combat, chargée dans sa soute libre.
+13. Ce qu'une soute ne peut pas prendre va aux participants qui ont encore de la place, **au prorata de cette place**. Ce qui ne rentre nulle part reste sur la planète.
+14. Chacun rentre ensuite directement chez lui avec sa part. Les **garnisons** qui défendent une planète ne sont jamais pillées : elles ne transportent rien.
+
 ## Exemple chiffré
 
 La cible stocke {N(stock[0])} métal, {N(stock[1])} cristal et {N(stock[2])} hydrogène.
@@ -43,6 +52,11 @@ La cible stocke {N(stock[0])} métal, {N(stock[1])} cristal et {N(stock[2])} hyd
 - Avec 50 Assaillants seulement ({N(hf)} de soute) : la soute ne prend que {N(hf)} sur {N(sum(lt))}.
 - Avec {N(45000)} de soute libre, soit la moitié du butin : **{N(part[0])} métal, {N(part[1])} cristal et {N(part[2])} hydrogène**.
 - Après un premier raid complet ({N(sum(lt))} emportés), il reste {N(left[0])} métal, {N(left[1])} cristal et {N(left[2])} hydrogène : une seconde attaque juste après, sans production entre-temps, ne peut plus emporter que **{N(sum(lt2))}**.
+
+**Opération groupée** sur la même cible : butin de {N(sum(lt))}. Le participant A a engagé {N(op_eng[0])} points militaires et a {N(op_holds[0])} de soute libre ; B en a engagé {N(op_eng[1])} et a {N(op_holds[1])} de soute.
+- Parts : A {N(sum(op_share[0]))}, B {N(sum(op_share[1]))}.
+- A ne peut charger que {N(op_holds[0])} : **{N(op_c[0][0])} métal, {N(op_c[0][1])} cristal, {N(op_c[0][2])} hydrogène**.
+- B charge sa part, puis le surplus de A : **{N(op_c[1][0])} métal, {N(op_c[1][1])} cristal, {N(op_c[1][2])} hydrogène**, soit {N(sum(op_c[1]))}. Tout le butin est emporté.
 
 ## Données détaillées
 
@@ -84,6 +98,12 @@ Capacité de fret par vaisseau, selon le niveau de Pliage Spatial :
 ### What changes plunder
 10. [Dynasty and class talents](/en/dynasty/talents) can change these rules: the defender can shelter part of its stock (the rate it suffers never goes below **{P(LOOT_FLOOR)}**); the attacker can plunder more on any victory (Admiral) or from an abandoned planet, plunder a little on a draw, enlarge its holds or choose the loading order.
 
+### Grouped operation
+11. A **grouped operation** plunders at the {P(LOOT)} rate, moved by the participants' "Share of the Spoils" talents averaged by what each one brought; the defender's shelter and the {P(LOOT_FLOOR)} floor apply next.
+12. Each participant is owed a **share in proportion to the military points they brought** at the start of the battle, loaded into their free cargo space.
+13. What a hold cannot take goes to the participants who still have room, **in proportion to that room**. What fits nowhere stays on the planet.
+14. Each one then flies straight home with their share. **Garrisons** defending a planet are never plundered: they carry nothing.
+
 ## Worked example
 
 The target stores {N(stock[0])} metal, {N(stock[1])} crystal and {N(stock[2])} hydrogen.
@@ -92,6 +112,11 @@ The target stores {N(stock[0])} metal, {N(stock[1])} crystal and {N(stock[2])} h
 - With only 50 Assailants ({N(hf)} cargo): the holds take only {N(hf)} out of {N(sum(lt))}.
 - With {N(45000)} free cargo space, half the loot: **{N(part[0])} metal, {N(part[1])} crystal and {N(part[2])} hydrogen**.
 - After a first full raid ({N(sum(lt))} taken), {N(left[0])} metal, {N(left[1])} crystal and {N(left[2])} hydrogen remain: a second attack right after, with no production in between, can only take **{N(sum(lt2))}**.
+
+**Grouped operation** on the same target: loot of {N(sum(lt))}. Participant A brought {N(op_eng[0])} military points and has {N(op_holds[0])} free cargo space; B brought {N(op_eng[1])} and has {N(op_holds[1])}.
+- Shares: A {N(sum(op_share[0]))}, B {N(sum(op_share[1]))}.
+- A can only load {N(op_holds[0])}: **{N(op_c[0][0])} metal, {N(op_c[0][1])} crystal, {N(op_c[0][2])} hydrogen**.
+- B loads its share, then A's overflow: **{N(op_c[1][0])} metal, {N(op_c[1][1])} crystal, {N(op_c[1][2])} hydrogen**, so {N(sum(op_c[1]))}. All the loot is carried away.
 
 ## Detailed data
 
