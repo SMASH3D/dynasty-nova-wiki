@@ -130,6 +130,7 @@ Chaque page porte un identifiant de page (P-xx). Abréviations : *[B]* = ton bri
 | P-65 | `combat/defense-rebuild` | Reconstruction des défenses | Tirage à 70 % par unité, L'Héritage, plafond 85 %. Réécrite d'après le code le 15 octobre 2026. | code | |
 | P-66 | `combat/simulator` | Simulateur | Import de rapport, hypothèses, 50 combats, limites. Réécrite d'après le code le 15 octobre 2026. | code | |
 | P-67 | `combat/moon-destruction` | Destruction de lune | Colossus, deux tirages, talents. Réécrite d'après le code le 15 octobre 2026. | code | |
+| P-68 | `combat/garrisons-and-operations` | Garnisons et opérations groupées | Garnison, places, accueil, combat à plusieurs, récupération par la Station de l'hôte, appel à l'aide, opération groupée (rassemblement, rendez-vous, places, butin, limite d'attaques), talents de doctrine. **Rédigée d'après le code le 5 décembre 2026, non publiée** (fonction fermée par défaut, réglage d'univers `grouped-operations`). | code | `combat-10` |
 
 ### `espionage`, espionnage
 | ID | Chemin | Page | Contenu | Sources | Manque |
@@ -315,13 +316,13 @@ En bref · encart « paramètre d'univers » si besoin · Règles · Exemple chi
 ### Défense
 - `defense-01` ✅ Barrière et Dôme : 70 % de chances de reconstruction. L'équipe confirme pour toutes les défenses : « chaque unité de défense détruite a 70 % de chance d'être réparée ». Voir `combat-09`.
 - `defense-02` ✅ 10 cases par niveau ; Intercepteurs 1 case, Ogives 2.
-- `defense-03` ✅ (code, 15 octobre 2026) Portée : 5 × Moteur Magnétique − 1 systèmes, dans la même galaxie seulement, distance mesurée sur l'anneau des systèmes. Vol : 30 s par système, 30 s au moins. Interception : un Intercepteur abat une Ogive, sans tirage, avant les dégâts, et il est consommé. Dégâts : 12 000 × (1 + 0,1 × Systèmes Offensifs) par Ogive arrivée, mis en commun, dépensés sur bouclier + coque de chaque défense par ordre de résistance (cible désignée d'abord), unités entières seulement, lignes trop chères sautées. Voir DONNEES §7.
+- `defense-03` ✅ (code, revérifié le 5 décembre 2026 : `MissileRange`, `MissileFlight`, `MissileBarrage`, `SiloCapacity` inchangés depuis le 15 octobre) Portée : 5 × Moteur Magnétique − 1 systèmes, dans la même galaxie seulement, distance mesurée sur l'anneau des systèmes. Vol : 30 s par système, 30 s au moins. Interception : une Contre-ogive abat une Ogive, sans tirage, avant les dégâts, et elle est consommée. Dégâts : 12 000 × (1 + 0,1 × Systèmes Offensifs) par Ogive arrivée, mis en commun, dépensés sur bouclier + coque de chaque défense par ordre de résistance (cible désignée d'abord), unités entières seulement, lignes trop chères sautées. Seuls changements : Arsenal balistique sans niveau maximal (#749), limite d'attaques doublée en guerre (#724), rapport partageable (#762). Voir DONNEES §7.
 
 ### Combat
 - `combat-01` ✅ Même fonctionnement qu'OGame (tours, tirs, cibles, tirs rapides).
 - `combat-02` ✅ Règle du 1 %, absorption puis coque, régénération à chaque round. Barrière et Dôme : boucliers individuels, pas global.
-- `combat-03` ✅ (code, 15 octobre 2026) Les dégâts de coque ne durent que le temps du combat : seuls les boucliers se rechargent entre les rounds, et après le combat le jeu ne garde que les quantités, donc une unité survivante repart intacte. Écrit sur P-61 (DONNEES §11.4, « Relevé dans le code »). (Question : Réparation des unités endommagées.)
-- `combat-04` ⚠️ (code, 15 octobre 2026) Le taux de 50 % est une **constante du code** (`LootRate`), pas un paramètre d'univers : l'encart est retiré de P-63. Ancienne réponse : Pillage de 50 % de chaque ressource par défaut, **paramètre d'univers**. ✅ Pas d'ordre : réduction proportionnelle si la soute est trop petite. Butin uniquement en cas de victoire.
+- `combat-03` ✅ (code, revérifié le 5 décembre 2026) Les dégâts de coque ne durent que le temps du combat : seuls les boucliers se rechargent entre les rounds, et après le combat le jeu ne garde que les quantités (`BattleOutcome`), donc une unité survivante repart intacte. Vaut aussi pour les garnisons et les opérations groupées. Écrit sur P-61, règle 16.
+- `combat-04` ✅ (code, 5 décembre 2026) Le taux de 50 % est une constante du code (`LootRate::STANDARD_PERCENT`), pas un paramètre d'univers ; P-63 n'a plus d'encart. Il est modifié par les talents (Part du butin de l'Amiral #585, cibles abandonnées, Percée sur un match nul, abris du défenseur, plancher 30 %) et, pour une opération groupée, par la moyenne pondérée des talents des participants (`LootRate::forFormation`). Pas d'ordre : réduction proportionnelle si la soute est trop petite. L'ancienne incohérence (encart d'univers) est levée.
 - `combat-05` ✅ Taux fixe de 50 %, dégressif de fait sur le stock. La limite d'attaques fonctionne par tranche de 24 h fixe (pas glissante).
 - `combat-06` ✅ Les vaisseaux civils détruits produisent des débris. ✅ Les débris ne disparaissent jamais.
 - `combat-07` ✅ Reconstruction des défenses : 70 % fixe.
@@ -451,6 +452,9 @@ Règle : aucune de ces formules ne va dans le wiki avant confirmation. Les pages
 - `dynasty-40` ⏳ Symbiote : libellés de Soleil d'hiver et Sang-froid ; Transplantation garde la taille et prend la température de la nouvelle position. Voulu ?
 - `dynasty-41` ⏳ Amiral : Le maître de cadence ne se cumule pas avec Salves ni Salve de siège ; Ligne de ravitaillement ne peut jouer que sur un match nul (une défaite détruit la flotte). Reformuler les textes du jeu ?
 - `dynasty-42` ⏳ (éditorial) Le Chœur : ses deux classes n'ont ni arbre ni nom affiché par le client ; le wiki ne les nomme plus (« Essaim », « Rémanence » étaient des traductions du wiki).
+- `combat-10` ⏳ (5 décembre 2026) Garnisons et opérations groupées : le réglage d'univers `grouped-operations` est fermé par défaut. Est-il ouvert sur Redline (et depuis quand) ? P-68 reste non publiée tant que ce n'est pas confirmé ; l'encart indique « Redline : à confirmer ».
+- `combat-11` ⚠️ (5 décembre 2026) Vitrine publique : la fenêtre « Exposer ce combat » dit qu'on n'y verra jamais « les débris », mais depuis Backend#823 (14 novembre) la vitrine affiche le champ de débris en un total arrondi et le Hall of Fame a un onglet « Plus gros champs de débris ». Le wiki (P-62) suit le code ; le texte du jeu (`battleShowcase.json`, `share.hidden`) est à corriger.
+- `combat-12` ⏳ (éditorial, 5 décembre 2026) L'équipement de l'Arsenal (onglet du profil, gemmes serties par type de vaisseau, pièces du commandant) ajoute des pourcentages d'attaque, de bouclier et de coque dans tous les combats, PvP compris (`ShipCombatBoosts`, `CombatStatBoosts`). Il tombe des boss (fonction `encounters`, fermée par défaut). P-61 le mentionne sans chiffre ; faut-il une page dédiée, et ces objets peuvent-ils s'acheter (point pay to win à vérifier) ?
 
 ## 8. Conventions issues des réponses
 
@@ -510,6 +514,8 @@ Traduction des noms français, à utiliser dans les pages EN (et ES tant que le 
 **Rubrique `dynasty` (6 octobre 2026)** : 15 pages FR et 15 pages EN rédigées en local (P-100 à P-114), **non créées sur le wiki** (pas de clé d'API sur ce poste) et non publiées tant que la fonctionnalité n'est pas en jeu (`dynasty-01`). À la sortie : `create`, application de `edits/2026-10-06-dynasty-release.json` (déplacements, didacticiel, reconstruction des défenses, accueil), ligne d'historique FR et EN, publication.
 
 **Expérience et niveau (24 octobre 2026)** : P-116 rédigée en FR et EN, non publiée, à créer (`create`) après fusion. À sa publication : lien depuis l'index `dynasty` (FR et EN), et la question de la FAQ peut pointer vers elle plutôt que vers Talents et Classes. La FAQ (P-08) reçoit dès maintenant une rubrique « Niveau et talents ».
+
+**Audit Combat et Défense (5 décembre 2026)** : P-50 à P-53 et P-60 à P-67 revues contre le backend `origin/main` b7bdc0cd7 ; P-61, P-62, P-63, P-66, P-67, P-51, P-53 et l'index P-60 modifiées (FR et EN), toujours publiées. P-68 Garnisons et opérations groupées rédigée en FR et EN, non publiée, sans lien depuis l'index (`combat-10`). La règle 11 de P-66 (champs vides du simulateur) suit Backend#908, en `main` mais pas encore en production.
 
 **Bloquées** :
 | Page | Bloquée par |

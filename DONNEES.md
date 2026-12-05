@@ -1454,3 +1454,43 @@ Autres textes de ces écrans :
 - « Une flotte de sondes seules est refusée : il faut au moins une autre coque à bord. »
 - « L'hydrogène couvre l'aller, le retour et chaque heure passée sur place. »
 - « Ressources, vaisseaux à récupérer, retards… ou pirates, aliens et trous noirs : le vide ne promet rien. »
+
+## Audit du 5 décembre 2026 : Combat et Défense
+
+Backend `origin/main` b7bdc0cd7 (production : `origin/production` 2.62.0), front `origin/main` ac2b4b08e. Catalogue des défenses, tirs rapides, taux de débris, formation et destruction de lune, reconstruction des défenses (`DefenseRepairRate`) et mécanique des missiles (`MissileRange`, `MissileFlight`, `MissileBarrage`, `SiloCapacity`) : **inchangés** depuis le 15 octobre 2026 (aucune migration ne touche `defense`, `rapid_fire`, `debris_rule`, `moon_formation`). Moteur de combat (`BattleSimulator`, `HitChanceParameters::alwaysHit()`, règle du 1 %, explosion sous 70 %, 6 rounds) inchangé ; Doctrines d'armement et de protection toujours à 5 % (migration Version20261010090000).
+
+### Combat à plusieurs joueurs par camp
+- Garnisons présentes à l'impact combattent avec l'hôte, en un seul combat : `GarrisonCombat::muster()` appelé par `AttackCombatResolver`, `MoonDestructionResolver` et `GroupedOperationResolver` (Backend#657).
+- Chaque ligne combat avec les modificateurs de son propriétaire : `BattleModifiers::attackerOf()/defenderOf()`, `OwnerCombatModifiers`, `BattleTraits::withOwners()`, `BattleRapidFire::between()`. Vagues de rendez-vous à la recherche de leur propre commandant : `Fleet::commandBase()` (Backend#857).
+- Pertes d'une garnison moins la part récupérée par la Station de réparation de l'hôte (`RepairDock::forLevel()`), plus `GarrisonTerms::salvageBonusPoints` (Rempart commun) pour la garnison d'un allié ; vaisseaux rendus aussitôt : `GarrisonCombat::settle()`.
+- Rapport de combat à chaque propriétaire de garnison, côté défenseur, champ `garrisons` (brought/lost/salvaged) : `AttackCombatResolver`, `MoonDestructionResolver`. Rapport par participant d'une opération, toute la formation détaillée : `GroupedOperationResolver`.
+- Équipement de l'Arsenal (profil) : `CombatStatBoosts::$ships`, `ShipCombatBoosts::from()` (gemmes par type de vaisseau), appliqué par `CombatResearch::withBonuses()` (`combat-12`).
+
+### Pillage
+- `LootRate::STANDARD_PERCENT` = 50, `forAttacker()` ajoute `lootSharePoints()` (Part du butin, Backend#585) ; plancher `PlayerBonuses::LOOT_RATE_FLOOR` = 30.
+- Opération : `LootRate::forFormation()` (moyenne pondérée par la valeur engagée), `OperationLoot::share()` (part = points militaires de la flotte au début du combat, `Fleet::shipPoints()`, arrondi par défaut par ressource), `overflowShares()` (surplus au prorata de la place libre), reste sur la planète. Exemple recalculé par `tools/combat_pages/combat_lib.py::op_loot()`.
+
+### Rapport et vitrine
+- Vitrine : `BattleShowcaseSnapshotFactory::snapshot()` ; débris en un total arrondi à 3 chiffres significatifs (`ForceTotals::roundSignificant`, Backend#823, 14 novembre 2026, colonne `debris_value`) ; jour du combat heure de Paris, sans heure ; contingents par commandant (Backend#805). `BattleShowcase::DAILY_LIMIT` = 10. Onglets du Hall of Fame et libellés : front `battleShowcase.json` (`hall.tabs`). Le texte `share.hidden` dit encore « ni débris » (`combat-11`).
+- Partage dans l'alliance : `alliance_chat_retention_days: 30` (config/services.yaml) ; rapport de frappe de missiles partageable comme carte `MISSILE_STRIKE_REPORT` (Backend#762).
+
+### Destruction de lune
+- Le combat d'une destruction de lune enregistre `recordAttackResolved()` (gagné ou perdu, sans butin ni débris) : bilan de guerre, trophées, expérience d'alliance (Backend#870, 28 novembre 2026). Garnisons de la lune combattues, renvoyées chez elles si la lune est détruite (`GarrisonCombat::sendHome()`).
+
+### Simulateur
+- Champs de recherche vides = niveau réel du demandeur, champ par champ, des deux côtés : `CombatResearch::overriddenBy(DeclaredResearch)`, `DeclaredDefender::rosterBackedBy()` (talents retirés) (Backend#908, 5 décembre 2026, **main seulement, pas en production**). Rapport d'espionnage sans recherches : niveaux du camp attaquant de la simulation. Limites inchangées : `battle_simulation_max_units_per_side` 5 000 000, `max_iterations` 50, `max_deployments` 10 000 000.
+
+### Défenses et missiles
+- Commande : Dock libre, seule la première unité doit être en stock (`Base::checkCanPayFirstUnit()`) ; commande en file ou unités ajoutées, aucun stock (`checkUnitsArePowered()`) ; unité impayée à son tour = fin de la commande (Backend#898, 2 décembre 2026, en production 2.62.0). Durée d'une unité servie à la file (`ConstructionRequestView`, Backend#807).
+- Arsenal balistique (`missile_silo`) sans niveau maximal : migration Version20270419090000 (Backend#749, 8 novembre 2026) ; le tableau du wiki s'arrête au niveau 10 (`SILO_MAX` de `def_lib.py`, dernier niveau affiché). Dock orbital sans maximum également (`DOCK_MAX` = dernier niveau affiché).
+- Limite d'attaques : `BashingRule::default()` 6 / 24 h, `duringWar()` × 2, appliquée aux missiles par `PlayerBashingRule` (Backend#724).
+
+### Garnisons et opérations groupées (P-68)
+- Fonction `Feature::GROUPED_OPERATIONS` (`grouped-operations`), fermée par défaut (`src/Universe/Domain/ValueObject/Feature.php`) ; valeur Redline à confirmer (`combat-10`).
+- Palier de station : `GarrisonTerms::REQUIRED_STATION_TIER` = 1, `OperationTerms::REQUIRED_STATION_TIER` = 2 ; période d'intégration des deux côtés (`AllianceMembershipAdapter`, `quarantine->isOver()`) ; alliés d'un pacte `alliance` (Backend#793).
+- Places : `GarrisonCapacity::of()` = min(8, 1 + ⌊niveau du Centre logistique / 2⌋ + Garnisons étendues), `MAX_PLACES` = 8.
+- Gardes : `HoldDuration::STATION_HOURS` = 1, 2, 4, 8, 12, 24 h ; hydrogène de garde `FlightPlan::holdFuelOf()` (Garde économe en %), remboursement au prorata (`Fleet`, G-3).
+- Accueil : `GarrisonPolicy` OPEN, MEMBERS, ON_CALL, CLOSED ; libellés front `pages/planet.json` (`garrison.policy`). « Demander une garde » : `DistressCallKind::WATCH_HOURS` = 2.
+- Opération : `OperationTerms::BASE_SEATS` = 3, Coordination offensive 2 places par niveau au-dessus de 2 ; rassemblement `BASE_MUSTER_MINUTES` 30 à `MAX_MUSTER_MINUTES` 720 ; rendez-vous `GroupedOperation::MAX_WAVES_PER_PLAYER` = 2, `MAX_DELAY_PERCENT` = 30 (Backend#806).
+- Limite : `AllianceBashingQuota` (`OPERATION_WEIGHT` = 2, plafond = limite de l'univers, doublé en guerre), `GroupedOperation::DAILY_LIMIT_PER_DEFENDER` = 2 (`LaunchOperationHandler`, `RendezvousWaves`).
+- Talents de doctrine : migration Version20270203094517 (extended_garrisons 2 × 1, thrifty_watch 2 × 25, alert_network 2 × 10, common_rampart 1 × 10, offensive_coordination 4 × 2, rapid_mobilisation 2 × 10, interstellar_command 1 × 10) ; noms front `pages/alliance.json`.
