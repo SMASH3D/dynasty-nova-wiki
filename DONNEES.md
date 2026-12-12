@@ -1783,3 +1783,24 @@ Source : backend `astro-nova-backend` `origin/main` b7bdc0cd7 (production `origi
 - Titres (Backend#883, #884, #887) : un seul porté par univers, gagné (6 trophées au Diamant, 2 cachés à l'Or, hauts faits) ou acheté (slot `title`, grille `ShopPriceGrid` 30 / 50 / 80 / 120 PS, non publiée), accord masculin / féminin `components/appearance.json` `titleWording.*`.
 
 **Exports** (Backend#910, main seulement) : réservés au Premium, XLSX ; non écrits dans le wiki (`players-16`).
+
+## Mise en orbite (12 décembre 2026, page `fleet/orbit`)
+
+Relevé dans le backend, branche `feat/fleet-orbit` (PR Backend#951, pas encore en prod), et le front (PR Frontend#1700). À revérifier à la mise en prod : la migration `Version20271214090000` pose les valeurs par défaut sur chaque univers, Redline compris.
+
+| Donnée | Valeur | Source |
+|---|---|---|
+| Mission ouverte par défaut | oui | `Shared/Domain/ValueObject/OrbitSettings.php`, `DEFAULT_ENABLED` |
+| Durées offertes | 1, 2, 4, 8 h (1 à 24 h réglables) | `OrbitSettings::DEFAULT_HOURS`, `MAX_HOURS` |
+| Coût du séjour | ⌈h × C / diviseur⌉, diviseur 50 par défaut, C = Σ consommation de base × nombre | `OrbitSettings::fuelFor()`, `FlightPlan::holdFuelOf()` (`FleetComposition::totalFuelConsumption()`) |
+| Pas d'hydrogène de vol | séjour seul | `FlightPlan` : `fixedLegOf()` met la consommation de vol à 0 |
+| Talents d'économie de carburant, alliance | sans effet sur le séjour ; *Soute à carburant* réduit seulement le volume | `FlightPlan` (commentaire « The hold fuel is burnt in place »), `FlightTalents::fuelVolume()` |
+| Montée et descente | 5 min chacune, fixes, sans *Vent arrière* | `OrbitSettings::climbSeconds()`, `FlightPlan::fixedLegOf()`, `returnPaceOf()` |
+| Refus sous attaque | attaque visible du propriétaire qui frappe la base dans les 30 min | `SendFleetHandler` (`hasVisibleThreatOn`, `threatWindowSeconds()`), code `fleet.orbit_base_under_attack` |
+| Rappel | pendant la montée : tout rendu ; en orbite : ⌊carburant × heures entières restantes / heures⌋ rendu, descente en durée de montée | `Fleet::unusedOrbitFuel()`, `Fleet::comeDownFromOrbit()` |
+| Phalange | visible (pas dans les missions discrètes) | `FleetMission::ORBIT` hors `covertMissions` |
+| Rapport | « Retour d'orbite » / « Back from orbit » | `return_report.orbit`, front `notifications.returnReport.titleByMission.orbit` |
+| Noms affichés | FR « Mise en orbite », tuile « Orbite », bouton « Redescendre » ; EN « Orbit », « Come down » | front `pages/fleet.json` (`missions.orbit`, `actions.orbit`, `orbitRecall.action`) |
+
+Exemple de la page recalculé : 100 Cuirassés (consommation 500, fret 1 500) + 20 Cargos stellaires (50, 25 000), 4 h : C = 51 000, H = 4 080, soutes 650 000, reste 645 920 ; rappel à 2 h 30 restantes : 2 heures entières, 4 080 × 2 / 4 = 2 040 rendus. Expédition de comparaison : ⌈4 × 51 000 / 10⌉ = 20 400 (`HoldDuration::fuelFor`, page `fleet/expeditions` règle 6).
+
