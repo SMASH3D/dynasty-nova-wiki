@@ -1,0 +1,42 @@
+{
+ "fr/universe/abandoning-a-planet": [
+  [
+   "délai avant que l'ancien propriétaire puisse la reprendre) peuvent",
+   "délai avant que l'ancien propriétaire puisse la reprendre, verrou après l'abandon) peuvent"
+  ],
+  [
+   "11. Les autres joueurs peuvent l'**espionner, l'attaquer, la piller ou la recoloniser**. Personne",
+   "11. Les autres joueurs peuvent l'**espionner, l'attaquer, la piller**, et la **recoloniser une fois rouverte** (règle 15). Personne"
+  ],
+  [
+   "14. L'ancien propriétaire ne peut pas la recoloniser pendant **30 jours**.",
+   "14. L'ancien propriétaire ne peut pas la recoloniser pendant **30 jours**.\n15. Elle est **fermée à toute colonisation pendant 48 heures**, puis rouvre à un moment **tiré au hasard dans les 48 heures suivantes**, qui n'est jamais affiché. D'ici là, la vue galaxie la marque « Rouvre bientôt » et une flotte de colonisation qui arrive fait demi-tour. Voir [Push, échanges et lunes](/fr/players/push-trades-and-moons)."
+  ]
+ ],
+ "en/universe/abandoning-a-planet": [
+  [
+   "delay before the former owner can take it back) may",
+   "delay before the former owner can take it back, lock after the abandonment) may"
+  ],
+  [
+   "11. Other players can **spy on, attack, raid or recolonize** it. Nobody",
+   "11. Other players can **spy on, attack and raid** it, and **recolonize it once it reopens** (rule 15). Nobody"
+  ],
+  [
+   "14. The former owner cannot recolonize it for **30 days**.",
+   "14. The former owner cannot recolonize it for **30 days**.\n15. It is **closed to any colonization for 48 hours**, then reopens at a **random moment within the next 48 hours**, never shown. Until then, the galaxy view marks it \"Reopens soon\" and a colonization fleet that arrives turns back. See [Push, trades and moons](/en/players/push-trades-and-moons)."
+  ]
+ ],
+ "fr/misc/changelog": [
+  [
+   "## Pages liées\n\n- [FAQ](/fr/getting-started/faq)",
+   "- **12 décembre 2026** : nouvelle page **Push, échanges et lunes** (tolérance, jauge, contrat d'échange, tentatives de lune) ; une planète abandonnée reste fermée à la colonisation 48 h puis rouvre au hasard dans les 48 h suivantes ([Abandonner une colonie](/fr/universe/abandoning-a-planet)).\n\n## Pages liées\n\n- [FAQ](/fr/getting-started/faq)"
+  ]
+ ],
+ "en/misc/changelog": [
+  [
+   "## Related pages\n\n- [FAQ](/en/getting-started/faq)",
+   "- **12 December 2026**: new page **Push, trades and moons** (tolerance, gauge, trade contract, moon attempts); an abandoned planet stays closed to colonization for 48 h then reopens at random within the next 48 h ([Abandoning a colony](/en/universe/abandoning-a-planet)).\n\n## Related pages\n\n- [FAQ](/en/getting-started/faq)"
+  ]
+ ]
+}

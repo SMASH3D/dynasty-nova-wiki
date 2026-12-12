@@ -64,6 +64,8 @@ Le **5 décembre 2026**, tout le wiki a été revu d'après le code du jeu :
 - **Bien démarrer et divers** : [didacticiel](/fr/getting-started/tutorial-quests) à 90 quêtes avec les récompenses de chaque grade ; [glossaire](/fr/getting-started/glossary) avec les vaisseaux traduits et les nouveaux termes ; carte qui boucle sur les galaxies et les systèmes ; nouveaux prix des packs de Points stellaires et point du jour ; prix et durée fixe des univers privés.
 - **Nouvelles pages** : [Garnisons et opérations groupées](/fr/combat/garrisons-and-operations), [Courant porteur](/fr/economy/updraft), [Groupes de flotte](/fr/fleet/fleet-groups), [Boutique et cosmétiques](/fr/misc/shop-and-cosmetics), [Hauts faits, trophées et titres](/fr/players/achievements-and-trophies).
 
+- **12 décembre 2026** : nouvelle page **Push, échanges et lunes** (tolérance, jauge, contrat d'échange, tentatives de lune) ; une planète abandonnée reste fermée à la colonisation 48 h puis rouvre au hasard dans les 48 h suivantes ([Abandonner une colonie](/fr/universe/abandoning-a-planet)).
+
 ## Pages liées
 
 - [FAQ](/fr/getting-started/faq)

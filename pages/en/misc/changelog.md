@@ -64,6 +64,8 @@ On **5 December 2026**, the whole wiki was reviewed against the game code:
 - **Getting started and miscellaneous**: [tutorial](/en/getting-started/tutorial-quests) down to 90 quests with each grade's rewards; [glossary](/en/getting-started/glossary) with translated ships and new terms; map that wraps around galaxies and systems; new Stellar Point pack prices and the daily point; private universe prices and fixed terms.
 - **New pages**: [Garrisons and grouped operations](/en/combat/garrisons-and-operations), [Updraft](/en/economy/updraft), [Fleet groups](/en/fleet/fleet-groups), [Shop and cosmetics](/en/misc/shop-and-cosmetics), [Achievements, trophies and titles](/en/players/achievements-and-trophies).
 
+- **12 December 2026**: new page **Push, trades and moons** (tolerance, gauge, trade contract, moon attempts); an abandoned planet stays closed to colonization for 48 h then reopens at random within the next 48 h ([Abandoning a colony](/en/universe/abandoning-a-planet)).
+
 ## Related pages
 
 - [FAQ](/en/getting-started/faq)
