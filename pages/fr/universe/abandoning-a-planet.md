@@ -16,7 +16,7 @@ updated: "2026-12-05T17:09:55.672Z"
 > **En bref** : vous pouvez abandonner définitivement une colonie pour récupérer sa place. La planète reste sur la carte avec ce qu'elle contient, mais perd aussitôt une partie de ses bâtiments, de sa flotte et de ses défenses, puis se dégrade jusqu'à disparaître au bout de 60 jours. Tout autre joueur peut la piller ou la recoloniser pendant ce temps, et récupère alors ce qui reste.
 {.is-info}
 
-> **Paramètre d'univers** : toutes les valeurs de dégradation d'une planète abandonnée (pertes immédiates, rythme des pertes, durée de vie, délai avant que l'ancien propriétaire puisse la reprendre) peuvent être différentes selon l'univers.
+> **Paramètre d'univers** : toutes les valeurs de dégradation d'une planète abandonnée (pertes immédiates, rythme des pertes, durée de vie, délai avant que l'ancien propriétaire puisse la reprendre, verrou après l'abandon) peuvent être différentes selon l'univers.
 > Par défaut : **valeurs du tableau ci-dessous** · Redline : **identiques**
 {.is-info}
 
@@ -37,10 +37,11 @@ updated: "2026-12-05T17:09:55.672Z"
 
 ### Ensuite
 10. Les bâtiments perdent 1 niveau **tous les 2 jours**. La flotte restante perd 5 % de ce qui reste tous les 2 jours, les défenses 5 % tous les 3 jours : au moins une unité à chaque fois, tant qu'il en reste.
-11. Les autres joueurs peuvent l'**espionner, l'attaquer, la piller ou la recoloniser**. Personne ne peut y transporter de ressources. La limite d'attaques ne s'applique pas : la planète n'a plus de propriétaire.
+11. Les autres joueurs peuvent l'**espionner, l'attaquer, la piller**, et la **recoloniser une fois rouverte** (règle 15). Personne ne peut y transporter de ressources. La limite d'attaques ne s'applique pas : la planète n'a plus de propriétaire.
 12. Celui qui la recolonise reprend **tout ce qui reste**, lune comprise, et la dégradation s'arrête. La Base Coloniale étant toujours debout, il peut construire aussitôt.
 13. La planète **disparaît** au bout de **60 jours**, ou plus tôt quand il ne reste plus rien sur elle ni sur sa lune (tous les bâtiments à 0 hormis la Base Coloniale, plus aucun vaisseau ni défense). Les ressources disparaissent avec elle ; la position redevient libre, sous son nom d'origine. Les champs de ruines en orbite, eux, restent.
 14. L'ancien propriétaire ne peut pas la recoloniser pendant **30 jours**.
+15. Elle est **fermée à toute colonisation pendant 48 heures**, puis rouvre à un moment **tiré au hasard dans les 48 heures suivantes**, qui n'est jamais affiché. D'ici là, la vue galaxie la marque « Rouvre bientôt » et une flotte de colonisation qui arrive fait demi-tour. Voir [Push, échanges et lunes](/fr/players/push-trades-and-moons).
 
 ## Exemple chiffré
 

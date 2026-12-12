@@ -16,7 +16,7 @@ updated: "2026-12-05T17:07:07.389Z"
 > **In short**: you can give up a colony for good to get its slot back. The planet stays on the map with what it holds, but immediately loses part of its buildings, fleet and defenses, then decays until it disappears after 60 days. Any other player can raid or recolonize it in the meantime, and then gets what is left.
 {.is-info}
 
-> **Universe setting**: every decay value of an abandoned planet (immediate losses, pace of losses, lifetime, delay before the former owner can take it back) may differ from one universe to another.
+> **Universe setting**: every decay value of an abandoned planet (immediate losses, pace of losses, lifetime, delay before the former owner can take it back, lock after the abandonment) may differ from one universe to another.
 > Default: **values in the table below** · Redline: **the same**
 {.is-info}
 
@@ -37,10 +37,11 @@ updated: "2026-12-05T17:07:07.389Z"
 
 ### Afterwards
 10. Buildings lose 1 level **every 2 days**. The remaining fleet loses 5% of what is left every 2 days, the defenses 5% every 3 days: at least one unit each time, as long as any are left.
-11. Other players can **spy on, attack, raid or recolonize** it. Nobody can transport resources to it. The attack limit does not apply: the planet no longer has an owner.
+11. Other players can **spy on, attack and raid** it, and **recolonize it once it reopens** (rule 15). Nobody can transport resources to it. The attack limit does not apply: the planet no longer has an owner.
 12. Whoever recolonizes it takes over **everything left**, moon included, and the decay stops. With the Colonial Base still standing, they can build at once.
 13. The planet **disappears** after **60 days**, or earlier once nothing is left on it or its moon (every building at 0 but the Colonial Base, no ship or defense left). Resources go with it; the position becomes free again, under its original name. Debris fields in orbit stay.
 14. The former owner cannot recolonize it for **30 days**.
+15. It is **closed to any colonization for 48 hours**, then reopens at a **random moment within the next 48 hours**, never shown. Until then, the galaxy view marks it "Reopens soon" and a colonization fleet that arrives turns back. See [Push, trades and moons](/en/players/push-trades-and-moons).
 
 ## Worked example
 
