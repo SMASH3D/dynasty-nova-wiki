@@ -1795,3 +1795,18 @@ Source : backend `astro-nova-backend` `origin/main` d1ae4d20e, CGU du front `Ast
 - Transport à un autre joueur : aucun plafond dans le code ; la détection n'est pas décrite (règle `fleet-12`).
 - Exemple chiffré recalculé le 7 décembre 2026 : 4 000 000 / 2 000 000 / 500 000 envoyés contre une trésorerie à 2 000 000 / 3 500 000 / 0 → 3 000 000 / 1 500 000 / 500 000 versés (5 000 000), 1 500 000 rentrent ; 5 000 000 / 250 000 = 20 jours ; 5 000 000 / 1 000 000 = 5 jours ; 6 000 000 / 50 000 = 120 jours ; 6 000 000 / 200 000 = 30 jours.
 
+## Règles du push (12 décembre 2026, page P-163)
+
+Relevé dans les branches backend `feat/push-rules` (Backend#948) et `feat/push-contracts` (lot 2, contrats et lunes), pas encore en production.
+
+- Réglages par univers (`PushSettings`, Universe ; défauts posés par migration sur tous les univers, Redline compris) : écart `pointsMarginPercent` 20, tolérance `capHours` 48, plancher `floor` 100 000, délai `settlementHours` 72, fenêtre 7 jours (constante), « tout donner puis arrêter » `giveAwayDaysOfProduction` 5 et `giveAwayQuietDays` 3, fourchette d'échange `fairRangeMinPercent` 80 / `fairRangeMaxPercent` 125, `alliedMoonAttemptsPerWeek` 1.
+- Ce qui compte : `PushRule::counts()` (receveur ≥ 1,2 × points du donneur, points gardés au moment de la livraison) ; tolérance `PushRule::capFor()` = max(plancher, heures × production horaire) ; production horaire = valeur des jours pleins de `base_production_day` sur la fenêtre ÷ (jours × 24) (`PushLedgerDoctrineRepository::hourlyProductionWorth()`).
+- Valeur : cours de la banque (`BankResourceValuator`), sinon `ResourceValuation::default()` 1 cristal = 1,5 métal, 1 hydrogène = 3 métal.
+- Déductions : retours, relais sous 72 h, partage d'un combat (alliés butin + débris, adversaires débris), contrats (`PushBalanceCalculator`, `PushLedgerDoctrineRepository::shieldedByContracts()`). Exclusions : banque, trésorerie, missions « Entraide », bots.
+- Débris : `debris` du perdant vers le recycleur, combat du recycleur dans le délai ; répartition entre perdants au prorata des points perdus (approximation du code, non publiée).
+- Avertissement d'abord, examen par l'équipe au dépassement suivant dans les 30 jours (le détail des signaux et de leur poids relève du fair-play : non publié).
+- Contrats (`TradeContract`) : cours figé à la proposition, expiration 24 h, un échange en cours par paire, échéance = acceptation + délai (fin de fenêtre + délai pour une lune), rattachement ressource par ressource, rappel la veille, honoré ou en retard. Lune : fenêtre ≤ 24 h commençant dans les 7 jours, formes offerte / prépayée (≤ coût de flotte déclaré) / croisée, entre alliés planète seule (jamais la lune), sans missiles, opération groupée ni garnison.
+- Verrou d'abandon (`AbandonmentRule` : `settlementLockHours` 48, `reopeningWindowHours` 48), heure de réouverture jamais montrée aux joueurs.
+- Libellés du front : « Trajet et lancement » / « Journey and launch », « Rouvre bientôt » / « Reopens soon », « Règles de l'univers » / « Universe rules », « Entraide » / « Mutual aid ».
+- Exemple chiffré recalculé le 12/12 : 600 000 / 300 000 / 120 000 par jour → 1 410 000, 58 750 par heure, tolérance 2 820 000 ; 2 600 000 envoyés − 450 000 rendus = 2 150 000 (76 %) ; + 1 000 000 → 112 %.
+

@@ -177,6 +177,12 @@ Nouvelle page (5 décembre 2026, non publiée) :
 | P-161 | `players/achievements-and-trophies` | Hauts faits, trophées et titres | Hauts faits et leur classement, trophées de carrière (paliers, points stellaires une fois par compte, décroissance sur une même cible), 3 insignes et un titre par univers, accord des titres. Fonctions d'univers fermées par défaut. Rédigée d'après le code le 5 décembre 2026, publiée le 5 décembre 2026 sur décision du responsable. | code | `players-15` |
 | P-162 | `players/gifts-and-pushing` | Dons, pushing et trésorerie d'alliance | Pushing interdit sans seuil chiffré, compte joué par un autre et reprise de compte interdits, circuits permis (convoi vers la trésorerie 5 000 000 par ressource, aide 50 000 par membre et ×5 pour l'alliance sur 24 h glissantes, demande 72 h, mission Entraide à 25 %, échange équilibré), sanctions et contestation (CGU 3.2, 4.1, 4.2, 6, 7). Rédigée d'après le code et les CGU le 7 décembre 2026, après une réclamation pour pushing (« rien n'était noté dans le wiki »), non publiée. | code + CGU | `players-17` |
 
+Nouvelle page (12 décembre 2026, non publiée jusqu'à la mise en production des règles du push) :
+
+| ID | Chemin | Page | Contenu | Sources | Manque |
+|---|---|---|---|---|---|
+| P-163 | `players/push-trades-and-moons` | Push, échanges et lunes | Ce qui compte (20 % de points d'écart, transports, débris recyclés), déductions (retours, relais 72 h, combat mené ensemble), tolérance de 48 h de production sur 7 jours, jauge, avertissement, « tout donner puis arrêter », motif, contrat d'échange (80 à 125 %, 72 h), tentatives de lune (offerte, prépayée, croisée, entre alliés 1 par semaine et par paire), verrou d'abandon. Rédigée d'après le code des branches `feat/push-contracts` (Backend#948 et suivantes) le 12 décembre 2026. | code | |
+
 ### `misc`, divers
 | ID | Chemin | Page | Contenu | Sources | Manque |
 |---|---|---|---|---|---|
@@ -583,3 +589,5 @@ Traduction des noms français, à utiliser dans les pages EN (et ES tant que le 
 **Audit Bien démarrer et Divers (5 décembre 2026, backend `origin/main` b7bdc0cd7, front ac2b4b08e)** : P-02, P-03, P-06, P-07, P-05 (glossaire), P-92, P-93, P-94, P-95, P-96 réalignées en FR et EN, toujours publiées (à pousser après fusion). P-160 `misc/shop-and-cosmetics` créée, non publiée. P-00 (accueil) non touchée (PR #26), P-04 toujours bloquée (captures), P-97 laissée au coordinateur. Seul le bouton « Ouvrir les packs » de P-03 dépend d'une PR absente de la production (Backend #909).
 
 **Dons et pushing (7 décembre 2026)** : P-162 rédigée (FR et EN), non publiée, à créer (`create`) après fusion ; lien depuis l'index `players` et ligne de l'historique à ajouter à la publication.
+
+**Règles du push (12 décembre 2026)** : P-163 rédigée en FR et EN, non publiée, à créer (`create`) après la mise en production des règles du push (Backend#948 puis le lot des contrats). P-14 `universe/abandoning-a-planet` reçoit le verrou d'abandon (règle 15), à pousser à la même sortie. À la publication : lien depuis l'index `players` (FR et EN).
