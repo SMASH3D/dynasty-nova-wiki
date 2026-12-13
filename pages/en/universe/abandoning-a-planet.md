@@ -8,7 +8,7 @@ description: "Conditions and consequences of abandoning a colony."
 tags: ["universe"]
 published: true
 created: "2026-10-02T13:10:30.810Z"
-updated: "2026-12-05T17:07:07.389Z"
+updated: "2026-12-13T17:24:37.709Z"
 ---
 
 # Abandoning a colony

@@ -4,16 +4,16 @@ locale: "en"
 path: "fleet/missions"
 url: "https://wiki.dynastynova.com/en/fleet/missions"
 title: "Missions"
-description: "The twelve fleet missions and their rules."
+description: "The thirteen fleet missions and their rules."
 tags: ["fleet"]
 published: true
 created: "2026-10-02T13:11:11.900Z"
-updated: "2026-12-05T17:06:03.710Z"
+updated: "2026-12-13T17:24:53.175Z"
 ---
 
 # Missions
 
-> **In short**: a fleet always leaves on a mission. There are twelve: Attack, Transport, Stationing, Colonization, Espionage, Recycling, Expedition and Moon destruction, two deposits at the system's Stellar Station (Bank deposit and Alliance donation), and two missions between allies (Garrison and Grouped operation). Each has its own target, allowed ships and rules.
+> **In short**: a fleet always leaves on a mission. There are thirteen: Attack, Transport, Stationing, Colonization, Espionage, Recycling, Expedition, Moon destruction and Orbit, two deposits at the system's Stellar Station (Bank deposit and Alliance donation), and two missions between allies (Garrison and Grouped operation). Each has its own target, allowed ships and rules.
 {.is-info}
 
 > Ship names are provisional English translations: the game still shows French names (see the [glossary](/en/getting-started/glossary)).
@@ -52,6 +52,7 @@ updated: "2026-12-05T17:06:03.710Z"
 | **Alliance donation** | The system's Stellar Station | The treasury takes what its cap allows, the rest flies home with the fleet | Same conditions as the bank deposit. See [Alliance missions and station](/en/players/alliance-missions) |
 | **Garrison** | An ally's planet or moon: a member of your alliance, or of an alliance bound to it by an alliance pact | The fleet stands guard for 1, 2, 4, 8, 12 or 24 h and fights alongside the host if attacked, then flies home | The watch's hydrogen is paid at departure, like an expedition's hold. The host must accept garrisons and have a free place (Logistics Center); their alliance must have the station tier that opens them. Not possible towards a player on vacation. See [Alliances](/en/players/alliances) |
 | **Grouped operation** | The rally point of an operation of your alliance (or of an allied alliance) | The fleet falls into formation and waits; the captain launches the assault, and all the operation's fleets attack together | The assault's hydrogen is set aside on arrival at the rally point. Subject to the same protections as an attack. See [Alliances](/en/players/alliances) |
+| **Orbit** | The base you leave | The fleet and its cargo climb into orbit for 1, 2, 4 or 8 h, out of reach of a raid, then come down | Climb and way down of 5 min. Only the stay costs hydrogen. Refused if an attack you can see hits the base within 30 min. See [Orbit](/en/fleet/orbit) |
 
 ## Worked example
 
@@ -80,3 +81,4 @@ Thirty Scouts sent from [2:40:8] to [4:12:3] (distance 2 × 20,000) with Espiona
 - [Stellar bank](/en/economy/stellar-bank)
 - [Alliance missions and station](/en/players/alliance-missions)
 - [Alliances](/en/players/alliances)
+- [Orbit](/en/fleet/orbit)

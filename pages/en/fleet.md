@@ -8,7 +8,7 @@ description: "Ships, movement and missions."
 tags: ["fleet"]
 published: true
 created: "2026-10-02T13:11:01.889Z"
-updated: "2026-12-05T17:06:11.510Z"
+updated: "2026-12-13T17:24:49.339Z"
 ---
 
 # Fleet
@@ -21,6 +21,7 @@ updated: "2026-12-05T17:06:11.510Z"
 - [Rapid fire](/en/fleet/rapid-fire): who fires several times at what, and how.
 - [Orbital Dock (shipyard)](/en/fleet/orbital-dock): queues, payment, delivery and build times.
 - [Fleet movement](/en/fleet/movement): fleet slots, distance, duration, hydrogen, recall.
-- [Missions](/en/fleet/missions): the twelve missions and their rules.
+- [Missions](/en/fleet/missions): the thirteen missions and their rules.
+- [Orbit](/en/fleet/orbit): keep your fleet and its cargo safe in the orbit of its base.
 - [Expeditions](/en/fleet/expeditions): deep space, its conditions and outcomes.
 - [Jump gate](/en/fleet/jump-gate): instant jumps between your moons.

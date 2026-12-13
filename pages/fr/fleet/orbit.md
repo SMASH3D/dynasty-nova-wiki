@@ -1,11 +1,14 @@
 ---
+wiki_id: 201
 locale: "fr"
 path: "fleet/orbit"
 url: "https://wiki.dynastynova.com/fr/fleet/orbit"
 title: "Mise en orbite"
 description: "Mettre sa flotte et sa cargaison à l'abri en orbite de sa base : durées, coût en hydrogène, rappel et limites."
 tags: ["fleet"]
-published: false
+published: true
+updated: "2026-12-13T17:24:27.674Z"
+created: "2026-12-13T17:24:26.308Z"
 ---
 
 # Mise en orbite

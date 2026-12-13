@@ -1,11 +1,14 @@
 ---
+wiki_id: 199
 locale: "fr"
 path: "players/push-trades-and-moons"
 url: "https://wiki.dynastynova.com/fr/players/push-trades-and-moons"
 title: "Push, échanges et lunes"
 description: "Ce qu'on peut donner à un joueur mieux classé, les contrats d'échange et les tentatives de lune."
 tags: ["players"]
-published: false
+published: true
+updated: "2026-12-13T17:24:22.716Z"
+created: "2026-12-13T17:24:21.402Z"
 ---
 
 # Push, échanges et lunes

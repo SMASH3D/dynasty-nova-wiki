@@ -1,11 +1,14 @@
 ---
+wiki_id: 202
 locale: "en"
 path: "fleet/orbit"
 url: "https://wiki.dynastynova.com/en/fleet/orbit"
 title: "Orbit"
 description: "Keep your fleet and its cargo safe in the orbit of its base: durations, hydrogen cost, recall and limits."
 tags: ["fleet"]
-published: false
+published: true
+updated: "2026-12-13T17:24:30.208Z"
+created: "2026-12-13T17:24:28.748Z"
 ---
 
 # Orbit

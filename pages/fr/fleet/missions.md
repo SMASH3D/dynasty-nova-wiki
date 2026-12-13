@@ -4,16 +4,16 @@ locale: "fr"
 path: "fleet/missions"
 url: "https://wiki.dynastynova.com/fr/fleet/missions"
 title: "Les missions"
-description: "Les douze missions de flotte et leurs règles."
+description: "Les treize missions de flotte et leurs règles."
 tags: ["fleet"]
 published: true
 created: "2026-10-02T13:08:54.462Z"
-updated: "2026-12-05T17:08:50.505Z"
+updated: "2026-12-13T17:24:51.121Z"
 ---
 
 # Les missions
 
-> **En bref** : une flotte part toujours avec une mission. Il en existe douze : Attaque, Transport, Stationnement, Colonisation, Espionnage, Recyclage, Expédition et Destruction de lune, deux dépôts à la Station stellaire du système (Dépôt à la banque et Don à l'alliance), et deux missions entre alliés (Garnison et Opération groupée). Chacune a sa cible, ses vaisseaux autorisés et ses règles.
+> **En bref** : une flotte part toujours avec une mission. Il en existe treize : Attaque, Transport, Stationnement, Colonisation, Espionnage, Recyclage, Expédition, Destruction de lune et Mise en orbite, deux dépôts à la Station stellaire du système (Dépôt à la banque et Don à l'alliance), et deux missions entre alliés (Garnison et Opération groupée). Chacune a sa cible, ses vaisseaux autorisés et ses règles.
 {.is-info}
 
 > **Paramètre d'univers** : les garnisons et les opérations groupées peuvent être ouvertes ou fermées selon l'univers.
@@ -49,6 +49,7 @@ updated: "2026-12-05T17:08:50.505Z"
 | **Don à l'alliance** | La Station stellaire du système | La trésorerie prend ce que son plafond permet, le reste rentre avec la flotte | Mêmes conditions que le dépôt à la banque. Voir [Missions et station d'alliance](/fr/players/alliance-missions) |
 | **Garnison** | Planète ou lune d'un allié : membre de votre alliance, ou d'une alliance liée par un pacte d'alliance | La flotte monte la garde pendant 1, 2, 4, 8, 12 ou 24 h et combat aux côtés de l'hôte s'il est attaqué, puis rentre | L'hydrogène de la faction est payé au départ, comme le maintien d'une expédition. L'hôte doit accepter les garnisons et avoir une place libre (Centre logistique) ; son alliance doit avoir le palier de station qui les ouvre. Impossible vers un joueur en vacances. Voir [Alliances](/fr/players/alliances) |
 | **Opération groupée** | Le point de ralliement d'une opération de votre alliance (ou d'une alliance alliée) | La flotte se met en formation et attend ; le capitaine lance l'assaut, et toutes les flottes de l'opération attaquent ensemble | L'hydrogène de l'assaut est mis de côté à l'arrivée au point de ralliement. Soumise aux mêmes protections qu'une attaque. Voir [Alliances](/fr/players/alliances) |
+| **Mise en orbite** | La base de départ elle-même | La flotte et sa cargaison montent en orbite pour 1, 2, 4 ou 8 h, hors de portée d'un raid, puis redescendent | Montée et descente de 5 min. Seul le séjour coûte de l'hydrogène. Refusée si une attaque visible frappe la base dans les 30 min. Voir [Mise en orbite](/fr/fleet/orbit) |
 
 ## Exemple chiffré
 
@@ -77,3 +78,4 @@ Trente Éclaireurs envoyés de [2:40:8] vers [4:12:3] (distance 2 × 20 000) ave
 - [Banque stellaire](/fr/economy/stellar-bank)
 - [Missions et station d'alliance](/fr/players/alliance-missions)
 - [Alliances](/fr/players/alliances)
+- [Mise en orbite](/fr/fleet/orbit)

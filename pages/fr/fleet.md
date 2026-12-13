@@ -8,7 +8,7 @@ description: "Vaisseaux, déplacements et missions."
 tags: ["fleet"]
 published: true
 created: "2026-10-02T13:08:44.894Z"
-updated: "2026-12-05T17:08:59.343Z"
+updated: "2026-12-13T17:24:47.328Z"
 ---
 
 # Flotte
@@ -21,6 +21,7 @@ updated: "2026-12-05T17:08:59.343Z"
 - [Tirs rapides](/fr/fleet/rapid-fire) : qui tire plusieurs fois sur quoi, et comment.
 - [Dock orbital (chantier)](/fr/fleet/orbital-dock) : files, paiement, livraison et durées de construction.
 - [Déplacements](/fr/fleet/movement) : emplacements de flotte, distance, durée, hydrogène, rappel.
-- [Les missions](/fr/fleet/missions) : les douze missions et leurs règles.
+- [Les missions](/fr/fleet/missions) : les treize missions et leurs règles.
+- [Mise en orbite](/fr/fleet/orbit) : mettre sa flotte et sa cargaison à l'abri en orbite de sa base.
 - [Expéditions](/fr/fleet/expeditions) : l'espace lointain, ses conditions et ses résultats.
 - [Porte de saut](/fr/fleet/jump-gate) : sauts instantanés entre vos lunes.

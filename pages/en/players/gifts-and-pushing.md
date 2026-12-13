@@ -1,11 +1,14 @@
 ---
+wiki_id: 198
 locale: "en"
 path: "players/gifts-and-pushing"
 url: "https://wiki.dynastynova.com/en/players/gifts-and-pushing"
 title: "Gifts, pushing and the alliance treasury"
 description: "What you may give, to whom and how: the alliance treasury and its capped aid, forbidden pushing, and accounts you never play for someone else."
 tags: ["players"]
-published: false
+published: true
+updated: "2026-12-13T17:24:20.269Z"
+created: "2026-12-13T17:24:18.897Z"
 ---
 
 # Gifts, pushing and the alliance treasury

@@ -1,11 +1,14 @@
 ---
+wiki_id: 197
 locale: "fr"
 path: "players/gifts-and-pushing"
 url: "https://wiki.dynastynova.com/fr/players/gifts-and-pushing"
 title: "Dons, pushing et trésorerie d'alliance"
 description: "Ce qu'on peut donner, à qui et comment : la trésorerie d'alliance et l'aide plafonnée, le pushing interdit, les comptes qu'on ne joue pas à la place d'un autre."
 tags: ["players"]
-published: false
+published: true
+updated: "2026-12-13T17:24:17.780Z"
+created: "2026-12-13T17:24:15.981Z"
 ---
 
 # Dons, pushing et trésorerie d'alliance

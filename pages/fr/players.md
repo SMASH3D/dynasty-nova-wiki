@@ -8,7 +8,7 @@ description: "Classements, protections, alliances et règlement."
 tags: ["players"]
 published: true
 created: "2026-10-02T13:09:31.166Z"
-updated: "2026-12-05T17:09:45.478Z"
+updated: "2026-12-13T17:24:43.614Z"
 ---
 
 # Joueurs et règles
@@ -26,5 +26,7 @@ updated: "2026-12-05T17:09:45.478Z"
 - [Alliances](/fr/players/alliances) : Fonder, rejoindre, rangs et sièges.
 - [Pactes, fair-play et guerres](/fr/players/pacts-and-wars) : Diplomatie entre alliances, buts de guerre et traités.
 - [Missions et station d'alliance](/fr/players/alliance-missions) : Trésorerie, entraide, station et missions.
+- [Dons, pushing et trésorerie d'alliance](/fr/players/gifts-and-pushing) : ce qu'on peut donner, à qui et comment ; les comptes qu'on ne joue pas à la place d'un autre.
+- [Push, échanges et lunes](/fr/players/push-trades-and-moons) : la tolérance de 48 h de production, la jauge, les contrats d'échange et les tentatives de lune.
 - [Messagerie et rapports](/fr/players/messages-and-reports) : Chat, rapports gardés 7 jours, partage et réglages.
 - [Règlement](/fr/players/game-rules)

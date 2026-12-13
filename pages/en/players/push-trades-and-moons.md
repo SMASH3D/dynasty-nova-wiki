@@ -1,11 +1,14 @@
 ---
+wiki_id: 200
 locale: "en"
 path: "players/push-trades-and-moons"
 url: "https://wiki.dynastynova.com/en/players/push-trades-and-moons"
 title: "Push, trades and moons"
 description: "What you may give a better-ranked player, trade contracts and moon attempts."
 tags: ["players"]
-published: false
+published: true
+updated: "2026-12-13T17:24:25.178Z"
+created: "2026-12-13T17:24:23.841Z"
 ---
 
 # Push, trades and moons
