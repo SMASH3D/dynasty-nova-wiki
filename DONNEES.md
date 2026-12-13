@@ -1783,3 +1783,15 @@ Source : backend `astro-nova-backend` `origin/main` b7bdc0cd7 (production `origi
 - Titres (Backend#883, #884, #887) : un seul porté par univers, gagné (6 trophées au Diamant, 2 cachés à l'Or, hauts faits) ou acheté (slot `title`, grille `ShopPriceGrid` 30 / 50 / 80 / 120 PS, non publiée), accord masculin / féminin `components/appearance.json` `titleWording.*`.
 
 **Exports** (Backend#910, main seulement) : réservés au Premium, XLSX ; non écrits dans le wiki (`players-16`).
+
+## Dons et pushing (7 décembre 2026)
+
+Source : backend `astro-nova-backend` `origin/main` d1ae4d20e, CGU du front `Astro-Nova-React` `origin/main` 470f60b11 (`src/features/legal/content/{fr,en}/terms.md`, version 2026-11-08). Page P-162.
+
+- Règles : CGU 3.2 (un compte par personne et par univers, joué par son seul créateur), 4.1 (multi-compte, partage, prêt, vente, échange et garde de compte interdits, même avec accord ; connexions partagées tolérées sans pushing), 4.2 (pushing = tout transfert déséquilibré de ressources, de flottes ou d'avantages, y compris déguisé en commerce, attaque arrangée, « don », flotte sans défense, recyclage concerté ; aucun seuil chiffré), 6 (avertissement, suspension, bannissement, retrait des gains ; comptes liés sanctionnés ensemble ; sanction proportionnée), 7 (contestation sous 30 jours, réponse motivée, maintenue, réduite ou levée).
+- Plafond de la trésorerie : `alliance_treasury_cap_per_resource: 5000000` (`config/services.yaml`, `AllianceTreasuryPolicy`), ×2 par niveau de Soutes mutualisées (`AllianceTalentEffect::TREASURY_CAP`, `raisedBy()`), relevé au besoin au prix du palier de station le plus cher (`atLeast()`, non écrit dans la page). Paramètre global, pas un réglage d'univers.
+- Convoi : la trésorerie prend ce qui tient ressource par ressource, le reste rentre avec les cargos (`AllianceConvoyArrivalResolver::resolve()`). Le refus entier décrit dans le commentaire d'`AllianceTreasuryPolicy` ne vaut que pour `AllianceTreasury::receive()` (don direct), pas pour le convoi.
+- Aide : `alliance_aid_member_daily_allowance: 50000`, `alliance_aid_alliance_allowance_ratio: 5`, `alliance_aid_window_hours: 24` (glissant), `alliance_aid_request_expiry_hours: 72` (`AllianceAidPolicy`) ; +50 000 par niveau de Réseau d'assistance (`AllianceTalentEffect::MEMBER_AID`, valeur déjà relevée pour P-88), 200 000 / 1 000 000 au niveau 3 (commentaire d'`AllianceAidPolicy`).
+- Transport à un autre joueur : aucun plafond dans le code ; la détection n'est pas décrite (règle `fleet-12`).
+- Exemple chiffré recalculé le 7 décembre 2026 : 4 000 000 / 2 000 000 / 500 000 envoyés contre une trésorerie à 2 000 000 / 3 500 000 / 0 → 3 000 000 / 1 500 000 / 500 000 versés (5 000 000), 1 500 000 rentrent ; 5 000 000 / 250 000 = 20 jours ; 5 000 000 / 1 000 000 = 5 jours ; 6 000 000 / 50 000 = 120 jours ; 6 000 000 / 200 000 = 30 jours.
+
