@@ -358,6 +358,13 @@ Règles (équipe, `economy-08`) :
 - Pas de consommation d'énergie en fonctionnement (l'énergie est un seuil requis pour construire).
 - Les vaisseaux récupérés figurent dans les pertes du rapport de combat.
 
+Relevé dans le code (19 décembre 2026, Backend#985, branche `feat/dock-visibility`, pas encore en prod) :
+- Durée : `RepairDock::repairDuration()` = ceil(intégrité ÷ (10 × niveau × 2^Assembleur moléculaire × vitesse chantier)), puis `AllianceBonuses::hasten()` avec la vitesse des talents (`DockRepairPace::$speed`), bornée entre `MIN_DURATION` 1 800 s (moins `DockRepairPace::$shorterMinimum`) et `MAX_DURATION` 43 200 s. Tableau P-28 : 1 000 000 de points de structure, Assembleur 0, chantier ×1, durées arrondies à la minute inférieure (calcul refait par script).
+- Fiche du bâtiment : `integrityPerSecond` (10 × niveau), `shortestRepairSeconds`, `longestRepairSeconds` (`RepairDockRequestView`).
+- Rapport d'espionnage : clé `dock` (`SpyReportGenerator::dock()`) : `busy` dès le palier Flotte, `returns[].at` dès le palier Bâtiments ou avec Lecture de combat (`COMBAT_READOUT`), `returns[].ships` avec Lecture de combat seulement, arrondis par Flotte voilée pour qui n'est pas le propriétaire.
+- Mouchard : un retour de réparation déclenche un rapport (`WheneverConstructionFinished/RelaySpyBugsHandler`), une seule fois par réparation.
+- Éviction immédiate (exclusion par l'équipe, adversaire du jeu retiré, `EvictPlayerFromUniverseHandler`) : `Base::scrapDockForEviction()` envoie au champ de débris le coût des vaisseaux en réparation × taux de débris des vaisseaux. L'abandon volontaire reste refusé pendant une réparation ; la suppression de compte garde 7 jours de grâce.
+
 ### Démolition
 
 Règles (équipe, `economy-07`) :

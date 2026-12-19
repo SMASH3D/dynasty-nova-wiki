@@ -172,10 +172,10 @@ graph TB
 | 4 | **Dossier vivant** | 3 rangs | Chaque nouveau rapport reprend les sections que vos rapports des dernières 24 h avaient lues, datées : une vague complète le matin, des passages légers ensuite gardent bâtiments et défenses. | 3 × 8 h |
 | 5 | **Regard en orbite** | clé | Une vague lit aussi l'autre corps de la case (la lune d'une planète, la planète d'une lune), 2 niveaux plus bas, dans un second rapport. C'est là que se cachent les flottes à l'abri. |  |
 | 6 | **A · Repérage de système** | choix | La vague liste aussi les autres planètes du système, « actif » ou « inactif », avec une fourchette de stock : on trouve ses fermes en un seul passage. | |
-|  | **B · Lecture de combat** |  | Armes, bouclier et coque de la cible se lisent dès le palier de la flotte (3) au lieu de celui des recherches (9) : on simule sans vague complète. | |
+|  | **B · Lecture de combat** |  | Armes, bouclier et coque de la cible se lisent dès le palier de la flotte (3) au lieu de celui des recherches (9) : on simule sans vague complète. Le contenu de la Station de réparation et l'heure de chaque retour se lisent aussi. | |
 | 7 | **Rapport d'activité** | 3 rangs | Le rapport dit quand la cible a joué pour la dernière fois, avec 3 degrés de précision : dans l'heure, dans la journée ou plus tôt ; puis à 15 min près ; puis sur quelle planète. On frappe quand elle dort. | 3 × 1 |
 | 8 | **Le seuil** | clé | Vos rapports lisent 1 niveau effectif de plus, profondeur seule, jamais compté par le jet de détection. |  |
-| 9 | **Mouchard** | ultime | Une vague non détectée peut laisser une sonde en orbite 6 h. Elle vous envoie un rapport ressources et flotte chaque fois que la flotte au sol change (départ, retour, mise à l'abri). Chaque envoi rejoue la détection à 50 % de la chance ; prise, elle est détruite. |  |
+| 9 | **Mouchard** | ultime | Une vague non détectée peut laisser une sonde en orbite 6 h. Elle vous envoie un rapport ressources et flotte chaque fois que la flotte au sol change (départ, retour, mise à l'abri, retour d'une réparation). Chaque envoi rejoue la détection à 50 % de la chance ; prise, elle est détruite. |  |
 
 - **Stock à l'arrivée** : quand la section ressources se lit, le rapport donne aussi la production horaire et les entrepôts de la cible, pour projeter le stock à l'arrivée de votre raid.
 - **Sondes économes** : il faut au moins 1 Éclaireur dans la vague ; le bonus tiré des Éclaireurs reste plafonné à +5.

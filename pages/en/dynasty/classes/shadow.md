@@ -175,10 +175,10 @@ graph TB
 | 4 | **Living Dossier** | 3 ranks | Every new report carries over the sections your reports read over the last 24 h, dated: one full wave in the morning, then light passes keep buildings and defences. | 3 × 8 h |
 | 5 | **Orbital Glance** | key | A wave also reads the other body of the cell (a planet's moon, a moon's planet), 2 levels lower, in a second report. That is where sheltered fleets hide. |  |
 | 6 | **A · System Survey** | choice | The wave also lists the other planets of the system, "active" or "inactive", with a stock bracket: you find your farms in a single pass. | |
-|  | **B · Combat Reading** |  | The target's weapons, shields and armour read from the fleet tier (3) instead of the research tier (9): you simulate without a full wave. | |
+|  | **B · Combat Reading** |  | The target's weapons, shields and armour read from the fleet tier (3) instead of the research tier (9): you simulate without a full wave. What the Repair Station holds, and when each repair comes back, read too. | |
 | 7 | **Activity Report** | 3 ranks | The report tells when the target last played, with 3 degrees of precision: within the hour, the day or earlier; then to within 15 min; then on which planet. Strike while it sleeps. | 3 × 1 |
 | 8 | **The Threshold** | key | Your reports read 1 more effective level, depth only, never counted by the detection roll. |  |
-| 9 | **Bug** | ultimate | An undetected wave may leave a probe in orbit for 6 h. It sends you a resources and fleet report each time the fleet on the ground changes (departure, return, sheltering). Each report rolls the detection again at 50% of the chance; caught, it is destroyed. |  |
+| 9 | **Bug** | ultimate | An undetected wave may leave a probe in orbit for 6 h. It sends you a resources and fleet report each time the fleet on the ground changes (departure, return, sheltering, a repair coming back). Each report rolls the detection again at 50% of the chance; caught, it is destroyed. |  |
 
 - **Stock on Arrival**: when the resources section is read, the report also gives the target's hourly production and storage, to project the stock at your raid's arrival.
 - **Economical Probes**: the wave needs at least 1 Scout; the bonus from Scouts stays capped at +5.

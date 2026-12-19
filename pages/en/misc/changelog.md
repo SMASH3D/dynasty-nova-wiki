@@ -66,6 +66,7 @@ On **5 December 2026**, the whole wiki was reviewed against the game code:
 
 - **12 December 2026**: new page [Push, trades and moons](/en/players/push-trades-and-moons) (tolerance, gauge, trade contract, moon attempts); an abandoned planet stays closed to colonization for 48 h then reopens at random within the next 48 h ([Abandoning a colony](/en/universe/abandoning-a-planet)).
 - **13 December 2026**: new pages [Gifts, pushing and the alliance treasury](/en/players/gifts-and-pushing) and [Orbit](/en/fleet/orbit), the thirteenth fleet mission.
+- **19 December 2026**: [Repair Station](/en/economy/repair-station): repair time formula and pace per level, what a spy reads of the station, Bug report when a repair comes back, ships under repair sent to the debris field when the owner is removed from the universe with no delay.
 
 ## Related pages
 
