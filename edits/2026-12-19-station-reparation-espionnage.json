@@ -1,0 +1,78 @@
+{
+ "fr/economy/repair-station": [
+  [
+   "Tous les vaisseaux d'un même combat reviennent en même temps.",
+   "Tous les vaisseaux d'un même combat reviennent en même temps, d'un seul bloc."
+  ],
+  [
+   "12. Les **défenses** ne sont pas concernées : elles ont leur propre reconstruction (voir [Reconstruction des défenses](/fr/combat/defense-rebuild)).",
+   "12. Les **défenses** ne sont pas concernées : elles ont leur propre reconstruction (voir [Reconstruction des défenses](/fr/combat/defense-rebuild)).\n\n### Ce que voient les autres joueurs\n\n13. Les vaisseaux en réparation n'apparaissent pas dans la flotte d'un [rapport d'espionnage](/fr/espionage/spy-report), mais le rapport a une section **Station de réparation**, lue par paliers :\n    - dès le palier **Flotte** (3) : la station est vide ou occupée ;\n    - dès le palier **Bâtiments** (7) : l'heure de retour en service de chaque réparation ;\n    - avec le talent **Lecture de combat** de l'[Ombre](/fr/dynasty/classes/shadow) : ces heures dès le palier Flotte, et les vaisseaux que ramène chaque réparation (arrondis si la cible a Flotte voilée).\n14. Un **Mouchard** laissé en orbite envoie un rapport quand une réparation revient en service, comme pour un départ ou un retour de flotte.\n15. Si le propriétaire quitte l'univers sans délai de grâce (exclusion par l'équipe, ou adversaire contrôlé par le jeu retiré), les vaisseaux encore en réparation sont détruits : leur coût part dans le champ de débris de la planète, au taux de débris de l'univers, avec les pertes de l'abandon."
+  ],
+  [
+   "Au-delà du niveau 20, le coefficient reste à 57 %.",
+   "Au-delà du niveau 20, le coefficient reste à 57 %.\n\n### Durée de réparation\n\n$$\n\\text{durée} = \\frac{S}{10 \\times N \\times 2^{A} \\times v}\n$$\n\n- $S$ : points de structure de tous les vaisseaux récupérés lors du combat ;\n- $N$ : niveau de la Station de réparation ;\n- $A$ : niveau de l'Assembleur moléculaire ;\n- $v$ : vitesse de chantier de l'univers.\n\nLa durée est arrondie à la seconde supérieure, puis raccourcie par les talents qui accélèrent la réparation, et enfin ramenée entre 30 minutes (moins avec certains talents) et 12 heures. La fiche de la Station dans le jeu donne sa cadence au niveau actuel et au niveau suivant.\n\n| Niveau | Points de structure par seconde (Assembleur 0) | Durée pour 1 000 000 de points (Assembleur 0, chantier ×1) |\n|---|---|---|\n| 1 | 10 | 12 h 00 min (plafond) |\n| 2 | 20 | 12 h 00 min (plafond) |\n| 3 | 30 | 9 h 15 min |\n| 4 | 40 | 6 h 56 min |\n| 5 | 50 | 5 h 33 min |\n| 6 | 60 | 4 h 37 min |\n| 7 | 70 | 3 h 58 min |\n| 8 | 80 | 3 h 28 min |\n| 9 | 90 | 3 h 05 min |\n| 10 | 100 | 2 h 46 min |\n| 11 | 110 | 2 h 31 min |\n| 12 | 120 | 2 h 18 min |\n| 13 | 130 | 2 h 08 min |\n| 14 | 140 | 1 h 59 min |\n| 15 | 150 | 1 h 51 min |\n| 16 | 160 | 1 h 44 min |\n| 17 | 170 | 1 h 38 min |\n| 18 | 180 | 1 h 32 min |\n| 19 | 190 | 1 h 27 min |\n| 20 | 200 | 1 h 23 min |"
+  ],
+  [
+   "- **Une réparation bloque le mode vacances** :",
+   "- **Le retour se lit** : un espion qui atteint le palier Bâtiments connaît l'heure exacte où vos vaisseaux reviennent ; une attaque peut être calée juste avant.\n- **Une réparation bloque le mode vacances** :"
+  ],
+  [
+   "- [Lire un rapport de combat](/fr/combat/battle-report)",
+   "- [Lire un rapport de combat](/fr/combat/battle-report)\n- [Lire un rapport d'espionnage](/fr/espionage/spy-report)"
+  ]
+ ],
+ "en/economy/repair-station": [
+  [
+   "All ships from one battle come back together.",
+   "All ships from one battle come back together, in a single block."
+  ],
+  [
+   "12. **Defenses** are not concerned: they have their own rebuild (see [Defense rebuild](/en/combat/defense-rebuild)).",
+   "12. **Defenses** are not concerned: they have their own rebuild (see [Defense rebuild](/en/combat/defense-rebuild)).\n\n### What other players see\n\n13. Ships under repair do not show in the fleet of a [spy report](/en/espionage/spy-report), but the report has a **Repair Station** section, read by tiers:\n    - from the **Fleet** tier (3): whether the station is empty or busy;\n    - from the **Buildings** tier (7): when each repair comes back into service;\n    - with the [Shadow](/en/dynasty/classes/shadow)'s **Combat Reading** talent: those times from the Fleet tier, and the ships each repair brings back (rounded if the target has Veiled Fleet).\n14. A **Bug** left in orbit sends a report when a repair comes back into service, as it does for a fleet leaving or returning.\n15. If the owner leaves the universe with no grace period (excluded by the team, or a game-controlled opponent withdrawn), the ships still under repair are destroyed: their cost goes to the planet's debris field, at the universe's debris rate, along with the abandonment losses."
+  ],
+  [
+   "Past level 20, the coefficient stays at 57%.",
+   "Past level 20, the coefficient stays at 57%.\n\n### Repair time\n\n$$\n\\text{time} = \\frac{S}{10 \\times N \\times 2^{A} \\times v}\n$$\n\n- $S$: structure points of all the ships recovered in the battle;\n- $N$: Repair Station level;\n- $A$: Molecular Assembler level;\n- $v$: the universe's shipyard speed.\n\nThe time is rounded up to the second, then shortened by the talents that speed repairs up, and finally brought between 30 minutes (less with some talents) and 12 hours. The Station's sheet in the game shows its pace at the current and next level.\n\n| Level | Structure points per second (Assembler 0) | Time for 1,000,000 points (Assembler 0, shipyard ×1) |\n|---|---|---|\n| 1 | 10 | 12 h 00 min (cap) |\n| 2 | 20 | 12 h 00 min (cap) |\n| 3 | 30 | 9 h 15 min |\n| 4 | 40 | 6 h 56 min |\n| 5 | 50 | 5 h 33 min |\n| 6 | 60 | 4 h 37 min |\n| 7 | 70 | 3 h 58 min |\n| 8 | 80 | 3 h 28 min |\n| 9 | 90 | 3 h 05 min |\n| 10 | 100 | 2 h 46 min |\n| 11 | 110 | 2 h 31 min |\n| 12 | 120 | 2 h 18 min |\n| 13 | 130 | 2 h 08 min |\n| 14 | 140 | 1 h 59 min |\n| 15 | 150 | 1 h 51 min |\n| 16 | 160 | 1 h 44 min |\n| 17 | 170 | 1 h 38 min |\n| 18 | 180 | 1 h 32 min |\n| 19 | 190 | 1 h 27 min |\n| 20 | 200 | 1 h 23 min |"
+  ],
+  [
+   "- **A repair blocks vacation mode**:",
+   "- **The return can be read**: a spy who reaches the Buildings tier knows exactly when your ships come back; an attack can be timed just before.\n- **A repair blocks vacation mode**:"
+  ],
+  [
+   "- [Reading a battle report](/en/combat/battle-report)",
+   "- [Reading a battle report](/en/combat/battle-report)\n- [Reading a spy report](/en/espionage/spy-report)"
+  ]
+ ],
+ "fr/espionage/spy-report": [
+  [
+   "ils combattront aux côtés du propriétaire ;",
+   "ils combattront aux côtés du propriétaire. S'y ajoute la **Station de réparation** : vide ou occupée, puis dès le palier 7 l'heure de retour de chaque réparation (voir [Station de réparation](/fr/economy/repair-station)) ;"
+  ]
+ ],
+ "en/espionage/spy-report": [
+  [
+   "they will fight alongside the owner;",
+   "they will fight alongside the owner. The **Repair Station** comes with it: empty or busy, then from tier 7 when each repair comes back (see [Repair Station](/en/economy/repair-station));"
+  ]
+ ],
+ "fr/dynasty/classes/shadow": [
+  [
+   "au lieu de celui des recherches (9) : on simule sans vague complète. |",
+   "au lieu de celui des recherches (9) : on simule sans vague complète. Le contenu de la Station de réparation et l'heure de chaque retour se lisent aussi. |"
+  ],
+  [
+   "(départ, retour, mise à l'abri).",
+   "(départ, retour, mise à l'abri, retour d'une réparation)."
+  ]
+ ],
+ "en/dynasty/classes/shadow": [
+  [
+   "instead of the research tier (9): you simulate without a full wave. |",
+   "instead of the research tier (9): you simulate without a full wave. What the Repair Station holds, and when each repair comes back, read too. |"
+  ],
+  [
+   "(departure, return, sheltering).",
+   "(departure, return, sheltering, a repair coming back)."
+  ]
+ ]
+}

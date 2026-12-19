@@ -66,6 +66,7 @@ Le **5 décembre 2026**, tout le wiki a été revu d'après le code du jeu :
 
 - **12 décembre 2026** : nouvelle page [Push, échanges et lunes](/fr/players/push-trades-and-moons) (tolérance, jauge, contrat d'échange, tentatives de lune) ; une planète abandonnée reste fermée à la colonisation 48 h puis rouvre au hasard dans les 48 h suivantes ([Abandonner une colonie](/fr/universe/abandoning-a-planet)).
 - **13 décembre 2026** : nouvelles pages [Dons, pushing et trésorerie d'alliance](/fr/players/gifts-and-pushing) et [Mise en orbite](/fr/fleet/orbit), treizième mission de flotte.
+- **19 décembre 2026** : [Station de réparation](/fr/economy/repair-station) : formule de durée et cadence par niveau, ce qu'un espion lit de la station, rapport du Mouchard au retour d'une réparation, vaisseaux en réparation envoyés au champ de débris quand le propriétaire est retiré de l'univers sans délai.
 
 ## Pages liées
 

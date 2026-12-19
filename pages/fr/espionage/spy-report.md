@@ -32,7 +32,7 @@ updated: "2026-12-05T17:08:40.516Z"
 
 5. Chaque section s'ouvre à son palier de **niveau effectif** (voir [Espionner](/fr/espionage/spying)) :
    - **Ressources** dès 1 : métal, cristal et hydrogène sur place à l'arrivée des sondes, production comprise jusqu'à cet instant (dans la limite des entrepôts) ;
-   - **Flotte** dès 3 : les vaisseaux stationnés sur le corps espionné, puis un bloc « Garnison de … » par allié qui y monte la garde, avec son pseudo et ses vaisseaux : ils combattront aux côtés du propriétaire ;
+   - **Flotte** dès 3 : les vaisseaux stationnés sur le corps espionné, puis un bloc « Garnison de … » par allié qui y monte la garde, avec son pseudo et ses vaisseaux : ils combattront aux côtés du propriétaire. S'y ajoute la **Station de réparation** : vide ou occupée, puis dès le palier 7 l'heure de retour de chaque réparation (voir [Station de réparation](/fr/economy/repair-station)) ;
    - **Défenses** et **Missiles** dès 5 : les missiles sont listés à part, car ils ne combattent pas ;
    - **Bâtiments** dès 7 : le niveau de chaque bâtiment ;
    - **Recherches** dès 9 : le niveau de chaque recherche du joueur.
