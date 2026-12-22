@@ -8,7 +8,7 @@ description: "Recovering part of the ships destroyed while defending."
 tags: ["economy"]
 published: true
 created: "2026-10-02T13:10:50.356Z"
-updated: "2026-12-22T10:11:36.418Z"
+updated: "2026-12-22T10:23:38.428Z"
 game_version: "Serveur 2.1.0 · Client 3.1.0"
 ---
 
@@ -45,7 +45,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
     - from the **Buildings** tier (7): when each repair comes back into service;
     - with the [Shadow](/en/dynasty/classes/shadow)'s **Combat Reading** talent: those times from the Fleet tier, and the ships each repair brings back (rounded if the target has Veiled Fleet).
 14. A **Bug** left in orbit sends a report when a repair comes back into service, as it does for a fleet leaving or returning.
-15. If the owner leaves the universe with no grace period (excluded by the team, or a game-controlled opponent withdrawn), the ships still under repair are destroyed: their cost goes to the planet's debris field, at the universe's debris rate, along with the abandonment losses.
+15. If the owner leaves the universe with no grace period, the ships still under repair are destroyed: their cost goes to the planet's debris field, at the universe's debris rate, along with the abandonment losses.
 
 ## Worked example
 

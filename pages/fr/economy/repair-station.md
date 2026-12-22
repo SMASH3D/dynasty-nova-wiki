@@ -8,7 +8,7 @@ description: "Récupérer une part des vaisseaux détruits en défense."
 tags: ["economy"]
 published: true
 created: "2026-10-02T13:08:33.619Z"
-updated: "2026-12-22T10:11:26.005Z"
+updated: "2026-12-22T10:23:35.440Z"
 game_version: "Serveur 2.1.0 · Client 3.1.0"
 ---
 
@@ -45,7 +45,7 @@ game_version: "Serveur 2.1.0 · Client 3.1.0"
     - dès le palier **Bâtiments** (7) : l'heure de retour en service de chaque réparation ;
     - avec le talent **Lecture de combat** de l'[Ombre](/fr/dynasty/classes/shadow) : ces heures dès le palier Flotte, et les vaisseaux que ramène chaque réparation (arrondis si la cible a Flotte voilée).
 14. Un **Mouchard** laissé en orbite envoie un rapport quand une réparation revient en service, comme pour un départ ou un retour de flotte.
-15. Si le propriétaire quitte l'univers sans délai de grâce (exclusion par l'équipe, ou adversaire contrôlé par le jeu retiré), les vaisseaux encore en réparation sont détruits : leur coût part dans le champ de débris de la planète, au taux de débris de l'univers, avec les pertes de l'abandon.
+15. Si le propriétaire quitte l'univers sans délai de grâce, les vaisseaux encore en réparation sont détruits : leur coût part dans le champ de débris de la planète, au taux de débris de l'univers, avec les pertes de l'abandon.
 
 ## Exemple chiffré
 
