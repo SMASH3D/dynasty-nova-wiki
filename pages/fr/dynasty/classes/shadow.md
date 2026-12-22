@@ -8,7 +8,7 @@ description: "Arbre de classe de l'Ombre : Pénétration, Discrétion et Contre-
 tags: ["dynasty"]
 published: true
 created: "2026-10-06T10:29:49.095Z"
-updated: "2026-12-05T17:07:56.175Z"
+updated: "2026-12-22T10:11:31.241Z"
 ---
 
 # L'Ombre

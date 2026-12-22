@@ -8,7 +8,7 @@ description: "Wiki changes, date by date."
 tags: ["misc"]
 published: true
 created: "2026-10-02T13:12:22.294Z"
-updated: "2026-12-13T17:24:41.869Z"
+updated: "2026-12-22T10:11:44.026Z"
 ---
 
 # Wiki changelog

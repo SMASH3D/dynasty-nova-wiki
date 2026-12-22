@@ -8,7 +8,7 @@ description: "Les sections du rapport, ce qui les débloque, et l'alerte d'intru
 tags: ["espionage"]
 published: true
 created: "2026-10-02T13:09:27.242Z"
-updated: "2026-12-05T17:08:40.516Z"
+updated: "2026-12-22T10:11:28.575Z"
 ---
 
 # Lire un rapport d'espionnage
