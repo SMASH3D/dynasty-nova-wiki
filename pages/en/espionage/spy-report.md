@@ -32,7 +32,7 @@ updated: "2026-12-05T17:05:57.331Z"
 
 5. Each section opens at its **effective level** tier (see [Spying](/en/espionage/spying)):
    - **Resources** from 1: metal, crystal and hydrogen on hand when the probes arrive, production up to that moment included (within storage limits);
-   - **Fleet** from 3: the ships stationed on the spied body, then one "…'s garrison" block per ally standing guard there, with their name and ships: they will fight alongside the owner;
+   - **Fleet** from 3: the ships stationed on the spied body, then one "…'s garrison" block per ally standing guard there, with their name and ships: they will fight alongside the owner. The **Repair Station** comes with it: empty or busy, then from tier 7 when each repair comes back (see [Repair Station](/en/economy/repair-station));
    - **Defenses** and **Missiles** from 5: missiles are listed apart, since they do not fight;
    - **Buildings** from 7: the level of each building;
    - **Research** from 9: the level of each of the player's research.
